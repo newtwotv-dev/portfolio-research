@@ -1,22 +1,21 @@
 {
   "schema_version": 1,
   "research_inbox": {
-    "last_processed_at": "2026-11-27T16:25:49Z",
-    "last_run": "2026-11-28",
+    "last_processed_at": "2026-11-28T23:03:41Z",
+    "last_run": "2026-11-29",
     "last_run_stats": {
-      "plne_extrakty": 7,
-      "z_toho_gmail_reportu": 7,
-      "z_toho_outlook": 0,
+      "plne_extrakty": 18,
+      "z_toho_gmail_reportu": 16,
+      "z_toho_outlook": 2,
       "jen_titulek": 0,
-      "bez_extraktu_zalogovano": 4,
-      "zahozeno": 2,
-      "gmail": "11 nových vláken (26. 11. 10:40 – 27. 11. 16:25 UTC): plné extrakty Gavekal Ideas Nvidia Aftershock (Miller, Gemehl, Gudmundsson), Gavekal Daily Tariff Fatigue (Miller), GS Europe AI & Semis Symposium (Duval), MS 2027 Global DM Quant Equity Outlook (Ho; PFE č. 11 v US screenu), HSBC India Macro (Bhandari; Indie OW od 9. 11., USD/INR 95/97), BCA Copper tariff overhang (Ibrahim, report 26. 11.), Alpine Dollar 2027 (Kalirai, report 26. 11.); do 'Ostatní' Buyside Digest (BSD Weekly), MichalaG Substack; zahozeno Fiscal.ai a Simply Wall St (marketing)",
-      "outlook": "Hawkeye za 26. 11. (Thanksgiving) a 27. 11. do 05:30 UTC 28. 11. nepřišel; žádný nový výpis T212",
-      "okno": "2026-11-26 10:40 až 2026-11-28 05:30 UTC",
-      "poznamka": "Extrakty přes 3 pomocné agenty (A: MS/GS, B: BCA/Alpine/HSBC, C: Gavekal + newslettery), zkontrolovány a sloučeny v hlavní session. Všechna PDF pod 12 MB (MS Quant 10,1 MB), needs_pdf beze změny. Prune processed_thread_ids: 11 vláken starších 7. 11. Přímá zmínka zapsána do dossieru PFE, nepřímé do MU. Nový kandidát na štítek #metals (zatím pod #eu-industry)."
+      "bez_extraktu_zalogovano": 2,
+      "zahozeno": 1,
+      "gmail": "15 nových vláken (27. 11. 16:25 – 28. 11. 23:03 UTC; 14 FW od martinec 28. 11. večer): GS Oppenheimer Finding Value in Growth (25. 11.), GS GOAL 10 charts (27. 11.), GS EM Weekly Kickstart + přílohy China, Taiwan, India Kickstart, GS Europe Weekly Kickstart + UK Kickstart (Japan Kickstart = přebalený report z 26. 11., bez extraktu), GS GMD Credit signals (26. 11.), MS Asia Macro 2027 (25. 11.), MS (sales) Global Reflections 27. 11. (BABA vyřazena z China/HK Focus List), SG Asia 2027 52p (jen doplněk – prezentační verze 40p reportu), Gavekal Six Trillion Dollar Man (24. 11.), Gavekal EM chartbook (24. 11.), Gavekal Dragonomics Unwritten Rules (27. 11.), BCA Swift yield curve inversion (26. 11.), BCA Papic War Dividend (26. 11.); JPM 2027 FI O bez textu a PDF 13,3 MB → zástupný záznam + needs_pdf; zahozeno Fiscal.ai (marketing)",
+      "outlook": "Hawkeye Daily 27. 11. a týdenní Recap 21.–27. 11. (oba 28. 11. ráno) – plné extrakty; žádný výpis T212",
+      "okno": "2026-11-27 16:25 až 2026-11-29 ~06:30 UTC",
+      "poznamka": "Extrakty přes 3 pomocné agenty (A: GS, B: MS/JPM/SG, C: Gavekal/BCA), Hawkeye v hlavní session; zkontrolováno a sloučeno. Přímé zmínky do dossierů BABA (MS Focus List, SG, GS Southbound) a MU (Hawkeye). Prune processed_thread_ids: vlákna starší 8. 11. Kandidát na štítek #india doplněn do themes.md."
     },
     "processed_thread_ids": [
-      "1a1b7be356cbd7a6",
       "1a1b979e1b58578d",
       "1a1ba4830776253a",
       "1a1bc5a387622608",
@@ -97,7 +96,6 @@
       "1a1cd18789744c5c",
       "1a1bf77eee095bd6",
       "1a1bf79354758a74",
-      "1a1b3634f0072173",
       "1a1d3f40497b62ec",
       "1a1cd1a3281d4cce",
       "1a1cd1c4f20231d8",
@@ -112,11 +110,8 @@
       "1a1bf5b9145b7522",
       "1a1cb473c0bf3c65",
       "1a1cf493c9b56496",
-      "1a1b585227fcbce0",
       "1a1cb445f540d264",
-      "1a1b573a9d54d950",
       "1a1cd1c8cac3269a",
-      "1a1b360f653c5b27",
       "1a1e3a47c3120e1b",
       "1a1cf48cd60e60ac",
       "1a1d41b046fd2550",
@@ -127,10 +122,8 @@
       "1a1ea6a82789ad90",
       "1a1ea6884dbe29e4",
       "1a1ba83aad4ce157",
-      "1a1b35816d1a0788",
       "1a1c077b4788d6a3",
       "1a1d98a8614f31bd",
-      "1a1b571c61f1b2c2",
       "1a1d5a9be60d2fd2",
       "1a1eabc5a315db8e",
       "1a1f823d719c734f",
@@ -215,9 +208,24 @@
       "1a21c13b90d41cd7",
       "1a21c1214b35bc5a",
       "1a21c10d58d2eee8",
-      "1a21bdc21ed65fcb"
+      "1a21bdc21ed65fcb",
+      "1a2246690515696d",
+      "1a224642e07be14a",
+      "1a22461c916ec664",
+      "1a2245f258953816",
+      "1a2245bcea9c3cf1",
+      "1a2244e5a5d9355b",
+      "1a2244caedd1688c",
+      "1a2244c29b9c6452",
+      "1a2244b828533b27",
+      "1a22448b84682555",
+      "1a224419bd0b45c3",
+      "1a224401887f3d2b",
+      "1a2243f6b09ada37",
+      "1a22431dfda70b97",
+      "1a2231d0b54b99bb"
     ],
-    "processed_note": "Mazat ID starší 21 dní podle data mailu (datum lze odvodit: int(id,16)>>20 = ms od epochy). 28. 11. smazána vlákna starší 7. 11.; zbytek průběžně do 18. 12. 2026.",
+    "processed_note": "Mazat ID starší 21 dní podle data mailu (datum lze odvodit: int(id,16)>>20 = ms od epochy). 29. 11. smazána vlákna starší 8. 11.",
     "backlog": [],
     "backlog_note": "Backlog prázdný (20. 11. 2026, 2. dávka na povel Tomáše).",
     "licence_decision": "18. 11. 2026 Tomáš: zpracovávat i GS a JPM reporty včetně PDF příloh (JPM příloha je důležitá).",
@@ -235,7 +243,9 @@
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI1pwEDgAAAA==",
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI10GlyAAAAA==",
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI2QVx-wAAAA==",
-      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI2ZzjRwAAAA=="
+      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI2ZzjRwAAAA==",
+      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI2yj_LAAAAA==",
+      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI2yj_KwAAAA=="
     ],
     "outlook_note": "Hawkeye Terminal (newsletter@hawkeyeterminal.com) potvrzen Tomášem 19. 11. jako zdroj 'mailů z terminálu', zapsáno v config/sources.yaml.",
     "portfolio_mismatch": {
@@ -253,15 +263,22 @@
         "odesilatel": "Alpine Macro (research@alpinemacro.com), FW martinec@jtfg.com",
         "titul": "US Bond Strategy: Monthly Visuals On Key U.S. Bond Indicators (25. 11. 2026)",
         "poznamka": "příloha má jen 2 strany (obálka, obsah, disclaimer), chartbook ~34 s. chybí"
+      },
+      {
+        "id": "1a2245bcea9c3cf1",
+        "datum_mailu": "2026-11-28",
+        "odesilatel": "martinec@jtfg.com (bez FW, prázdné tělo)",
+        "titul": "„JPM 2027 FI O“ – pravděpodobně J.P. Morgan 2027 Fixed Income Outlook",
+        "poznamka": "příloha pdf-4.pdf 13,3 MB nad limitem 12 MB; titul neověřen – poslat menší/rozdělené PDF"
       }
     ],
     "needs_pdf_note": "20. 11. 2026: Tomáš nemá PDF k MS Cross-Asset October Recap (4. 11.) ani k plnému SG Commodity Compass (12. 11.) – uzavřeno s extrakty z těla mailu, nevyžadovat."
   },
   "portfolio_tracker": {
-    "last_run": "2026-11-28",
-    "last_window": "2026-11-27 až 2026-11-28",
-    "alert": "briefs/alerts/2026-11-28.md",
-    "alert_doc": "https://claude.ai/artifact/PJG9mWdJeU8ou2zbUPbh38",
+    "last_run": "2026-11-29",
+    "last_window": "2026-11-28 až 2026-11-29 (víkend, trhy zavřené)",
+    "alert": null,
+    "alert_doc": null,
     "onboarded": [
       "GUTS",
       "INTR",
@@ -287,7 +304,7 @@
       "TUI1"
     ],
     "deep_dive": "SOFI v1, TKA v1, AQST v1 (18. 11.), CSG v1 (20. 11.), LIME v1 (24. 11., https://claude.ai/artifact/AZNH3RisbnWTyrLQcEawUq) na povel; NU v1 (26. 11., z fronty, https://claude.ai/artifact/4bd5LE66A6hFaCHC3eRcwU)",
-    "last_run_note": "Alert: RHM CMD 27. 11. – cíle 2030 tržby 33–37 mld. EUR (z ~45 mld.), marže ~20 %, cash conversion >50 %, guidance 2027 v 1Q27; kapacita SMArt 155 1,5 → 1,1 mil. ks, krátký dostřel 2 000–2 500 EUR/ránu; Xetra 791,10 (+3,32 %); RBC/JPM/Jefferies cíle beze změny; signál 🟡 potvrzen. INTR +16,2 % (4,66 USD, od weekly +29 %) a NU +4,5 % po jmenování Trabuca (Bradesco) ministrem financí Brazílie; signály beze změny. Read-across RHM → CSG (levná standardní munice) zapsán v dossieru CSG. Ceny 27. 11. (pomocný agent, web extended) v prices.json, BABA/TKCC/SPYY/CSG jen odhady. Tomáš 143 174 CZK (+2,6 % vs. 27. 11., +8,4 % vs. weekly 132 040), Michal 16 048 CZK (+2,4 % / +4,9 %). Obrana 26 % (nad limitem 25 %). SMSH od weekly +15,8 % (alert už 27. 11.). TNEK (tier B) +12,3 % s KOSDAQ +8,1 %, bez zprávy. Quartr: nové jen dokumenty RHM CMD; nadcházející události beze změny (v kalendáři). Biotech bez zpráv. Tier B mimo pondělí nekontrolován (TNEK z cen a webu). Deep dive neproběhl (alert) – RHM první ve frontě."
+    "last_run_note": "Bez alertu (víkend, žádný obchodní den od close 27. 11.; ceny v prices.json beze změny). Quartr: nový jen transcript RHM CMD 27. 11. (obsah už v dossieru z 28. 11.), nadcházející události beze změny (v kalendáři). Web: RHM/TKMS/TKA bez nových zpráv nad rámec dossierů (fregaty MEKO a CMD známé), BABA – class action reklama BFA Law (do dossieru, bez dopadu na signál), SMSH – doplněny údaje Q3 (hotovost ~57 mil. USD, 9M EBITDA), TNEK bez zpráv (1M lock-up ~29. 11.), biotech bez zpráv. Inbox: MS vyřadila BABA z China/HK Focus List (rating OW/PT 180 nezmíněn) – zapsáno v dossieru, signál 🟡 beze změny, nehodnoceno jako významná změna doporučení (rating se nezměnil); Hawkeye 27. 11.: MU +7,6 %, ale slabší spot DRAM/NAND. Signály beze změny. Tier B mimo pondělí nekontrolován (TNEK jen web). Refresh queue: žádná položka s trigger_date ≤ 29. 11. → deep dive RHM v1 z fronty."
   },
   "market_brief": {
     "last_run": "2026-11-23T07:45:00Z",

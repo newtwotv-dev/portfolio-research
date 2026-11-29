@@ -10,7 +10,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 26. 11. 2026 | makro | US Thanksgiving (trhy zavřené), zápis ECB; 27. 11. zkrácený obchod do 13:00 ET | | newsquawk / Hawkeye 22. 11. |
 | 27. 11. 2026 | CMD | RHM – Capital Markets Day – **proběhlo** | cíle 2030 tržby 33–37 mld. EUR, marže ~20 %, cash conversion >50 %; guidance 2027 v 1Q27; akcie +3,3 % na 791,10 EUR (alert 28. 11.) | [Quartr](https://web.quartr.com/m/events/683576) |
 | 27. 11. 2026 | makro | Francie flash CPI (listopad) – **proběhlo** | výsledek v tomto běhu nedohledán (oček. 3,8 %) – ECB, #france-fiscal | Simply Wall St 23. 11. |
-| 29. 11. 2026 | makro | OPEC+ (7 zemí s dobrovolnými škrty) | VTS +, TUI1 − při prodloužení škrtů | [OPEC](https://www.opec.org/pr-detail/2033620-1-november-2026.html) |
+| 29. 11. 2026 | makro | OPEC+ (7 zemí s dobrovolnými škrty; plus kvóty 2027) | VTS +, TUI1 − při prodloužení škrtů; výsledek v době běhu (ráno 29. 11.) ještě nebyl – zkontrolovat v Market Briefu 30. 11.; severomořská stávka 24 h od 29. 11. (Hawkeye 27. 11.) | [OPEC](https://www.opec.org/pr-detail/2033620-1-november-2026.html) |
 | ~29. 11. 2026 | lock-up | TNEK – uvolnění 1M lock-upů | free float 31 % → 47 % [Odhad] | Eugene IPO report, 7. 10. 2026 |
 | 26. 11. 2026 | earnings | SMSH – výsledky Q3 2026 – **proběhlo** | tržby 17,7 mil. USD (+119 %), hrubá marže 59 %, čistý zisk 6,2 mil., výhled 2026 52–54 mil.; akcie +~25 % (alert 27. 11.) | [Globes](https://www.globes.co.il/news/article.aspx?did=1001565121) |
 | do 30. 11. 2026 | restrukturalizace | TKCC – nový návrh k francouzské jednotce pro úřad práce (po zrušeném prodeji Mutares) | malé, test správy portfolia | ad-hoc-news, 20. 11. 2026 |

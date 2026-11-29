@@ -9,6 +9,12 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Téma | Instituce | Pohled | Od | Zdroj (log) |
 |---|---|---|---|---|
+| EM alokace | Gavekal (Sikand, Daswani) | Z odolnosti k outperformance i při zpomalení AI (slabší USD, nižší rizikové prémie EM); **OW** LatAm LC suverénní dluhopisy, indické financials, Korea + Tchaj-wan; **UW** Mexiko (USMCA), čínské akcie mimo tech. **Rozpor** s GS (Mexiko a Čína OW), SG (Korea Neutral, long TW / short KR), BCA Berezin (EM ex Čína prodat) | 24. 11. 2026 | log 2026-11 · Gavekal 24. 11. (EM Strategy chartbook) |
+| Saúdská Arábie (v rámci EM) | BCA (Papic, Malakhveitchouk) | Akcie **OW** v EM portfoliu na 6–9 M (relativně), suverénní dluhopisy **UW → neutral**; omezením je peg, ne dluh (FX rezervy ~17 měsíců importu); Brent trvale < 70 USD = riziko pro peg. **Rozpor** s MS EEMEA (Saúdská Arábie EW) | 26. 11. 2026 | log 2026-11 · BCA 26. 11. (War Dividend) |
+| Čína – toky/politika | GS (Lau) | H-shares OW potvrzen (MSCI China cíl 85); valuace a pozice zpět na úrovni září 2024, National Team nakupuje (~400 mld. CNY MTD, max. za 3 roky), marže 100 → 80 % od 30. 11.; Southbound: Alibaba +399 mil. USD (č. 2 za týden) | 28. 11. 2026 | log 2026-11 · GS 28. 11. (China Weekly Kickstart) |
+| Cross-asset sentiment | GS (GOAL) | RAI −1, sentiment nejníž od 4/2025, ale toky bez kapitulace (globální akciové toky ~90. percentil); lepší „buy the dip“ až u RAI ≈ −2; tail risk na obě strany. **Rozpor** s MS Wilson (kapitulace za námi) a JPM (25. 11.) | 27. 11. 2026 | log 2026-11 · GS 27. 11. (GOAL 10 charts) |
+| Evropa – toky | GS (Bell) | Rekordní 12M přílivy v USD, krátkodobě slabší než US/EM; Evropa od října porazila S&P o ~9 % (v EUR), slabé EUR a zúžený diskont (cca −17 %) brzdí zahraniční kupce | 27. 11. 2026 | log 2026-11 · GS 27. 11. (Europe Weekly Kickstart) |
+| Francie – akcie | MS (Zavolock) | Konstruktivní: volatilita za vrcholem, exponované tituly s 18% diskontem, rozpočet 2027 možná v prosinci; OW GLE, ENGI, CS, SGO, ADP. **Rozpor** s Gavekal C. Gave (18. 11.) | 27. 11. 2026 | log 2026-11 · MS (sales) 27. 11. (Global Reflections) |
 | Čína (akcie) | SG (Benzimra, Asia 2027) | **OW → Neutral** (pozitivní od 6/2024): zisky zaostávají, emise rostou, odkupy padají, stimul à la 9/2024 nepřijde; offshore AI tituly zranitelné vůči restrikcím, FCF AI platforem zhroucený capexem; preferuje onshore tech (velké firmy), HK jen value; MSCI China 69 (+8 %), CSI300 4 300 | 26. 11. 2026 | log 2026-11 · SG 26. 11. (Asia 2027 Outlook) |
 | Asie ex JP / Japonsko | SG (Benzimra, Asia 2027) | Asie blízko kapitulace, ale bez signálu k nákupu (downgrady EPS 15–20 %); MXASJ 1 065 (+14 %), Nikkei 62 500 (+11 %); OW TWSE a Topix, UW ASEAN; obrat toků až s vrcholem Fedu a USD (~2Q27); BoJ ještě 3 hiky, 10Y JGB 3,2 % | 26. 11. 2026 | log 2026-11 · SG 26. 11. (Asia 2027 Outlook) |
 | Japonsko – AI korekce | GS (Kirk) | Korekce Nikkei −20 % možná u dna, ale riziko dalšího AI výprodeje vysoké (positioning ještě není čistý); preferuje AI s vysokou kvalitou zisků, kyberbezpečnost, yuutai + dividenda | 26. 11. 2026 | log 2026-11 · GS 26. 11. (Japan Equity Views) |
@@ -36,16 +42,16 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 | Evropa – styl | JPM | Value OW (drží 2 roky) | 9. 11. 2026 | log 2026-11 · JPM 9. 11. |
 | Evropa (STOXX 600 / EURO STOXX 50) | JPM | Cíle prosinec 2026: 680 (+5 %) / 6 800 (+11 %); Eurozóna OW | 9. 11. 2026 | log 2026-11 · JPM 9. 11. |
 | Regiony | JPM | EM OW, DM UW (US Neutral, Japonsko Neutral, UK Neutral); akcie OW 65 % | 9. 11. 2026 | log 2026-11 · JPM 9. 11. |
-| EM (MSCI EM) | GS | Cíl 1 850 konec 2027 (+17 % v USD), rozšíření mimo AI | 13. 11. 2026 | log 2026-11 · GS 13. 11. |
+| EM (MSCI EM) | GS | Cíl 1 850 konec 2027 (z 1 423 k 27. 11. +35 % v USD), rozšíření mimo AI; MXEF 7,7× | 13. 11. 2026 | log 2026-11 · GS 13. 11., GS 27. 11. (EM Weekly Kickstart) |
 | EM celkově | SG | Konstruktivní 2027, protivětry na vrcholu | 16. 11. 2026 | log 2026-11 · SG 16. 11. |
 | Čína – H-shares (MSCI China) | GS | **OW** (z MW), cíl 85 (+23 %); EPS 2027 +15 % | 16. 11. 2026 | log 2026-11 · GS 16. 11. |
 | Čína – A-shares (CSI300) | GS | **MW** (z OW), cíl 4 500 | 16. 11. 2026 | log 2026-11 · GS 16. 11. |
 | Čína (EM alokace) | GS | **OW** (z MW) | 13. 11. 2026 | log 2026-11 · GS 13. 11. |
-| Brazílie | GS | **MW** (z OW); HDP 2027 0,6 %, Selic 12,5 % konec 2027 (pomalejší uvolňování) | 13. 11. 2026 | log 2026-11 · GS 13. 11. |
+| Brazílie | GS | **MW** (z OW); HDP 2027 0,6 %, Selic 12,5 % konec 2027; po rally +9 % (jmenování bankéře ministrem financí) MW potvrzen, IBOV cíl 180 000 (+2 %) | 13. 11. 2026 | log 2026-11 · GS 13. 11., GS 27. 11. (EM Weekly Kickstart) |
 | Mexiko | GS | **OW** (z MW) | 13. 11. 2026 | log 2026-11 · GS 13. 11. |
 | Indie | GS | **OW** (z MW) | 13. 11. 2026 | log 2026-11 · GS 13. 11. |
 | Tchaj-wan | GS | **MW** (z OW) | 13. 11. 2026 | log 2026-11 · GS 13. 11. |
-| Korea (KOSPI) | GS | Cíl 7 500 (+40 % lokálně), EPS 2027 +38 % | 13. 11. 2026 | log 2026-11 · GS 13. 11. |
+| Korea (KOSPI) | GS | OW, cíl 7 500 (z 4 916 k 27. 11. +53 %), EPS 2027 +38 % | 13. 11. 2026 | log 2026-11 · GS 13. 11., GS 27. 11. (EM Weekly Kickstart) |
 | Globální akcie | MS | **Max OW** (z OW), Quality a pro-cyklické tituly; EPS ACWI 2027 +13 % | 15. 11. 2026 | log 2026-11 · MS 15. 11. (Year-Ahead) |
 | Evropa (MSCI Europe) | MS | **OW** (z EW), cíl 3 030 konec 2027 (+15 %) | 15. 11. 2026 | log 2026-11 · MS 15. 11. (Year-Ahead) |
 | Japonsko (TOPIX) | MS | **OW** (z EW), cíl 4 800 (+22 %) | 15. 11. 2026 | log 2026-11 · MS 15. 11. (Year-Ahead) |
@@ -90,6 +96,9 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Téma | Instituce | Pohled | Od | Zdroj (log) |
 |---|---|---|---|---|
+| Globální akcie – styl | GS (Oppenheimer) | „Value v Growth“: Tech na 20. percentilu valuací, hyperscaleři 19,6× (pod 20letým rozpětím) = top pick; Growth + vybrané defenzivy + beneficienti levnější ropy a nižších výnosů; Energy UW ve všech regionech; hiky Fedu o 50 bp nepravděpodobné | 25. 11. 2026 | log 2026-11 · GS 25. 11. (Equity Strategy in 10 bullets) |
+| Evropská obrana – valuace | GS (Oppenheimer) | OW potvrzen; koš 20× fwd P/E (z ~30×) při EPS +21 %, PEG ~50 % pod US; 24M P/E 18,4× stále 85. percentil | 25. 11. 2026 | log 2026-11 · GS 25. 11. (Equity Strategy in 10 bullets) |
+| Defenzivy US | MS (TIS) | Short drahé defenzivy (koš MSXXEXDF) při návratu rizika; defenzivy vs. NDX nejdražší od dot-com | 27. 11. 2026 | log 2026-11 · MS (sales) 27. 11. (Global Reflections) |
 | EU obrana – sezónnost | MS (EEMEA) | Sezónní rally evropské obrany od pol. 4Q do 1Q; čeká výrazné zrychlení německých zakázek ke konci roku, i když annualizované zakázky 2026 (~80–85 mld. EUR) jsou hluboko pod cíli 2026/27 (~118 / ~140 mld.). **Rozpor** se SG (short ITA, backlogy) | 23. 11. 2026 | log 2026-11 · MS 23. 11. (2027 EEMEA Outlook) |
 | AI infrastruktura | Alpine Macro (Ramos) | Takticky opatrně, strategicky býčí: preferuje power/grid (č. 1), hyperscalery s vlastním křemíkem, optiku; opatrně na paměti (zdvojnásobený capex, riziko převisu nabídky); 2027 shakeout neocloudů (dluhopisy CoreWeave pod 80 centy) | 25. 11. 2026 | log 2026-11 · Alpine Macro 25. 11. (TomorrowX) |
 | Tech / AI řetězec | BCA (Editors) | Snížit „krumpáče a lopaty“ AI; preferovat software a hyperscalery, polovodiče max. neutral, **UW neocloudy a paměti/hardware**; takticky ale čeká prudký odraz čipů a pamětí | 23. 11. 2026 | log 2026-11 · BCA 23. 11. (Outlook 2027) |
@@ -178,6 +187,11 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Téma | Instituce | Pohled | Od | Zdroj (log) |
 |---|---|---|---|---|
+| US kredit – AI a HY | GS (Grut) | „Třírychlostní“ trh: kvalita mimo AI drží, AI dluh pod tlakem nabídky (2027: 440 mld. USD hyperscaleři + 545 mld. project finance), CCC >1 200 bp; HY 410 bp konec 2027, defaulty 3,7 → 4 %; UW CCC. **Rozpor** s MS Patkar (HY 310 bp, defaulty 4,5 %) | 26. 11. 2026 | log 2026-11 · GS 26. 11. (Global Markets Daily) |
+| Ropa | BCA (Papic, Malakhveitchouk) | Rovnováha v Hormuzu udržitelná, Brent > 80 USD na 6–9 M; 2027 scénáře 85 / 120 / 70 USD (40–45 / 10–20 / 40–45 %). **Rozpor uvnitř BCA** s Papic/Gertken 10. 11. (short Brent) | 26. 11. 2026 | log 2026-11 · BCA 26. 11. (War Dividend) |
+| USD / zlato | Gavekal (L. Gave) | USD největší obětí aféry Nvidia (drahý, chuť na US aktiva klesá); vítězové zlato a EM dovozci energie (Indie, Čína). **Rozpor** s BCA Ibrahim (DXY 105) a Alpine | 24. 11. 2026 | log 2026-11 · Gavekal 24. 11. (The Six Trillion Dollar Man) |
+| Asijské měny a sazby | MS (Khoo, Liu) | AXJ slabé vs. USD v 1H27 (CNH/KRW/TWD relativně lepší, THB/IDR/PHP horší); 4Q27 USD/KRW 1 350, USD/CNY 6,60, USD/TWD 33,0; short MYR/TWD; výnosy AXJ nahoru v 1H27, úleva 2H27; long 10Y CGB (→ 1,4 %), pay 5Y KRW | 25. 11. 2026 | log 2026-11 · MS 25. 11. (Asia Macro Outlook) |
+| BoJ | MS (Yamaguchi) | +25 bp v prosinci a březnu na 1,75 %, pak pauza. **Rozpor** se SG (3 hiky) | 27. 11. 2026 | log 2026-11 · MS (sales) 27. 11. (Global Reflections) |
 | Globální dluhopisy 2027 | JPM (Panigirtzoglou) | Bilance poptávky a nabídky +0,4 bil. USD (čistá nabídka 4,9 → 4,3 bil.), z toho Global Agg výnos −20 bp v 2027. **Rozpor** s JPM Diamond (UST 10Y 5,05 % ve 2Q27) | 25. 11. 2026 | log 2026-11 · JPM 25. 11. (Flows & Liquidity) |
 | Bitcoin | JPM (Panigirtzoglou) | Kapitulační signály: mNAV MSTR 0,88 (rekordní minimum), odlivy z IBIT, BTC pod 60 tis. USD vs. náklady těžby ~87 tis. | 25. 11. 2026 | log 2026-11 · JPM 25. 11. (Flows & Liquidity) |
 | EM FX | GS (Alves, Fang) | EM ~10 % podhodnocené vůči USD, carry slabé; BRL levná, ale bez lokálního katalyzátoru krátkodobě underperformer; MXN až po jestřábím Banxicu; dál short ILS; KRW nejodolnější; CZK −2 % vs. USD v souladu s modelem; long BUX+ASE vs. short PX | 25. 11. 2026 | log 2026-11 · GS 25. 11. (EM FX Selloff) |
@@ -232,7 +246,7 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 | AT1 / cash | UBP | AT1 **UW** (4 → 2) kvůli Francii; cash **OW** (3 → 4) | 11. 11. 2026 | log 2026-11 · UBP 11. 11. |
 | Fed | GS | Hiky 25 bp v prosinci a březnu; konec 2027 4,13 % vs. trh 4,68 % | 18. 11. 2026 | log 2026-11 · GS 18. 11. |
 | Fed | ING | Poslední hike v prosinci na 4,25 %, škrt 4Q27 (nejholubičější) | 12. 11. 2026 | log 2026-11 · ING 12. 11. |
-| Fed / UST | BCA (Swift) | Hiky v prosinci a březnu; 2s10s flattenery, durace neutrální, 10Y FV 5,10 %; IG OW | 11. 11. 2026 | log 2026-11 · BCA 11. 11. (Swift) |
+| Fed / UST | BCA (Swift) | Prosinec „dovish hike“ (+25 bp), pak březen a hold; durace-neutrální **2s10s flattener** (teď 21 bp, inverze v 2027 pravděpodobná), na steepener až při 12M discounteru < 0; IG OW. **Rozpor** s MS (strmější křivka 2027–28) | 26. 11. 2026 | log 2026-11 · BCA 26. 11. (Get Ready For US Yield Curve Inversion), BCA 11. 11. |
 | US 10Y | GS (GOAL) | OW dluhopisy, 4,6 % YE27, preference belly a TIPS | 19. 11. 2026 | log 2026-11 · GS 19. 11. |
 | US 10Y / durace | Alpine Macro | Long TLT zatím drží, při dalším růstu cen **návrat na benchmark duraci** (z OW) | 23. 11. 2026 | log 2026-11 · Alpine Macro 23. 11., 15. a 17. 11. |
 | ECB | ING | Hike na 2,75 % v prosinci, škrt 4Q27 | 12. 11. 2026 | log 2026-11 · ING 12. 11. |
@@ -316,6 +330,7 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Firma | Instituce | Rating / cílová cena | Od | Zdroj (log) |
 |---|---|---|---|---|
+| BABA | MS (L. Wang, China strategie) | **Vyřazena z China/HK Focus List** (nahrazena Cambricon); internet a hyperscaleři dál UW, největší riziko do 1Q27 čipy a zámořský compute; rating OW / PT 180 akciového analytika v mailu nezmíněn. **Rozpor** uvnitř MS | 27. 11. 2026 | log 2026-11 · MS (sales) 27. 11. (Global Reflections) |
 | BABA | MS (kredit) | 5 z 10 nejlepších A-rated USD dluhopisů 10Y+ v listopadu (zúžení o 8–14 bp, A+/A1/A) – kredit potvrzuje rozvahu, akciový tým MS má čínský internet UW | 23. 11. 2026 | log 2026-11 · MS 23. 11. (Global Credit) |
 | MC | MS (kredit) | CDS 35 bp (+9 YTD), akcie −41 % YTD na 2. percentilu za rok – akcie padly výrazně víc, než naznačuje kredit | 23. 11. 2026 | log 2026-11 · MS 23. 11. (Global Credit) |
 | TUI1 | MS | Stock idea v Travel & Leisure (AI-bookable obsah, integrovaný model); kredit: CDS 252 bp, akcie −24 % YTD – slabší než kredit | 23. 11. 2026 | log 2026-11 · MS 22. 11. (BluePaper Europe AI), MS 23. 11. (Global Credit) |
@@ -341,6 +356,13 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 ## Log změn
 
 | Datum | Instituce | Co | Z → na | Zdroj (log) |
+| 27. 11. 2026 | MS (L. Wang) | Alibaba v China/HK Focus List | na listu → **vyřazena** (Cambricon přidán) | log 2026-11 · MS (sales) 27. 11. (Global Reflections) |
+| 27. 11. 2026 | MS (Quelch, Massuti) | EQT / Partners Group | OW → EW / EW → UW | log 2026-11 · MS (sales) 27. 11. (Global Reflections) |
+| 27. 11. 2026 | MS (Schmitz) | Evercore / Lazard | → OW / UW → OW (PT 40 → 51 USD) | log 2026-11 · MS (sales) 27. 11. (Global Reflections) |
+| 27. 11. 2026 | GS (GOAL) | Komodity (upřesnění, beze změny proti 19. 11.) | ropa OW 3M / N 12M; zlato N 3M / OW 12M | log 2026-11 · GS 27. 11. (GOAL 10 charts) |
+| 26. 11. 2026 | BCA (Papic, Malakhveitchouk) | Saúdská Arábie – suverénní dluhopisy (EM portfolio) | UW → neutral (akcie OW potvrzeny na 6–9 M) | log 2026-11 · BCA 26. 11. (War Dividend) |
+| 26. 11. 2026 | BCA (Papic, Malakhveitchouk) | Ropa – výhled | Papic/Gertken 10. 11. („tvrdě spadne“, short Brent) → Brent > 80 USD na 6–9 M, 2027 base 85 USD (short Brent formálně neuzavřen) | log 2026-11 · BCA 26. 11. (War Dividend) |
+| 24. 11. 2026 | Gavekal (Sikand, Daswani) | EM alokace | nově (předchozí stav neuveden): OW LatAm LC dluhopisy, indické financials, Korea + Tchaj-wan; UW Mexiko, čínské akcie mimo tech | log 2026-11 · Gavekal 24. 11. (EM Strategy chartbook) |
 | 27. 11. 2026 | HSBC (FX, Chew) | USD/INR konec 2026 / konec 2027 | 96 → 95 / 98 → 97 | log 2026-11 · HSBC 27. 11. (India Macro Strategy) |
 | 27. 11. 2026 | HSBC (Rates, Tan) | Indie sazby | nový obchod pay 5Y INR NDOIS | log 2026-11 · HSBC 27. 11. (India Macro Strategy) |
 | 9. 11. 2026 | HSBC (Equity Strategy) | Indie / Čína | Neutral → **OW** / → **Neutral** (zachyceno až 27. 11.) | log 2026-11 · HSBC 27. 11. (India Macro Strategy) |
