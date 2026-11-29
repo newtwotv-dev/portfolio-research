@@ -1,15 +1,16 @@
 # Rheinmetall (RHM) – dossier
 
-_Poslední aktualizace: 28. 11. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
-_Poslední deep dive: zatím ne_
+_Poslední aktualizace: 29. 11. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
+_Poslední deep dive: companies/RHM/deep-dive-v1.md (29. 11. 2026, [Claude Doc](https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx))_
 
 ## Signál
 
-**Aktuální:** 🟡 **Sledovat (CMD bez zklamání):** CMD 27. 11. resetovalo cíl tržeb 2030 na **33–37 mld. EUR** (dřív ~45 mld. operativní ambice, původně 50 mld.) při marži **~20 %**, tedy zhruba na konsenzus (~35,6 mld.). Trh reset čekal, akcie +3,3 % na 791,10 EUR. Klíčový test tedy prošel bez dalšího zklamání [Fakt, [Quartr CMD](https://web.quartr.com/m/events/683576)]. Pod povrchem ale zůstávají slabiny: nižší cílové marže Vehicle Systems (10–12 %) a Air Defence (20–22 %), kapacita SMArt 155 snížena z 1,5 na 1,1 mil. ks a výhled 2027 až v 1Q27. Na 🟢 chybí podpis Arminius a obrat FCF v Q4 [Názor] · _od 28. 11. 2026_
-**Co by ho zvrátilo:** 🟢 podpis Arminius (Boxer) v 1Q27 bez velké cenové slevy, Q4 (11. 3. 2027) s obratem pracovního kapitálu a kladným FCF, guidance 2027 (1Q27) konzistentní s cestou k 33–37 mld., nové velké rámcové zakázky na munici dlouhého dostřelu. 🔴 další posun Arminius za 1Q27, guidance 2027 pod konsenzem, pokračující pomalé přejímky munice a tlak na ceny 155mm munice (viz CSG), příměří na Ukrajině s rychlým dopadem na objednávky, marže W&A pod cílovými 28–30 %.
+**Aktuální:** 🟡 **Sledovat: držet, nepřikupovat (deep dive v1).** Vážený cíl 968 EUR (25/50/25 → 420 / 1 024 / 1 406 EUR, horizont 11/2028) dává ~10,6 % p. a. proti požadovaným 11–13 %; vážený DCF ~706 EUR. Konsenzus EPS 2027 (48 EUR) nesedí s guidance – na reportovaný EPS z guidance je P/E ~28× 2026E a ~22× 2027E a reverse DCF implikuje tržby 2030 ~31 mld. při marži 19,5 %, tedy cíle po malé srážce. Úzké hrdlo je cash conversion, ne poptávka. Tomáš 9,9 % (rámec 6–9 %, mírně nad), **Michal 10,3 % (rámec 3–5 %) → ⚡ ke zvážení redukovat k ~5 %** postupně do síly / nejpozději po 11. 3. 2027 (bear −47 % = −4,8 p. b. jeho portfolia). [Názor, deep-dive-v1] · _od 29. 11. 2026_
+**Co by ho zvrátilo:** 🟢 / přikoupit: Arminius podepsán v 1Q27 se zálohou a slevou do ~2 %, Q4 s net financial debt ≤1,45 mld. EUR, guidance 2027 tržby ≥16,5 mld. / marže ≥18,5 % / konverze ≥30 % (pak 20/50/30 ≈ 13,4 % p. a.), nebo cena pod ~650–700 EUR při nezměněných fundamentech. 🔴: třetí škrt v Q4 (W&A potřebuje marži ~36 %), Arminius za 1Q27 nebo se slevou nad 5 %, net debt na konci 2026 nad 2,0 mld., guidance 2027 pod 15,5 mld. nebo marže pod 18 %, W&A trvale pod 25 %, příměří s propadem odvolávek. Definitivně by tezi rozbila záporná konverze i v 2027 a klesající backlog.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
+| 29. 11. 2026 | 🟡 Sledovat: držet, nepřikupovat; u Michala ⚡ ke zvážení redukovat k ~5 % | Deep dive v1: vážený výnos ~10,6 % p. a. < 11–13 %, reverse DCF už počítá s cíli po malé srážce, cash conversion je úzké hrdlo; Michal převážený 2–3× | deep-dive-v1, [Claude Doc](https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx) |
 | 28. 11. 2026 | 🟡 Sledovat (potvrzeno po CMD) | Cíle 2030 33–37 mld. EUR / ~20 % v souladu s konsenzem, akcie +3,3 %; 🟢 podmíněno Arminius a FCF v Q4 | [Quartr CMD](https://web.quartr.com/m/events/683576) |
 | 19. 11. 2026 | 🟡 Sledovat | Onboarding. Snížený výhled 2026 (5. 11.), série škrtů cílových cen (GS, Citi, BofA, Berenberg, Bernstein), akcie na 52W minimu. Výchozí stav do deep dive | [Quartr Q3 2026](https://web.quartr.com/m/events/535888), [aktiencheck 18. 11.](https://aktiencheck.de/artikel/rheinmetall-aktie-prognose-goldman-kappt-auf-1350-euro-berenberg-auf-900-was) |
 
@@ -17,10 +18,10 @@ _Poslední deep dive: zatím ne_
 
 | Účet | Vlastník | Počet | Prům. cena | Měna | Váha v portfoliu vlastníka |
 |---|---|---|---|---|---|
-| t212_tomas (Trading 212) | Tomáš | 0,73386841 | 808,22 | EUR | **9,4 %** (k 17. 11. 2026, `tools/portfolio.py`) |
-| t212_michal (Trading 212) | Michal | 0,0851247 | 1 064,05 | EUR | **9,6 %** (k 17. 11. 2026, `tools/portfolio.py`) |
+| t212_tomas (Trading 212) | Tomáš | 0,73386841 | 808,22 | EUR | **9,9 %** (k 27. 11. 2026, `tools/portfolio.py`) |
+| t212_michal (Trading 212) | Michal | 0,0851247 | 1 064,05 | EUR | **10,3 %** (k 27. 11. 2026, `tools/portfolio.py`) |
 
-Nerealizovaný P&L při 742,10 EUR (poslední kurz 18. 11.): Tomáš cca −8 %, Michal cca −30 %. [Fakt, výpočet] Obrana celkem (CSG, RHM, TKMS, SMSH) tvoří zhruba 25 % Tomášova a 14 % Michalova portfolia (briefs/alerts/2026-11-18.md). Michal má RHM jako největší jednotlivou akcii.
+Nerealizovaný P&L při 791,10 EUR (close 27. 11.): Tomáš −2,1 %, Michal −25,7 %. [Fakt, `tools/portfolio.py`] Obrana celkem (CSG, RHM, TKMS, SMSH) tvoří 26,4 % Tomášova (limit 25 %) a 15,4 % Michalova portfolia. Michal má RHM jako největší jednotlivou akcii.
 
 ## Snapshot
 
@@ -46,17 +47,21 @@ Rheinmetall je největší německá zbrojovka: dělostřelecká a tanková muni
 
 **Tomášova teze:** (doplnit)
 
+**Teze z deep dive v1 (29. 11. 2026):** Trh i sell-side čtou RHM jako „levnou obranu za 16× zisku 2027“, ale na reportovaný zisk z guidance stojí ~22× 2027E a reverse DCF ukazuje, že cena už počítá s tržbami 2030 ~31 mld. EUR při marži 19,5 %. Upside potřebuje obrat cash conversion v 2027 (Arminius, vrchol capexu) a důkaz, že růst po 2030 nekončí. Variant perception mírná, spíš opatrná („férově oceněno, ne levné“). [Názor]
+
 **Pracovní teze / variant perception:** Trh přešel od „růst za každou cenu“ k obavám o vrchol cyklu. Akcie spadla asi o 62 % z maxima a P/E 2027e je kolem 16x (konsenzus EPS MarketScreener), přestože GS drží EU obranu OW s fwd P/E sektoru ~20x (GS, 13. 11. 2026). Problémy 2026 jsou z velké části časové: posun Arminius do 2027, pomalejší přejímky munice a pracovní kapitál, který se má otočit v Q4. Backlog přitom roste a podíl pevných objednávek stoupl na 70 %. Pokud CMD 27. 11. dá realistické, i když nižší cíle 2030 a Arminius se podepíše v 1Q27, je dnešní cena atraktivní. Protiargument: zrušení F126, pokles nominací v Q3 o 13 %, škrty odhadů provozního zisku 2030 (podle FT ~−25 % za 6 měsíců, viz themes.md), tlak na ceny standardní munice (CSG) a riziko příměří na Ukrajině. Edge existuje jen tehdy, pokud deep dive ukáže, že cíle po CMD jsou konzervativní a cash conversion se v 2027 vrátí. [Názor]
 
 **Scénáře** (z posledního deep dive):
 
 | Scénář | Pravděpodobnost | Cílová cena | Klíčový předpoklad |
 |---|---|---|---|
-| Bear | – | – | doplní deep dive |
-| Base | – | – | doplní deep dive |
-| Bull | – | – | doplní deep dive |
+| Bear | 25 % | 420 EUR (−47 %) | Arminius dál posunut / velká sleva, odvolávky munice stagnují, ceny tlačí CSG a Ukrajina, W&A marže ~22 %, konverze 20–40 %, P/E 11× |
+| Base | 50 % | 1 024 EUR (+29 %) | Arminius 1Q–2Q27 se zálohou, tržby 2030 ~31 mld. / 19,5 %, konverze 35 → 50 %, P/E 16× |
+| Bull | 25 % | 1 406 EUR (+78 %) | cíle 35 mld. / 20 % splněny, XM30 nebo velký export, konverze 45–55 %, P/E 19× |
 
-**Potvrdí:** CMD s cíli 2030, které konsenzus nezklamou, Q4 s kladným FCF a obratem NWC, podpis Arminius v 1Q27, rozhodnutí US Army o XM30 v 2027. · **Vyvrátí:** další snížení výhledu, propad nominací, posun Arminius za 1Q27, tlak na ceny munice. [Názor]
+Vážený cíl 968 EUR (+22 % za 2 roky, ~10,6 % p. a.) vs. požadovaných 11–13 % p. a.; Buy (+50 % váženě) pod ~646 EUR. Horizont do 11/2028. [Odhad, `valuation-v1.py`]
+
+**Potvrdí:** podpis Arminius v 1Q27 se zálohou a slevou do ~2 %, net financial debt ke konci 2026 ≤1,45 mld. EUR, guidance 2027 tržby ≥16,5 mld. / marže ≥18,5 % / konverze ≥30 %, W&A marže ≥27 % a dohnané přejímky munice, book-to-bill ≥1,2×. · **Vyvrátí:** třetí škrt v Q4, Arminius za 1Q27 nebo se slevou nad 5 %, net debt nad 2,0 mld., guidance 2027 pod 15,5 mld. nebo marže pod 18 %, příměří s propadem odvolávek munice. [Názor, deep-dive-v1]
 
 ## KPI ke sledování
 
@@ -83,6 +88,9 @@ FY2026: tržby **~13,2 mld. EUR (dřív 13,7–14,2 mld.)**, operating marže **
 
 | Datum | Událost | Proč na tom záleží |
 |---|---|---|
+| 30. 11. 2026 | RHM na investorské konferenci | potvrzení Q4 cash a Arminius v 1Q27 (aktiencheck 27. 11.) |
+| prosinec 2026 | Rozpočtový výbor Bundestagu (25mil. předlohy), zakázky po schválení rozpočtu 2027 (obrana 139,4 mld. EUR, +29 %) | velké zakázky mimo Arminius |
+| 17.–18. 12. 2026 | EU summit k financování Ukrajiny 2027 | 45 mld. EUR úvěru vč. vojenské části potřebuje jednomyslnost |
 | 1Q 2027 | Guidance 2027 | První rok cesty k cílům 2030 (33–37 mld. EUR, ~20 %); CMD 27. 11. proběhlo ([Quartr](https://web.quartr.com/m/events/683576)) |
 | 1Q 2027 | Podpis Arminius (Boxer) po cenových auditech | Posun tržeb a záloh do 2027, cesta k backlogu 100 mld. EUR |
 | 11. 3. 2027 | Výsledky Q4/FY 2026 | Obrat pracovního kapitálu, FCF, dividenda. [Quartr](https://web.quartr.com/m/events/763869) |
@@ -102,6 +110,7 @@ FY2026: tržby **~13,2 mld. EUR (dřív 13,7–14,2 mld.)**, operating marže **
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 24.–27. 11. 2026 | Barclays (Osorio) / SRH AlsterResearch / GS (Oppenheimer) | Barclays Overweight, 2 000 → **1 340 EUR** (dřív neověřené, nyní potvrzeno dvěma zdroji). SRH Buy, 1 050 → **1 000 EUR** (vrchol tržeb 34,4 mld. v 2030, pak ~29 mld. v 2033). GS 25. 11.: koš EU obrany de-rating z ~30× na 20× při EPS +21 %, OW | web: [it-boltwise](https://www.it-boltwise.de/rheinmetall-festigt-erholung-analysten-senken-ziele-bleiben-aber-zuversichtlich.html), [4investors](https://www.4investors.de/nachrichten/boerse.php?sektion=stock&ID=193658); log 2026-11 · GS 25. 11. |
 | 27. 11. 2026 | RBC (Moody) / JPM (Perry) / Jefferies (Lemarie) | Po CMD: RBC Outperform, 1 300 EUR (cíle splnily očekávání, škrt byl v ceně). JPM Neutral, 1 150 EUR (tržby věrohodnější, marže ~20 % hlavně u W&A pořád ambiciózní, nejde o „clearing event“). Jefferies Buy, 1 100 EUR (katalyzátor je plnění zakázek a podpis Arminius). Konsenzus 22 analytiků ~1 283 EUR (MarketScreener) | web: [ariva/dpa-AFX](https://www.ariva.de/news/aktie-im-fokus-2-rheinmetall-ziele-erfuellen-die-erwartungen-12222637), [finanzen.net](https://www.finanzen.net/analyse/rheinmetall_outperform-rbc_capital_markets_1123505), [MarketScreener](https://www.marketscreener.com/news/rheinmetall-targets-meet-expectations-stock-up-ce7851d9dc88f621) |
 | 27. 11. 2026 | Gavekal (Gemehl, Gudmundsson) | Ukrajině chybí v 2027 70 mld. EUR, financování EU nejisté (HU/SK/CZ/BG, veto Merze), po 2027 riziko blokace Le Penovou (nepřímo, ukrajinské zakázky) | log 2026-11 · Gavekal 27. 11. |
 | 26. 11. 2026 | RBC (Moody) | Cíl 1 600 → 1 300 EUR, Outperform; snížení cílů 2030 na CMD (konsenzus ~35,6 mld. EUR tržeb vs. dosavadních ~50 mld.) už je podle RBC víc než v ceně | web: [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/rheinmetall-gains-3-5-prozent-as-rbc-signals-the-bad-news-is-already-in-the-price/70559729), [investing.de](https://de.investing.com/news/stock-market-news/rheinmetallaktie-kapitalmarkttag-heute--35-statt-50-mrd-euro-erwartet-3787500) |
@@ -136,6 +145,7 @@ FY2026: tržby **~13,2 mld. EUR (dřív 13,7–14,2 mld.)**, operating marže **
 | 25. 11. 2026 | 24. 11. Xetra 734,50 EUR (+1,3 %) před CMD 27. 11.; Barclays (Osorio) drží Overweight a od CMD čeká cíle 2030 tržby 35–40 mld. EUR při marži ~19 % (titulek o snížení cíle Barclays o 660 EUR neověřen). BMW a RHM podle titulků plánují společný obchod se surovinami. [Fakt] | [finanzen.net](https://www.finanzen.net/nachricht/aktien/anstehender-kapitalmarkttag-rheinmetall-aktie-zieht-an-barclays-erwartet-impulse-fuer-erholung-durch-kapitalmarkttag-auch-renk-co-fester-16083571) |
 | 27. 11. 2026 | 26. 11. Xetra 765,70 EUR (+4,1 %, 4. růstový den, DAX +2,1 %) den před CMD. RBC (Moody) cíl 1 600 → 1 300 EUR, Outperform: čeká snížení cílů 2030 mírně nad konsenzem 35,6 mld. EUR a považuje ho za víc než zaceněné. CMD 27. 11. od 10:00 SEČ (webcast); nové cíle v době běhu (06:50 SEČ) ještě nezveřejněny – zpracuje příští běh | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-eurostoxx50-gewinner-am-abend-plus-41-prozent-die-neuen-ziele), [investing.de](https://de.investing.com/news/stock-market-news/rheinmetallaktie-kapitalmarkttag-heute--35-statt-50-mrd-euro-erwartet-3787500), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/rheinmetall-gains-3-5-prozent-as-rbc-signals-the-bad-news-is-already-in-the-price/70559729) |
 | 28. 11. 2026 | **CMD 27. 11.:** cíle 2030 tržby 33–37 mld. EUR (z ~45 mld.), marže ~20 %, cash conversion >50 %, dividenda 35–40 %; segmentové cíle (VS 10–12 %, AD 20–22 %, W&A 28–30 %); kapacita SMArt 155 1,5 → 1,1 mil. ks, 90 % dlouhý dostřel; guidance 2027 v 1Q27; Arminius – spor o slevu (~200 mil. na ~18 mld.). Xetra 27. 11. 791,10 EUR (+3,32 %, nejlepší v DAXu, rozpětí 777,50–814). Lynx Rumunsko 66 ks (~738 mil. EUR). RBC/JPM/Jefferies cíle beze změny. Signál 🟡 potvrzen (CMD bez zklamání, 🟢 až s Arminius a FCF). Deep dive v1 (první ve frontě) odložen kvůli alertu na příští běh bez alertu | [Quartr CMD](https://web.quartr.com/m/events/683576), [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-dax-gewinner-325-auf-79060-euro-kapitalmarkttag-sorgt-fuer), [ariva/dpa-AFX](https://www.ariva.de/news/aktie-im-fokus-2-rheinmetall-ziele-erfuellen-die-erwartungen-12222637) |
+| 29. 11. 2026 | **Deep dive v1:** 🟡 držet, nepřikupovat; u Michala ⚡ ke zvážení redukovat k ~5 %. Scénáře 25/50/25 → 420 / 1 024 / 1 406 EUR, vážený cíl 968 EUR (~10,6 % p. a. vs. 11–13 %), vážený DCF ~706 EUR. Přepočet EPS (2026E ~28, 2027E ~36 EUR vs. konsenzus 33 / 48), reverse DCF tržby 2030 ~31 mld. / 19,5 %. Auditor Deloitte od FY2020, menšiny 14,6 % zisku. Teze, scénáře, Potvrdí/Vyvrátí a katalyzátory aktualizovány; refresh po FY2026 (11. 3. 2027) nebo dřív při podpisu Arminius | deep-dive-v1, [Claude Doc](https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx) |
 
 ## Zdroje
 

@@ -14,6 +14,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | ~29. 11. 2026 | lock-up | TNEK – uvolnění 1M lock-upů | free float 31 % → 47 % [Odhad] | Eugene IPO report, 7. 10. 2026 |
 | 26. 11. 2026 | earnings | SMSH – výsledky Q3 2026 – **proběhlo** | tržby 17,7 mil. USD (+119 %), hrubá marže 59 %, čistý zisk 6,2 mil., výhled 2026 52–54 mil.; akcie +~25 % (alert 27. 11.) | [Globes](https://www.globes.co.il/news/article.aspx?did=1001565121) |
 | do 30. 11. 2026 | restrukturalizace | TKCC – nový návrh k francouzské jednotce pro úřad práce (po zrušeném prodeji Mutares) | malé, test správy portfolia | ad-hoc-news, 20. 11. 2026 |
+| 30. 11. 2026 | konference | RHM – vystoupení na investorské konferenci | potvrzení Q4 cash a Arminius (deep dive v1) | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-fuenf-gewinntage-in-folge-738-millionen-aus-rumaenien-jetzt) |
 | 1. 12. 2026 | makro | Flash HICP eurozóny (listopad), US ISM výroba | ECB 17. 12. | [ECB](https://www.ecb.europa.eu/press/calendars/statscal/ges/html/sthicp.en.html) |
 | 1. 12. 2026 | konference | MU – UBS Global Technology and AI Conference | | [Quartr](https://web.quartr.com/m/events/801563) |
 | 1. 12. 2026 | dividenda | MC – ex-dividenda 5,50 EUR | potvrzeno i Zonebourse | MarketScreener, Zonebourse |
@@ -30,6 +31,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 9. 12. 2026 | earnings | TUI1 – výsledky FY 2026 + výhled FY27, výroční zpráva, konference pro analytiky | guidance upr. EBIT 1,2–1,3 mld. EUR | Quartr event 691155, ad-hoc-news 20. 11. |
 | 10. 12. 2026 | makro | US CPI (listopad) | | [BLS](https://www.bls.gov/schedule/2026/12_sched_list.htm) |
 | 15. 12. 2026 | kapitál | VST – splacení prioritních akcií Series B | | [Quartr](https://web.quartr.com/m/sources/s57190659509) |
+| 17.–18. 12. 2026 | politika | EU summit – financování Ukrajiny 2027 (45 mld. EUR), MFF | RHM, CSG (ukrajinské zakázky); summit 26.–27. 11. bez dohody | Gavekal 27. 11., [Latin Times](https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926) |
 | 16.–17. 12. 2026 | makro | ECB – rozhodnutí o sazbách | trh čeká depo 2,75 % (z 2,50 %); MS čeká 3,00 % v březnu | [ECB](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html) |
 | 17. 12. 2026 | earnings | MU – výsledky FQ1 FY27 | guidance tržby 61,5 ± 1,5 mld. USD; Quartr 23. 11.: 17. 12. 21:30 UTC (po close), dřív uváděno 16. 12. | [Quartr](https://web.quartr.com/m/events/760934) |
 | prosinec 2026 / leden 2027 | guidance | CSG – guidance 2027 | CFO: „at the year end“ | Quartr, 9M call |
