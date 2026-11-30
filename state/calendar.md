@@ -19,14 +19,17 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 1. 12. 2026 | konference | MU – UBS Global Technology and AI Conference | | [Quartr](https://web.quartr.com/m/events/801563) |
 | 1. 12. 2026 | dividenda | MC – ex-dividenda 5,50 EUR | potvrzeno i Zonebourse | MarketScreener, Zonebourse |
 | 2. 12. 2026 | konference | AQST – Piper Sandler Healthcare Conference (prezentace CEO) | 10:30 ET | [Quartr](https://web.quartr.com/m/events/805506) |
+| 2. 12. 2026 | makro | Brazílie – HDP Q3 | konsenzus −0,3 % q/q; NU, INTR (po jmenování ministra Trabuca) | [Rio Times](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/) |
+| 3. 12. 2026 | politika | Jensen Huang (Nvidia) před senátním výborem pro bankovnictví, 16:00 SEČ | správa Nvidie, exportní kontroly; MU, AI hardware | [Newsquawk](https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election) |
 | prosinec 2026 | regulace | VST – ERCOT určí způsobilost base-load zdrojů („batch zero“) | klíčové pro texaská DC | MS, 6. 11. 2026 |
-| 4. 12. 2026 | makro | US NFP (listopad) | trh práce před FOMC | [BLS](https://www.bls.gov/schedule/2026/12_sched_list.htm) |
+| 4. 12. 2026 | makro | US NFP (listopad) | konsenzus +90 tis., nezaměstnanost 4,1 %, mzdy +0,3 % m/m; poslední velké číslo před FOMC | [Newsquawk](https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election), Hawkeye 29. 11. |
+| 4. nebo 11. 12. 2026 | index | Rebalancing Hang Seng indexů (HSTECH 30 → 50 členů) | >12,5 mld. USD pasivních toků; BABA | GS China Kickstart, 28. 11. 2026 |
 | 7.–9. 12. 2026 | lock-up | LIME – konec 160denního lock-upu po IPO (~40,1 mil. akcií bez Uberu) | ~60 % akcií v oběhu, GS/JPM mohou uvolnit dřív; dřív chybně ~27. 12. | [S-1/A](https://www.sec.gov/Archives/edgar/data/0001699963/000162828026044471/neutronholdingsinc-sx1a1.htm), [Brimind](https://brimindinvest.com/lockup-radar/lime) |
 | 7. 12. 2026 | earnings | TKMS – výsledky FY 2025/26 | ráno | [Quartr](https://web.quartr.com/m/events/401365) |
 | 7. 12. 2026 | earnings | TKCC – předběžné výsledky FY 2025/26 (první po spin-offu) | quiet period 23. 11.–6. 12.; v Quartru zatím není | [IR tk accelis](https://www.investors.tkaccelis.com/) |
 | 8. 12. 2026 | earnings | TKA – výsledky FY 2025/26 + výhled 2026/27 | 06:30 CET; FCF, plán pro ocel, dividenda | [Quartr](https://web.quartr.com/m/events/722119) |
 | 8. 12. 2026 | investor day | NU – první Investor Day | dlouhodobá strategie | [Quartr](https://web.quartr.com/m/events/744463) |
-| 8.–9. 12. 2026 | makro | FOMC (Fed) – rozhodnutí o sazbách | trh čeká +25 bp, Waller zmínil i +50 bp; dopad SOFI, VTS, IBKR | Hawkeye 18. 11., Gavekal 16. 11. |
+| 8.–9. 12. 2026 | makro | FOMC (Fed) – rozhodnutí o sazbách | +25 bp v cenách na 94–98 % (Polymarket/FedWatch 27.–29. 11.), leden ~66 %; Waller zmínil +50 bp; dopad SOFI, NU, VTS, IBKR, biotech | Market Brief 30. 11. |
 | 9. 12. 2026 | kapitál | MU – konec omezení z CHIPS Act | vedení chce přebytečnou hotovost vracet akcionářům (možný buyback) | [Quartr](https://web.quartr.com/m/sources/s329493047807869614976) |
 | 9. 12. 2026 | earnings | TUI1 – výsledky FY 2026 + výhled FY27, výroční zpráva, konference pro analytiky | guidance upr. EBIT 1,2–1,3 mld. EUR | Quartr event 691155, ad-hoc-news 20. 11. |
 | 10. 12. 2026 | makro | US CPI (listopad) | | [BLS](https://www.bls.gov/schedule/2026/12_sched_list.htm) |
@@ -47,6 +50,8 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | kdykoliv | regulace | GUTS – rozhodnutí Nasdaq Hearings Panelu o listingu | cena pod 1 USD od 27. 10. | SEC 10-Q 3Q26 |
 | 7. 12. 2026 | dividenda | PFE – výplata čtvrtletní dividendy | record date byl 6. 11. | [Fool](https://www.fool.com/investing/2026/11/19/pfizer-will-pay-its-352nd-straight-quarterly-divid/) |
 | 29. 12. 2026 | lock-up | TNEK – uvolnění 2M lock-upů | ~13 % akcií, free float → ~60 % | [ipokorea](https://ipokorea.kr/lockup), Eugene IPO report |
+| 10.–11. 1. 2027 | politika | Konec US–čínského příměří z Busanu | bez prodloužení možné clo až 65 % na část zboží (Gavekal); BABA | Gavekal 27. 11., MS Public Policy 23. 11. |
+| 25. 1. 2027 | politika | Slyšení k clům podle Section 301 (14 partnerů) | dřív nebudou účinná; BABA, MC, evropský průmysl | Hawkeye 25. 11. |
 | 15. 12. 2026 | dividenda | VTS – record/ex-date dividendy 0,4375 USD (výplata 31. 12.) | FCF Q3 dividendu nepokryl | [Q3 release](https://finviz.com/news/413530/vitesse-energy-announces-third-quarter-2026-results) |
 | ~15. 12. 2026 | guidance | PFE – guidance 2027 | LOE, IRA, MFN; CFO: „kolem poloviny prosince“ | [Quartr](https://web.quartr.com/m/sources/s88719764388669426303097) |
 | 1. 1. 2027 | cena | IOVA – zdražení Amtagvi +9 %, Proleukin +7 % | | Quartr (Jefferies, 16. 11. 2026) |
