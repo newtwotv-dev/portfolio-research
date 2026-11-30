@@ -1,6 +1,6 @@
 # Vitesse Energy (VTS) – dossier
 
-_Poslední aktualizace: 20. 11. 2026 · Tier: A · Skupina: Energie · Quartr: [Vitesse (id 14225)](https://web.quartr.com/m/companies/14225) · IR: [vitesse-energy.com](https://www.vitesse-energy.com)_
+_Poslední aktualizace: 30. 11. 2026 · Tier: A · Skupina: Energie · Quartr: [Vitesse (id 14225)](https://web.quartr.com/m/companies/14225) · IR: [vitesse-energy.com](https://www.vitesse-energy.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -129,6 +129,7 @@ VTS jmenovitě v research logu nefiguruje. Níže jen makro kontext ropy a plynu
 |---|---|---|
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Deep dive – onboarding |
 | 20. 11. 2026 | Novinky od 18. 11.: bez firemních zpráv. Close 19. 11. 14,55 USD (−0,4 %), 18. 11. 14,61 USD. Těsně nad 52W minimem 14,40 | [Yahoo](https://finance.yahoo.com/quote/VTS?p=VTS) |
+| 30. 11. 2026 | OPEC+ 29. 11.: kvóty na 2027 nestanovil (rozhodnutí do 6. 6. 2027), dobrovolné škrty 7 zemí podle neověřených zpráv beze změny; ropa v pondělí v Asii jen mírně (WTI ~83 USD, listopad ~−20 %). Nejistota nabídky 2027 trvá, signál beze změny | [digg/OPEC](https://digg.com/world-business/lh71mxdw), [tradersagency](https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets), [Business Recorder](https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports) |
 
 ## Zdroje
 

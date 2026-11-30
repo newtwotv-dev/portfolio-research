@@ -10,8 +10,8 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 26. 11. 2026 | makro | US Thanksgiving (trhy zavřené), zápis ECB; 27. 11. zkrácený obchod do 13:00 ET | | newsquawk / Hawkeye 22. 11. |
 | 27. 11. 2026 | CMD | RHM – Capital Markets Day – **proběhlo** | cíle 2030 tržby 33–37 mld. EUR, marže ~20 %, cash conversion >50 %; guidance 2027 v 1Q27; akcie +3,3 % na 791,10 EUR (alert 28. 11.) | [Quartr](https://web.quartr.com/m/events/683576) |
 | 27. 11. 2026 | makro | Francie flash CPI (listopad) – **proběhlo** | výsledek v tomto běhu nedohledán (oček. 3,8 %) – ECB, #france-fiscal | Simply Wall St 23. 11. |
-| 29. 11. 2026 | makro | OPEC+ (7 zemí s dobrovolnými škrty; plus kvóty 2027) | VTS +, TUI1 − při prodloužení škrtů; výsledek v době běhu (ráno 29. 11.) ještě nebyl – zkontrolovat v Market Briefu 30. 11.; severomořská stávka 24 h od 29. 11. (Hawkeye 27. 11.) | [OPEC](https://www.opec.org/pr-detail/2033620-1-november-2026.html) |
-| ~29. 11. 2026 | lock-up | TNEK – uvolnění 1M lock-upů | free float 31 % → 47 % [Odhad] | Eugene IPO report, 7. 10. 2026 |
+| 29. 11. 2026 | makro | OPEC+ (7 zemí s dobrovolnými škrty; kvóty 2027) – **proběhlo** | kvóty 2027 nestanoveny, rozhodnutí do 6. 6. 2027 (posouzení max. kapacity); dobrovolné škrty na leden podle neověřených zpráv beze změny; ropa v Asii 30. 11. jen mírně (VTS, TUI1) | [digg/OPEC](https://digg.com/world-business/lh71mxdw), [tradersagency](https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets) |
+| 29. 11. 2026 | lock-up | TNEK – uvolnění 1M lock-upů – **proběhlo** | 1 785 498 akcií (16,0 %), free float ~47 %; 30. 11. akcie +16 % (13:30 KST) | [Infostock](https://www.infostockdaily.co.kr/news/articleView.html?idxno=219146) |
 | 26. 11. 2026 | earnings | SMSH – výsledky Q3 2026 – **proběhlo** | tržby 17,7 mil. USD (+119 %), hrubá marže 59 %, čistý zisk 6,2 mil., výhled 2026 52–54 mil.; akcie +~25 % (alert 27. 11.) | [Globes](https://www.globes.co.il/news/article.aspx?did=1001565121) |
 | do 30. 11. 2026 | restrukturalizace | TKCC – nový návrh k francouzské jednotce pro úřad práce (po zrušeném prodeji Mutares) | malé, test správy portfolia | ad-hoc-news, 20. 11. 2026 |
 | 30. 11. 2026 | konference | RHM – vystoupení na investorské konferenci | potvrzení Q4 cash a Arminius (deep dive v1) | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-fuenf-gewinntage-in-folge-738-millionen-aus-rumaenien-jetzt) |
@@ -46,7 +46,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 3. 12. 2026 | dividenda | MC – výplata zálohy dividendy 5,50 EUR | ex-div 1. 12. | [Quartr H1](https://web.quartr.com/m/sources/s333713042019381349055) |
 | kdykoliv | regulace | GUTS – rozhodnutí Nasdaq Hearings Panelu o listingu | cena pod 1 USD od 27. 10. | SEC 10-Q 3Q26 |
 | 7. 12. 2026 | dividenda | PFE – výplata čtvrtletní dividendy | record date byl 6. 11. | [Fool](https://www.fool.com/investing/2026/11/19/pfizer-will-pay-its-352nd-straight-quarterly-divid/) |
-| ~29. 12. 2026 | lock-up | TNEK – uvolnění 2M lock-upů | free float → 60 % [Odhad] | Eugene IPO report |
+| 29. 12. 2026 | lock-up | TNEK – uvolnění 2M lock-upů | ~13 % akcií, free float → ~60 % | [ipokorea](https://ipokorea.kr/lockup), Eugene IPO report |
 | 15. 12. 2026 | dividenda | VTS – record/ex-date dividendy 0,4375 USD (výplata 31. 12.) | FCF Q3 dividendu nepokryl | [Q3 release](https://finviz.com/news/413530/vitesse-energy-announces-third-quarter-2026-results) |
 | ~15. 12. 2026 | guidance | PFE – guidance 2027 | LOE, IRA, MFN; CFO: „kolem poloviny prosince“ | [Quartr](https://web.quartr.com/m/sources/s88719764388669426303097) |
 | 1. 1. 2027 | cena | IOVA – zdražení Amtagvi +9 %, Proleukin +7 % | | Quartr (Jefferies, 16. 11. 2026) |

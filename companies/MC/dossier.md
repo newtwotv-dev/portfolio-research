@@ -1,6 +1,6 @@
 # LVMH (MC) – dossier
 
-_Poslední aktualizace: 25. 11. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
+_Poslední aktualizace: 30. 11. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -106,6 +106,8 @@ Kontext H1 2026: tržby 38,6 mld. EUR (+2 % org.), provozní zisk 8,7 mld. (mar�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 27. 11. 2026 | JPM, Jefferies | Snížení cílových cen: **JPM 500 → 455 EUR**, **Jefferies 415 → 380 EUR**, ratingy beze změny (JPM zůstává pozitivní, Jefferies cíl pod cenou ~401 EUR) – banky se připravují na slabý konec roku [Fakt] | web: [Börse Express](https://www.boerse-express.com/news/articles/lvmh-aktie-jpmorgan-stutzt-das-kursziel-auf-455-euro-967419), [it-boltwise](https://www.it-boltwise.de/lvmh-ueber-broker-zielen-jefferies-und-jpmorgan-senken-ratings-bleiben.html) |
+| 29. 11. 2026 | Bloomberg (zpráva) | Louis Vuitton chystá výměnu šéfa pro pevninskou Čínu (D. DiCicco) kvůli prudkému propadu tržeb [Fakt, zpráva médií] | web: [Investing/Bloomberg, 29. 11.](https://ca.investing.com/news/company-news/louis-vuitton-to-replace-china-chief-dicicco-amid-steep-sales-slump--bloomberg-4984263) |
 | 23. 11. 2026 | MS (Global Credit) | Screen akcie vs. kredit: CDS 35 bp (Aa3, +9 bp YTD), akcie 382 EUR −41 % YTD na 2. percentilu za rok – akcie padly výrazně víc, než naznačuje kredit | log 2026-11 · MS 23. 11. (Global Credit) |
 | 22. 11. 2026 | MS (BluePaper Europe AI) | Luxus v AI rankingu „limited“ – AI není trvalá výhoda, tailwind jen efekt bohatství z AI | log 2026-11 · MS 22. 11. (BluePaper Europe AI) |
 | 19. 11. 2026 | Konsenzus (Zonebourse) | 27 analytiků „Accumuler“, cíl 491 EUR. Ex-div 5,50 EUR 1. 12. | state/calendar.md (Tracker 19. 11.) |
@@ -131,6 +133,7 @@ Kontext H1 2026: tržby 38,6 mld. EUR (+2 % org.), provozní zisk 8,7 mld. (mar�
 |---|---|---|
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Quartr, research log, web |
 | 25. 11. 2026 | Představenstvo Christian Dior 23. 11. schválilo fúzi Agache do Dioru (zjednodušení kontrolní struktury Arnaultů nad LVMH, ohlášeno 24. 9.); následovat má hotovostní nabídka na Dior za 95 % NAV v 1Q27, hlasování akcionářů Dioru 30. 12. Pro akcionáře LVMH bez přímého dopadu na čísla, posiluje kontrolu rodiny. [Fakt/Názor] | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/lvmh-stock-dior-board-approves-agache-merger-tied-to-lvmh-stake/70549357), [Business Standard](https://www.business-standard.com/world-news/arnault-tightens-control-on-lvmh-with-simpler-holding-structure-126092401515_1.html) |
+| 30. 11. 2026 | JPM (500 → 455 EUR) a Jefferies (415 → 380 EUR) 27. 11. snížily cíle, ratingy beze změny; LV podle Bloombergu mění šéfa pro Čínu kvůli propadu tržeb. Potvrzuje slabou čínskou klientelu (bod 🔴 „Asie bez Japonska“ zatím bez nových čísel). Signál 🟡 beze změny – nejde o změnu ratingu, není důvod k alertu [Názor]. Ex-div 5,50 EUR 1. 12. | web (Börse Express, it-boltwise, Investing/Bloomberg) |
 
 ## Zdroje
 

@@ -1,6 +1,6 @@
 # TUI AG (TUI1) – dossier
 
-_Poslední aktualizace: 21. 11. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
+_Poslední aktualizace: 30. 11. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -122,6 +122,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 | Datum | Změna | Zdroj |
 |---|---|---|
 | 21. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
+| 30. 11. 2026 | Handelsblatt (29. 11.): CEO Ebel chce TUI víc profilovat jako hotely, výletní lodě a volný čas (strategie, ne guidance) – detail čekat 9. 12. s výsledky FY26. OPEC+ 29. 11. kvóty 2027 odložil na červen, ropa beze změny trendu (listopad ~−20 %, pro TUI příznivé). Signál beze změny | [Börse Express, 29. 11.](https://www.boerse-express.com/news/articles/tui-aktie-ebel-will-den-konzern-neu-aufstellen-967951), [digg/OPEC](https://digg.com/world-business/lh71mxdw) |
 
 ## Zdroje
 
