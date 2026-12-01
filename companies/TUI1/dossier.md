@@ -102,6 +102,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 30. 11. 2026 | MS (kredit) / SG | MS: CDS 248 bp (BB3, z 252), akcie −24 % YTD, v EU screenu „nejdražší CDS vůči akciím“; Zavolock preferuje tituly citlivé na otevření Hormuzu. SG: přes Hormuz teče jen ~17 % normálu produktů, jet fuel cca 40 % nad Brentem, letenky dál zdraží (negativní) | log 2026-11 · MS 30. 11. (Global Credit), SG 30. 11. (Commodity Compass, European Economic Outlook) |
 | 23. 11. 2026 | MS (Global Credit) | Screen akcie vs. kredit: CDS 252 bp (+17 bp YTD), akcie −24 % YTD – akcie slabší než kredit | log 2026-11 · MS 23. 11. (Global Credit) |
 | 22. 11. 2026 | MS (BluePaper Europe AI) | TUI jako stock idea v Travel & Leisure: integrovaný model a AI-bookable obsah (Mindtrip, ChatGPT app); package holidays ale střední riziko agentické disrupce, v Europe AI 50 není | log 2026-11 · MS 22. 11. (BluePaper Europe AI) |
 | 20. 11. 2026 | SG | Multi Asset Outlook 2027: Brent k 80 USD, long globální aerolinky → pozitivní pro cestovní ruch (TUI1 +) | log 2026-11 · SG 20. 11. |

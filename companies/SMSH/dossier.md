@@ -131,6 +131,7 @@ SMSH sell-side pokrytí nemá. V logu je jen makro kontext (#israel, #eu-defense
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 1. 12. 2026 | Nová zakázka ~1,1 mil. USD od MO nejmenované evropské země NATO (první zákazník v zemi): SMASH 3000 SA proti dronům, dodávka Q2/2027, opce na SMASH X4 a HOPPER do konce 2028 (~2 % výhledu tržeb 2026, strategicky další země NATO) [Fakt]. Akcie 30. 11. vnitrodenně 1 733 ag. (+3,2 %). 26. 11. Hakshara Participations prodala 60 000 akcií za 1 608 ag. (blok). Signál beze změny | [Bizportal](https://www.bizportal.co.il/capitalmarket/news/article/20050979), [Raksha Anirveda](https://raksha-anirveda.com/smart-shooter-secures-contract-worth-1-1-million-with-a-new-customer-a-european-nato-member-nation/), [Globes](https://www.globes.co.il/portal/instrument.aspx?instrumentid=640583) |
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Deep dive – onboarding |
 | 27. 11. 2026 | **Výsledky Q3 (26. 11.)**: tržby 17,7 mil. USD (+119 %), hrubá marže 59 %, čistý zisk 6,2 mil., výhled 2026 52–54 mil., první objednávka z IDIQ; backlog ~41,4 mil. (−10 mil. q/q), nové zakázky 7,7 mil. Akcie +~25 % na ~16,33 ILS. **Signál 🟡 → 🟢.** Aktualizovány Signál, Snapshot, KPI, Poslední výsledky, Guidance, Katalyzátory | [Globes 26. 11.](https://www.globes.co.il/news/article.aspx?did=1001565121), [Globes 26. 11. – trh](https://globes.co.il/news/article.aspx?did=1001565016) |
 | 25.–26. 11. 2026 | 25. 11. −4,5 % na 13,11 ILS bez zprávy (Q3 ještě nevyšly) | Tracker 26. 11. |

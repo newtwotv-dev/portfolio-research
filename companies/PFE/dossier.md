@@ -107,6 +107,7 @@ Pfizer je jedna z největších farmaceutických firem světa s tržbami ~63 mld
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 30. 11. 2026 | Jefferies | Cíl 36 → 37 USD | web: [MarketScreener](https://www.marketscreener.com/news/jefferies-adjusts-pfizer-price-target-to-37-from-36-ce7851ded18ef220) |
 | 27. 11. 2026 | MS (Quant, Ho) | Č. 11 v US kvantovém screenu 2027 (celkové skóre 0,94: Low PEG 0,96, R&D/MCap 0,96, ale EPS revize jen 0,37); rating MS EW. **Rozpor** s GS 13F (19. 11.: PFE mezi největšími podváženími fondů) a GS HFTM (20. 11.: v koši největších shortů) | log 2026-11 · MS 27. 11. (Quant Outlook 2027) |
 | 20. 11. 2026 | GS (HFTM) | V koši 50 největších shortů v USD (short 4,1 mld. USD, 2 % floatu), YTD +18 % | log 2026-11 · GS 20. 11. (HFTM) |
 | 20. 11. 2026 | Gavekal (L. Gave) | Nápad short biotech / long pharma: AI a Čína zlevňují vývoj, Big Pharma si ho bere zpět (nepřímo pozitivní) | log 2026-11 · Gavekal 20. 11. |
@@ -130,6 +131,7 @@ Pfizer je jedna z největších farmaceutických firem světa s tržbami ~63 mld
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 1. 12. 2026 | Jefferies cíl 36 → 37 USD; FDA formálně stáhla registraci Oxbryta (mimo trh od 9/2024, bez finančního dopadu). Signál beze změny | [MarketScreener](https://www.marketscreener.com/news/jefferies-adjusts-pfizer-price-target-to-37-from-36-ce7851ded18ef220), [Federal Register](https://www.federalregister.gov/documents/2026/11/30/2026-24166/global-blood-therapeutics-withdrawal-of-approval-of-new-drug-application-for-oxbryta-voxelotor) |
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 20. 11. 2026 | Novinky od 18. 11.: close 19. 11. 27,57 USD (−1,73 %), od 4. 11. −10 %. Bez nových firemních zpráv po licenci od Starna (18. 11.) | [INDmoney](https://www.indmoney.com/us-stocks/pfizer-inc-share-price-pfe) |
 

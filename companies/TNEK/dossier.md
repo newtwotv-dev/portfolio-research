@@ -101,6 +101,7 @@ Q3 2026 (první čtvrtletka po IPO) zatím nedohledána. DART nebyl z tohoto bě
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 29.–30. 11. 2026 | MS (Korea Outlook, Seok) / MS (Wilson) | Nejmenována. MS: cíl KOSPI 9 000 → 7 000, v první fázi oživení preferuje kvalitní large capy (protivítr pro KOSDAQ small capy), riziko načasování zakázek u dodavatelů zařízení na výrobu elektřiny, rozpočet 2027 pro průmysl/MSP/energetiku +29,7 %. Wilson přidal Bloom Energy (BE) do FMBL – TNEK je pravděpodobně dodavatel BE [Odhad] | log 2026-11 · MS 29. 11. (2027 South Korea Outlook), MS 30. 11. (Weekly Warm-up) |
 | 7. 10. 2026 | Eugene Investment & Securities | IPO report bez ratingu: peer P/E 19,5× na diskontovaném zisku 2027 → férová hodnota 21 291 KRW. Pásmo IPO se slevou 28–41 % | web: [Eugene PDF](https://www.finuts.co.kr/datas/report/8e1a62a56727ca683320d27826eba3a3646cab8f.pdf) |
 | 13. 11. 2026 | GS (EM Equity) | Korea OW, KOSPI cíl 7 500 (+40 % lokálně), EPS 2027 +38 % (nepřímo) | research/log/2026-11.md, GS 13. 11. |
 | 13. 11. 2026 | GS (FX) | USD/KRW 1 280 za 12 M (silnější KRW), BoK ještě dva hiky na 3,50 % | research/log/2026-11.md, GS 13. 11. |
@@ -113,6 +114,7 @@ _Rozpor [Fakt]: **KRW: GS 1 280 vs. SG 1 410.** Silnější KRW by zvedl hodnotu
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 1. 12. 2026 | Close 30. 11. 15 330 KRW (+17,7 %, první den po 1M lock-upu); 1. 12. vnitrodenně 19 100–19 260 (+25 %) po zprávě Bloombergu, že SpaceX podle žádosti u TCEQ plánuje ~4,3 GW palivových článků Bloom Energy u Starbase (TNEK dodává blowery do SOFC Bloomu; nepotvrzeno, firemní oznámení žádné). Od 25. 11. ~+75 %. Tier B, nedržen → bez alertu, do týdenní kontroly 7. 12. | [etoday](https://www.etoday.co.kr/news/view/2655148), [Wide Daily](https://www.widedaily.com/news/articleView.html?idxno=305166) |
 | 18. 11. 2026 | Založen dossier (onboarding). Sektor navržen: energetické vybavení / turbostroje pro SOFC a vodík. Signál 🟡 Sledovat do deep dive. Quartr: nenalezeno | web (Eugene, Newstop, IB Tomato, Kokstock, Investing) |
 | 18. 11. 2026 | Novinky 11.–18. 11.: bez firemních oznámení (DART neověřen), jen silná volatilita: 11. 11. +9,1 %, 12. 11. −13,7 %, 13. 11. −6,2 %, 16. 11. −12,4 %, 17. 11. +2,9 % (close 15 440 KRW) | Kokstock (KRX data) |
 | 20. 11. 2026 | Velký pokles: close 19. 11. 16 010 KRW (−4,99 %), 20. 11. vnitrodenně ~13 500–13 830 KRW (−14 až −16 %, close zatím nepotvrzen), tedy **pod upisovací cenou 15 300 KRW**. Konkrétní zpráva nenalezena; kontext: slabost nových emisí na KOSDAQ a blížící se uvolnění 1M lock-upů (~29. 11.). Pozice zatím není (tier B), signál beze změny | [vegannews](https://www.vegannews.co.kr/news/articleView.html?idxno=408145), [Investing.com](https://www.investing.com/equities/tne-korea) |

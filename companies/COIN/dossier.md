@@ -104,6 +104,8 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 30. 11. 2026 | Jefferies | Převzala pokrytí: **Buy, cíl 151 USD** (spot objemy v listopadu +19 % m/m vs. trh +3 %, zisk podílu po hacku Binance, strategie „Everything Exchange“) | web: [Investing.com](https://www.investing.com/news/analyst-ratings/jefferies-assumes-coinbase-stock-coverage-with-buy-rating-151-target-93CH-5055317) |
+| 30. 11. 2026 | MS (Stratmann) | Coinbase premium (US poptávka) na 3. percentilu; burzy jsou v 2027 regulačně nejexponovanější segment (dohled Kongresu po hacku Binance, cost-basis reporting od února 2027, GENIUS/OCC od 18. 1. 2027); BTC 12M medián +27–45 %, ~1/3 šance na pokles, bear 25–31 tis. USD. Uvnitř MS Cyprys COIN UW | log 2026-11 · MS 30. 11. (Crypto Market Outlook 2027) |
 | 20. 11. 2026 | GS (US Weekly, HFTM) | Týden −20 %, 12M −58 %, fwd P/E 71x; short interest 12 % kapitalizace (3. nejvyšší mezi firmami nad 25 mld. USD), BTC −29 % YTD | log 2026-11 · GS 20. 11. (US Weekly Kickstart, HFTM) |
 | 19. 11. 2026 | Tracker | Close 108,87 USD (−1,5 %), ráno +4,2 %, během dne nové 52W minimum. BTC ~61–62 tis. USD. 18. 11.: AI systém zablokoval deepfake převody za 4,7 mil. USD | log 2026-11 · Hawkeye 18. 11. |
 | 19. 11. 2026 | GS (Mutual Fundamentals) | COIN mezi nejhoršími akciemi S&P 500 od začátku Q4: −41 % QTD (ke konci Q3 −18 % YTD) | log 2026-11 · GS 19. 11. |
@@ -121,6 +123,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 1. 12. 2026 | Jefferies převzala pokrytí (Buy, 151 USD); 8-K: nový Chief Accounting Officer Saqib Baig (ex-Peloton) od 30. 11. (CAO, ne CFO); akcie 30. 11. −2,9 % na ~103,92 USD při BTC pod 60 tis. MS Crypto Outlook 2027 v logu. Signál beze změny | [Investing.com](https://www.investing.com/news/analyst-ratings/jefferies-assumes-coinbase-stock-coverage-with-buy-rating-151-target-93CH-5055317), [SEC 8-K](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/coin-20261130.htm) |
 | 21. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 21. 11. 2026 | 20. 11. close 101,97 USD (−6,3 %), BTC poprvé od července pod 60 tis. USD (21. 11. ráno ~55,8 tis.) | briefs/alerts/2026-11-21.md |
 | 25. 11. 2026 | 24. 11. close 102,35 USD (−5,9 %), ~0,4 % nad 52W minimem; táhne BTC (~59,9 tis. USD, −2,3 %) a rekordní listopadové odlivy z BTC ETF, firemní spouštěč žádný. [Fakt] | [journalarta](https://journalarta.com/en/2026/11/25/coinbase-global-shares-plunge-as-stock-nears-one-year-low/) |

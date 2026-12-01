@@ -118,6 +118,8 @@ Steel CMD (28. 9. 2026): střednědobě 1,2 mld.+ EUR adj. EBITDA, většinou ze
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 23. 11. 2026 | Kepler Cheuvreux | Cíl 17 → 14 EUR, Buy (doplněno 1. 12., dosud v dossieru chybělo) | web: [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/thyssenkrupp-aktie-kepler-cheuvreux-senkt-kursziel-auf-14-euro/70569822) |
+| 30. 11. 2026 | SG / Gavekal | SG: elektřina v Německu koncem listopadu cca 148 EUR/MWh (~1,7× proti jaru) brzdí energeticky náročný průmysl; EU chystá tři obchodní nástroje proti Číně. Gavekal: fwd EPS evropských průmyslovek od 2023 +54 % díky AI a elektrifikaci (nepřímo) | log 2026-11 · SG 30. 11. (European Economic Outlook), Gavekal 30. 11. (Europe And AI) |
 | 18. 11. 2026 | Deutsche Bank | Buy potvrzen, cíl 17 EUR; čeká solidní Q4 a opatrný výhled 26/27 | web: [Börse Express](https://www.boerse-express.com/news/articles/thyssenkrupp-aktie-synagowitz-sieht-kurstreiber-bei-tk-accelis-964248) |
 | 13. 11. 2026 | GS | EU Industrial Goods & Services Neutral (sektorově se dotýká TKA/TKCC). EU obrana OW (nepřímo přes podíl v TKMS) | research/log/2026-11.md · GS 13. 11. 2026 |
 | kolem 9. 11. 2026 | LBBW | Kaufen, cílová cena 19 → 18 EUR | web: [Finanztrends](https://www.finanztrends.de/news/thyssenkrupp-aktie-duisburger-anlage-rutscht-auf-2029/) |
@@ -130,6 +132,7 @@ Steel CMD (28. 9. 2026): střednědobě 1,2 mld.+ EUR adj. EBITDA, většinou ze
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 1. 12. 2026 | Doplněn Kepler (23. 11.: 17 → 14 EUR, Buy). Akcie 30. 11. ~11,21 EUR (+1,3 %, odhad). Výsledky FY 8. 12. (Quartr: i media call 09:00 UTC). Signál beze změny (⚡ ke zvážení redukovat, část před 8. 12.) | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/thyssenkrupp-aktie-kepler-cheuvreux-senkt-kursziel-auf-14-euro/70569822), [Quartr](https://web.quartr.com/m/events/820594) |
 | 18. 11. 2026 | Založen dossier (onboarding). Signál 🟡. Ověřeno, že FY 2025/26 ještě nevyšlo (termín 8. 12. 2026) | Quartr, IR kalendář, web |
 | 18. 11. 2026 | Novinky 11.–18. 11.: varování SSAB a odklad DRI na 2029 → −2,5 % (13. 11.). GS pod 5 % (16. 11.). Za týden −8 %, žádný jednodenní pohyb ≥ 8 % | ad-hoc-news, MarketScreener |
 | 18. 11. 2026 | Deep dive v1: signál 🟡 → ⚡ Ke zvážení: redukovat (teze 🟡). Doplněny scénáře (5,10 / 12,00 / 20,40 EUR, 25/50/25), SOTP, pracovní teze, Potvrdí/Vyvrátí, KPI (ocel CMD báze, holdingová net cash, KONE, ceny podílů), katalyzátory, rizika, broker views, Krupp-Stiftung 21 %, likvidita | companies/TKA/deep-dive-v1.md |

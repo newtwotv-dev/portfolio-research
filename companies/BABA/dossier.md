@@ -1,15 +1,16 @@
 # Alibaba Group (BABA) – dossier
 
-_Poslední aktualizace: 29. 11. 2026 · Tier: A · Skupina: Čína · Quartr: [Alibaba Group (id 3609)](https://web.quartr.com/m/companies/3609) · IR: [alibabagroup.com](https://www.alibabagroup.com/en-US/ir-financial-reports-quarterly-results)_
-_Poslední deep dive: zatím ne_
+_Poslední aktualizace: 1. 12. 2026 · Tier: A · Skupina: Čína · Quartr: [Alibaba Group (id 3609)](https://web.quartr.com/m/companies/3609) · IR: [alibabagroup.com](https://www.alibabagroup.com/en-US/ir-financial-reports-quarterly-results)_
+_Poslední deep dive: [companies/BABA/deep-dive-v1.md](deep-dive-v1.md) (1. 12. 2026, výpočty `valuation-v1.py`) · Claude Doc: [Deep dive: Alibaba Group (BABA) – 1. 12. 2026](https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe)_
 
 ## Signál
 
-**Aktuální:** 🟡 **Sledovat (smíšené výsledky FQ2):** Cloud zrychlil (externí tržby +64 %, EBITA marže 14,5 %, AI run-rate přes 10 mld. USD), čímž splnil většinu 🟢 bodů. Vedení ale kvůli novým exportním pravidlům čeká příští rok růst cloudu jen 30–45 % a nejspíš sníží dlouhodobý cíl 20 GW. Non-GAAP EPS byl opět pod konsenzem, FCF −34,5 mld. CNY a kladný cash flow až ve 2H 2028. [Názor] · _od 20. 11. 2026_
-**Co by ho zvrátilo:** 🟢 detailní pravidla BIS mírnější, než vedení čeká; masová výroba T-Head Zhenwu V900 v 1Q27 podle plánu; růst cloudu v příštím roce u horní hranice 45 % nebo výš; listing T-Head. 🔴 růst cloudu v FQ3/FQ4 pod 40 %; formální snížení cíle 20 GW spojené se snížením cíle 2030 (100 mld. USD externích tržeb cloudu); další miss EPS a další ředění. [Názor]
+**Aktuální:** 🟡 **Sledovat: držet, přikupovat jen podmíněně** + ⚡ **ke zvážení přikoupit k ~6 %** pod ~80 USD nebo po 🟢 spouštěčích. Deep dive v1: vážený cíl 128,9 USD (bear 45,0 / base 135,5 / bull 238,4 USD, 30/50/20 %) = ~21 % p. a. vs. požadovaných 14–17 %. Hranici Buy (+50 %) ale cena 88,16 USD těsně nesplňuje (vychází ≤ 85,9 USD). Reverse SOTP: trh platí za cloud jen ~0–1× letošní tržby. Rozptyl je velmi široký (−49 % až +170 %) a geopolitika se zhoršila (Apex na Entity List 23. 11.). [Názor/Odhad, Python] · _od 1. 12. 2026_
+**Co by ho zvrátilo:** 🟢 / přikoupit: příměří US–Čína prodlouženo po 10.–11. 1. bez nových restrikcí, V900 v masové výrobě v 1Q27, FQ3 (18. 3. 2027) s cloudem ≥45 % a marží ≥15 % (pak váhy 25/50/25, ~25 % p. a.), nebo cena ≤ ~80 USD. 🔴 Teze oslabena: Entity List rozšířen na mateřskou firmu nebo Alibaba Cloud, cla 65 % s odvetou, cloud ve FQ3 pod 40 % s marží pod 13 %, FCF horší než −45 mld. CNY, další placing, snížení cíle 2030. **Definitivně by tezi rozbily** US sankce na mateřskou firmu (nucený prodej US investorů), nebo pád růstu cloudu pod 20 % ve FY28 při pokračujícím capexu. [Názor]
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
+| 1. 12. 2026 | 🟡 Sledovat: držet, přikupovat podmíněně (+ ⚡ ke zvážení přikoupit k ~6 % pod ~80 USD / po 🟢) | Deep dive v1: SOTP k 12/2028, vážený cíl 128,9 USD (+46 %, s div. +49 %, ~21 % p. a.) vs. požadovaný výnos 14–17 %, Buy až ≤ 85,9 USD. Conviction středně nízká (SD 76 %), Apex na Entity List, konec příměří 10.–11. 1. Zvrátí: viz výše | [deep-dive-v1.md](deep-dive-v1.md), [Claude Doc](https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe) |
 | 20. 11. 2026 | 🟡 Sledovat (beze změny, smíšené) | FQ2 FY27: cloud +53 % (externí +64 %), marže cloudu 14,5 %, ale výhled cloudu na příští rok 30–45 % kvůli exportním kontrolám a možné snížení cíle 20 GW; non-GAAP EPS na ADS 8,10 CNY vs. 11,16 (LSEG) | [Quartr FQ2 FY27](https://web.quartr.com/m/events/736903), [Reuters/BR](https://www.brecorder.com/news/40449739/alibaba-tops-revenue-estimates-on-ai-cloud-growth-profit-up-on-investment-gains) |
 | 19. 11. 2026 | 🟡 Sledovat | Onboarding v den výsledků FQ2 FY27 (zatím nezveřejněny). Nové 52W minimum, exportní pravidla BIS vs. OW od GS/MS. Výchozí stav do deep dive | [Quartr FQ1 FY27](https://web.quartr.com/m/events/667892), [eToro](https://www.etoro.com/markets/baba) |
 
@@ -17,10 +18,10 @@ _Poslední deep dive: zatím ne_
 
 | Účet | Vlastník | Počet | Prům. cena | Měna | Váha v portfoliu vlastníka |
 |---|---|---|---|---|---|
-| t212_tomas (Trading 212) | Tomáš | 3,2453468 | 86,47 | USD | **4,3 %** (k 19. 11. 2026, `tools/portfolio.py`) |
+| t212_tomas (Trading 212) | Tomáš | 3,2453468 | 86,47 | USD | **4,5 %** (k 30. 11. 2026, `tools/portfolio.py`) |
 | – | Michal | – | – | – | 0 % |
 
-Nerealizovaný P&L při 83,31 USD (close 19. 11., dopočet): cca −3,7 % (v USD; `tools/portfolio.py`). Oprava: close 18. 11. byl 84,37 USD, ne 81,90 (eToro), potvrzeno dvěma zdroji. [Fakt]
+Nerealizovaný P&L při 88,16 USD (close 30. 11.): **+2,0 %** (`tools/portfolio.py`). Rámec velikosti z deep dive v1: Tomáš **4–6 %** (dnes v rámci, spodní polovina; nad 6 % ne kvůli tail riziku sankcí), Michal **0 %** (jako jednotlivou akcii nekupovat, Čínu má v ACWI ETF). [Fakt/Názor]
 
 ## Snapshot
 
@@ -30,11 +31,12 @@ Nerealizovaný P&L při 83,31 USD (close 19. 11., dopočet): cca −3,7 % (v USD
 | Země HQ, listingy | HQ Chang-čou (Čína), holding na Kajmanech. NYSE (BABA, ADR = 8 akcií), HKEX (9988) [Fakt] | universe.yaml, log 2026-11 · GS 13. 11. (9988 HK) |
 | Market cap / EV | 209,9 mld. USD k 18. 11. 2026 [Fakt] ([eToro](https://www.etoro.com/markets/baba)). Quartr uvádí 234,6 mld. USD (starší kotace) ([Quartr](https://web.quartr.com/m/companies/3609)). Čistá hotovost 208 mld. CNY (≈ 29 mld. USD) k 30. 6. 2026, hotovost a likvidní investice 474,5 mld. CNY → EV cca 180 mld. USD [Odhad] | [Quartr FQ1](https://web.quartr.com/m/sources/s52288878690) |
 | Cena, 52W low–high | **~83,31 USD** (close 19. 11. 2026, −1,26 % d/d v den výsledků, premarket −1,5 %; dopočet z % změny) [Fakt] ([stocktitan](https://www.stocktitan.net/articles/stock-market-today-live-november-19-2026), [Reuters/BR](https://www.brecorder.com/news/40449739/alibaba-tops-revenue-estimates-on-ai-cloud-growth-profit-up-on-investment-gains)). Close 18. 11. 84,37 (17. 11. 86,65). 52W minimum 83,25 USD [Fakt] ([Investing.com](https://www.investing.com/news/stock-market-news/alibaba-earnings-analysis-questions-answered-and-next-catalysts-93CH-5039868)); horní hranice 192,33 (eToro) | |
-| Free float / insider ownership | doplnit v deep dive (pozn.: srpnová umístění akcií v HK za 80 mld. HKD = ředění) | [Yahoo/Zacks 17. 11.](https://finance.yahoo.com/markets/stocks/articles/alibaba-q2-earnings-preview-why-135400159.html) |
+| Free float / insider ownership | Insideři 1,64 % (Joe Tsai 1,33 %), instituce 39,1 %, BlackRock 5,13 %, Vanguard 4,08 %, SoftBank 3,17 %, žádné insider transakce za 12 měsíců; free float ~95 %+ [Fakt/Odhad] ([Simply Wall St](https://simplywall.st/stocks/us/retail/nyse-baba/alibaba-group-holding/ownership), 30. 11.). Placing 26. 8.: 710 mil. akcií za 112,70 HKD (+3,8 %) [Fakt] ([Alibaba](https://www.alibabagroup.com/en-US/document-2028384807859257344)). Akcie po placingu ~19,36 mld. (2,42 mld. ADS), zředěně ~2,45 mld. ADS → mcap ~216 mld. USD při 88,16 [Odhad, `valuation-v1.py`] | |
 | Tržby (TTM) | 1 045 mld. CNY (FQ2 FY26 až FQ1 FY27) [Fakt, výpočet] | Quartr financials: [FQ1 FY27](https://web.quartr.com/m/documents/3688993), [FQ4 FY26](https://web.quartr.com/m/documents/3320708), [FQ3 FY26](https://web.quartr.com/m/documents/3112693), [FQ2 FY26](https://web.quartr.com/m/documents/2337637) |
 | Gross / EBIT / FCF / net margin | TTM: hrubá 38,2 %, provozní (GAAP) 2,9 %, EBITDA 10,2 %, čistá 6,8 % [Fakt, výpočet]. FQ1 FY27: provozní marže 6 % (vs. 14 % r/r), FCF −44,7 mld. CNY (capex 67,7 mld., +75 %) [Fakt] | Quartr financials (viz výše), [Quartr FQ1](https://web.quartr.com/m/sources/s200641403761823834476) |
 | Net debt / EBITDA | Čistá hotovost (208 mld. CNY k 30. 6. 2026), tedy záporný net debt. Nově bankovní úvěry na financování capexu (financing CF +9,5 mld. CNY) [Fakt] | [Quartr FQ1](https://web.quartr.com/m/sources/s62575844575) |
-| CEO | Eddie Wu (CEO), Joe Tsai (předseda) [Fakt, ověřit v deep dive] | – |
+| CEO | Eddie Wu (CEO), Joe Tsai (předseda), Toby Xu (CFO), Jiang Fan (CEO e-commerce) [Fakt] | [Quartr call FQ2](https://web.quartr.com/m/sources/s84969011269238999743318) |
+| Valuace (deep dive v1) | P/E non-GAAP 13,3× FY27 / 9,7× FY28 (konsenzus EPS 44,35 / 61,08 CNY/ADS), EV ~193 mld. USD, EV/tržby TTM 1,2×, čistá hotovost 220,7 mld. CNY (13,4 USD/ADS) k 30. 9. 2026, dividenda 1,2 %; 52W 80,96–181,10 USD (StockAnalysis 25. 11.); RSI 14 30,1 (25. 11.); konsenzus 40 analytiků, průměrný cíl ~157,6 USD [Fakt/Odhad] | [deep-dive-v1.md](deep-dive-v1.md), [StockAnalysis](https://stockanalysis.com/stocks/baba/), [Quartr 6-K](https://web.quartr.com/m/sources/s65090635936) |
 | Konsenzus (rating, cílová cena) | Strong Buy, 41 analytiků, průměrný cíl 185,86 USD (k 27. 10. 2026) [Fakt] ([StockAnalysis](https://stockanalysis.com/stocks/baba/)). Jmenovitě: GS Buy 177 USD, BofA Buy 178 USD, Aletheia Buy 190 USD (zvýšeno před výsledky) [Fakt] ([ad-hoc-news 18. 11.](https://www.ad-hoc-news.de/boerse/news/corporate-news/alibaba-stock-aletheia-raises-target-to-190-us-dollars-before-results/70530716)), MS OW 180 USD (MS, 8. 11. 2026). Forward P/E 11,5x (Zacks, 17. 11.) [Fakt] ([Yahoo](https://finance.yahoo.com/markets/stocks/articles/alibaba-q2-earnings-preview-why-135400159.html)) | |
 | Denní likvidita | průměr 3M 10,63 mil. ADR denně [Fakt] ([eToro](https://www.etoro.com/markets/baba)), tedy cca 0,9 mld. USD denně jen v USA [Odhad]. Nadprůměrná [Odhad] | |
 
@@ -48,15 +50,19 @@ Alibaba po reorganizaci reportuje tři hlavní segmenty: E-commerce Group (tržb
 
 **Pracovní teze / variant perception:** Trh dnes za Alibabu platí ~11x forward zisku a EV kolem 180 mld. USD [Odhad], tedy zhruba jako za samotné e-commerce. AI cloud rostoucí o 45 % s rostoucí marží (cíl 100 mld. CNY externích tržeb a 20% hrubá marže do 2030), podíl v T-Head a čistou hotovost tak dostává téměř zadarmo. Pokud se cloud ukáže jako čínský „AWS moment“ a capex se do 2,5–3 let zaplatí (jak tvrdí management), je potenciál k cílům bank 177–190 USD, tedy +115–130 %. Protiargument: americká exportní pravidla mohou omezit compute právě ve chvíli, kdy ho Alibaba nejvíc potřebuje, FCF je hluboce záporné, čtyři misse EPS po sobě a srpnová emise v HK ukazují, že kapitál není zadarmo. Edge existuje jen tehdy, pokud deep dive ukáže, že domácí čipy a kapacita mimo JV Asii pokryjí růst. [Názor]
 
-**Scénáře** (z posledního deep dive):
+**Teze po deep dive v1 (1. 12. 2026):** Trh za 88 USD (P/E FY28 9,7×) platí zhruba jen e-commerce, Ant, investice a hotovost. Za AI cloud, který roste o 53 % s marží 14,5 % a má v Číně největší podíl, platí podle reverse SOTP ~0–36 mld. USD, tedy 0–1× tržby FY27E. Podcenění je skutečné, ale ne náhodné: FCF je záporný do 2H 2028, US kontroly sílí (Apex na Entity List) a bear je hluboký. Rozdělení výnosů je tedy atraktivní (~21 % p. a.), ale velmi široké. Variant perception je mírně kontrariánská a edge interpretační. [Názor/Odhad]
+
+**Scénáře** (deep dive v1, 1. 12. 2026; cíl k 12/2028 = SOTP na FY2030E, USD/CNY 6,60; `valuation-v1.py`):
 
 | Scénář | Pravděpodobnost | Cílová cena | Klíčový předpoklad |
 |---|---|---|---|
-| Bear | – | – | doplní deep dive |
-| Base | – | – | doplní deep dive |
-| Bull | – | – | doplní deep dive |
+| Bear | 30 % | **45,0 USD** (−49 %) | Další kontroly a Entity List zdrží T-Head, cloud FY28–30 +22/20/15 % s marží 10 % (8× EBITA), e-commerce EBITA 140 mld. CNY × 6, čistý dluh 75 mld. ke 12/2028, holdingová sleva 25 % (P/E FY30 6×) |
+| Base | 50 % | **135,5 USD** (+54 %) | Cloud +35/40/30 % (FY30 ~91 mld. USD), marže 16 % (13× EBITA), e-commerce EBITA 185 mld. × 7, quick commerce zisková FY29, čistá hotovost ~0, sleva 20 % (non-GAAP EPS FY28E 61,5 ≈ konsenzus, P/E FY30 10×) |
+| Bull | 20 % | **238,4 USD** (+170 %) | Příměří prodlouženo, V900 včas, cloud +45/52/38 % s marží 19 % (15×), cíl 2030 na dosah, monetizace Qwen, sleva 15 % (P/E FY30 13×) |
 
-**Potvrdí:** zrychlení cloudu nad 45 % a růst EBITDA marže cloudu, AI tržby k ~10 mld. USD ročně, zúžení ztrát quick commerce, stabilizace CMR, úspěšný listing T-Head. · **Vyvrátí:** zpomalení cloudu kvůli nedostatku computu (BIS, remote access), FCF bez výhledu obratu, další ředění, pokles podílu v e-commerce. [Názor]
+Vážený cíl **128,9 USD** = +46 % (s dividendami +49 %) za 25 měsíců, **~21 % p. a.** vs. požadovaný výnos **14–17 % p. a.** Hranice Buy (+50 %) je ≤ 85,9 USD, při 80 USD vychází ~27 % p. a. Citlivost: P 40/45/15 → 14,5 % p. a., 20/50/30 → 29,2 % p. a. [Odhad, Python]
+
+**Potvrdí:** příměří prodlouženo bez nových restrikcí (10.–11. 1. 2027); masová výroba V900 v 1Q27; FQ3 FY27 (18. 3. 2027): cloud ≥45 % r/r, marže cloudu ≥15 %, EBITA e-commerce ≥48 mld. CNY, FCF lepší než −35 mld.; výhled FY28 alespoň ve středu 30–45 % a nižší capex plán se zachovaným cílem 2030; listing T-Head s oceněním ≥25 mld. USD. · **Vyvrátí:** Entity List rozšířen na mateřskou firmu nebo Alibaba Cloud; cla 65 % s odvetou; cloud ve FQ3 pod 40 % a marže pod 13 %; FCF horší než −45 mld.; další placing; snížení cíle 2030 (100 mld. USD). [Názor]
 
 ## KPI ke sledování
 
@@ -68,6 +74,10 @@ Alibaba po reorganizaci reportuje tři hlavní segmenty: E-commerce Group (tržb
 | Quick commerce / CMR | quick commerce 58,8 mld. CNY (+22 %), ztráty se dál zužují (v FY28 na polovinu, zisk FY2029). CMR −5 % r/r, srovnatelně +1 % | 53,3 mld. (+45 %), CMR −7 % (FQ1) | quick ↑ ztráty ↓, CMR stabilizace [Fakt] | [Quartr FQ2](https://web.quartr.com/m/sources/s87655921503066127848703) |
 | Adj. EBITA skupiny | 32,6 mld. CNY (+260 % r/r, marže 12 %) | 27,3 mld. (−30 %, FQ1) | ↑ [Fakt] | [Quartr FQ2](https://web.quartr.com/m/sources/s83374095865) |
 | Capex / FCF | capex 50,5 mld. CNY (+60 % r/r, q/q pokles z 67,7), FCF −34,5 mld. CNY; čistá hotovost 32,9 mld. USD | capex 67,7 mld., FCF −44,7 mld. (FQ1) | capex ↑ r/r, FCF ↓ r/r, ↑ q/q [Fakt] | [Quartr FQ2](https://web.quartr.com/m/sources/s87286126049726173124984) |
+| Capex / tržby cloudu (nové, deep dive v1) | FQ2 83 %, H1 FY27 108 % (118,2 / 109,4 mld. CNY) | – | hlídat pokles pod ~70 % [Fakt/výpočet] | [Quartr 6-K](https://web.quartr.com/m/sources/s76638314178) |
+| EBITA e-commerce skupiny (nové) | 38,9 mld. CNY (+243 %), H1 78,6 mld.; CMR −5 % (srovnatelně +1 %) | – | ↑ (zúžení ztrát QC) [Fakt] | [Quartr 6-K](https://web.quartr.com/m/sources/s83338372521) |
+| AI Labs & Apps ztráta / MaaS ARR (nové) | ztráta −10,5 mld. CNY (H1 −24,4), q/q užší; MaaS ARR 20 mld. CNY (8/2026), cíl 30 mld. do konce FY27 | – | ztráta ↓ q/q [Fakt] | [Quartr 6-K](https://web.quartr.com/m/sources/s83338372521), [Quartr](https://web.quartr.com/m/sources/s193986698930433985912) |
+| Regulace / geopolitika (nové) | Apex (singapurská dcera) na Entity List 23. 11.; pravidlo BIS pro DC v JV Asii od 19. 11.; konec příměří 10.–11. 1. 2027 | – | ↓ [Fakt] | [StockAnalysis/Reuters](https://stockanalysis.com/news/us-blacklists-alibaba-unit-megaspeed/) |
 
 ## Poslední výsledky
 
@@ -85,16 +95,21 @@ Formální finanční guidance Alibaba nedává. Z FQ1 FY27: růst cloudu má d�
 
 | Datum | Událost | Proč na tom záleží |
 |---|---|---|
+| **10.–11. 1. 2027** | Konec příměří US–Čína z Busanu (cla 45 % při prodloužení, bez něj až 65 %), nový Kongres | Hlavní proměnná mezi base a bear (deep dive v1); prodloužení bez restrikcí = 🟢 spouštěč |
+| ~2/2027 [Odhad] | Konec 90denní lhůty pro licence stávajících DC v JV Asii | Výpadek nebo zachování zámořského computu |
+| bez data | Právní spor o zařazení Apexu na Entity List (Alibaba: „chybné“) | Riziko rozšíření na další dcery vs. zmírnění |
 | 1Q 2027 | Masová výroba T-Head Zhenwu V900, komerční supernode clustery ve 2Q27 | Domácí compute jako náhrada za omezený zahraniční; podmínka pro návrat růstu cloudu k 50 % |
 | prosinec 2026 | Apple Intelligence s Qwen v Číně | Monetizace modelů, viditelnost Qwen |
 | 19. 11. 2026 + 90 dní | Pravidlo BIS pro datacentra v SG, MY, TH, ID a BR (účinné od 19. 11., stávající DC mají 90 dní na licenci) | Přístup Alibaby k AI computu mimo Čínu |
 | bez data | Listing T-Head v HK (HKEX souhlas 10. 11., důvěrná žádost podána) | Zhodnocení čipové divize, Alibaba si ponechá většinu |
 | prosinec 2026 – 2027 | US legislativa k exportním kontrolám (Remote Access Security Act, Chip Security Act), nástup demokratického Kongresu v lednu | Další zpřísnění přístupu k computu (Gavekal 12. 11.) |
-| 18. 3. 2027 | [Výsledky FQ3 FY27](https://web.quartr.com/m/events/805283) | Singles' Day a zimní kvartál, vývoj capexu |
+| 18. 3. 2027 | [Výsledky FQ3 FY27](https://web.quartr.com/m/events/805283) | Singles' Day a zimní kvartál, vývoj capexu. Spouštěč refresh deep dive v2: cloud ≥45 % / marže ≥15 % / FCF lepší než −35 mld. (🟢) vs. cloud <40 % / marže <13 % / FCF horší než −45 mld. (🔴) |
+| ~5/2027 [Odhad] | FQ4 FY27 a výhled FY28 | Formální revize cíle 20 GW, capex plánu a výhledu cloudu; zachování cíle 2030 |
+| 2H 2028 | Kladný celkový cash flow (guidance) | Konec investičního cyklu, test ROIC |
 
 ## Rizika
 
-1. **Exportní kontroly US–Čína:** pravidlo BIS z 16. 11. zavírá remote access přes zahraniční datacentra. Alibaba je podle FT největší zákazník vyšetřovaného Megaspeedu a remote access má koncem 2027 tvořit třetinu čínského AI computu. [Fakt, briefs/alerts/2026-11-18.md, Gavekal 12. 11. 2026]
+1. **Exportní kontroly US–Čína:** 23. 11. Commerce Department zařadil singapurskou dceru Alibaby Apex Enterprise Solutions (pronajímá čipy Nvidie pro cloud) na Entity List spolu s Megaspeedem (licence s presumpcí zamítnutí). Alibaba to označila za „chybné“ a chystá právní kroky [Fakt, [StockAnalysis/Reuters](https://stockanalysis.com/news/us-blacklists-alibaba-unit-megaspeed/)]. Tail risk: rozšíření na mateřskou firmu nebo US zákaz investic (deep dive v1, krok 11). Pravidlo BIS z 16. 11. zavírá remote access přes zahraniční datacentra. Alibaba je podle FT největší zákazník vyšetřovaného Megaspeedu a remote access má koncem 2027 tvořit třetinu čínského AI computu. [Fakt, briefs/alerts/2026-11-18.md, Gavekal 12. 11. 2026]
 2. **Capex a FCF:** FCF −44,7 mld. CNY za kvartál, capex +75 %, nové bankovní úvěry a emise v HK za 80 mld. HKD. Pokud se AI nemonetizuje rychle, hrozí další ředění. [Fakt/Názor]
 3. **E-commerce konkurence:** CMR −7 %, quick commerce ztrátová do FY2029, tlak PDD, JD a Meituanu. [Fakt/Názor]
 4. **Čínská ekonomika a spotřeba:** SG čeká HDP 2027 4,7 % a slabou spotřebu, CSI 300 v říjnu v medvědím trhu. [Fakt, SG 16. 11. 2026, [StockAnalysis](https://stockanalysis.com/stocks/baba/)]
@@ -104,6 +119,7 @@ Formální finanční guidance Alibaba nedává. Z FQ1 FY27: růst cloudu má d�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 19.–28. 11. 2026 (doplněno z webu při deep dive 1. 12.) | Citi / Susquehanna / Barclays / konsenzus | Citi 193 → 160 USD, Susquehanna Positive 190 → 145 USD (23. 11.), Barclays OW 155 USD (19. 11.); konsenzus 40 analytiků Strong Buy, průměr ~157,6 USD (low 78, high 205). Burry: koupil by „v 60s“ kvůli klesající ROIC (přesunul se do JD) [Fakt] | web: [Yahoo 28. 11.](https://finance.yahoo.com/markets/stocks/articles/alibaba-soars-11-week-even-103500998.html), [Blockchain.News 25. 11.](https://blockchain.news/news/20261125-price-prediction-target-baba-alibaba-tests-key-support-after-another), [24/7 Wall St](https://247wallst.com/investing/2026/11/19/with-alibaba-stock-down-45-in-the-last-year-michael-burry-reveals-the-price-hed-buy/) |
 | 27.–28. 11. 2026 | MS (sales, L. Wang) / SG (Benzimra, 52p slidy) / GS (Lau, China Kickstart) | **MS vyřadila Alibabu z China/HK Focus List** (nahrazena Cambriconem – lokalizace AI akcelerátorů); internet a hyperscaleři dál UW, největší riziko do 1Q27 jsou čipy a zámořský compute; rating OW / PT 180 akciového analytika mail nezmiňuje → rozpor uvnitř MS se prohlubuje [Fakt/Názor MS]. SG (s. 30): cca 62 % dodavatelů Alibaby je z US (Baidu 67 %, Tencent 81 %) – zranitelnost vůči další eskalaci (MATCH Act) [Fakt]. GS (28. 11.): Alibaba č. 2 v čistých nákupech přes Southbound za týden (+399 mil. USD) po týdnu prodejů (−243 mil.); GS drží H-shares OW, MSCI China cíl 85, National Team nakupuje [Fakt]. | log 2026-11 · MS (sales) 27. 11. (Global Reflections), SG 27. 11. (Asia 2027, 52p doplněk), GS 28. 11. (China Weekly Kickstart) |
 | 25.–26. 11. 2026 | SG (Benzimra) / MS (Salvatore) / Hawkeye | SG Asia 2027 (26. 11.): **Čína OW → Neutral**, offshore AI tituly zranitelné vůči restrikcím, FCF čínských AI internetových platforem zhroucený capexem, odkupy mizí; preferuje onshore tech (BABA je offshore) [Názor SG]. MS (BluePaper 16. 11., znovu rozeslán 26. 11., kap. US Public Policy): regulace se přesouvá k infrastruktuře AI – Entity List pro čínské laby nebo ICTS by mohly US cloudům zakázat čínské modely (Qwen na Bedrocku/Azure) – riziko pro globální monetizaci Qwen [Názor]. Hawkeye 25. 11. (Bloomberg): banky zastavily nebo zpomalily úvěry vázané na ByteDance a **Alibabu** po nových US čipových restrikcích; návrh dalších 20 % cel na Čínu. | log 2026-11 · SG 26. 11. (Asia 2027), MS 26. 11. (BluePaper znovu), Hawkeye 25. 11. |
 | 23. 11. 2026 | BCA / Gavekal / Hawkeye (sektorově) | BCA Editors (Outlook 2027): čínský offshore internet na desetiletých minimech relativního ocenění, nejvíc získá z obratu politiky (do roka). Gavekal (Gave): deeskalace US–Čína je nejlevnější pomoc US akciím, čínský spotřebitel ale slabý. Hawkeye: US údajně přidají Megaspeed na blacklist (Gavekal 12. a 17. 11. spojoval Megaspeed s Alibabou, tail risk neověřen) | log 2026-11 · BCA 23. 11., Gavekal 23. 11. (War), Hawkeye 23. 11. |
@@ -146,6 +162,7 @@ Formální finanční guidance Alibaba nedává. Z FQ1 FY27: růst cloudu má d�
 | 20. 11. 2026 | Výsledky FQ2 FY27: aktualizovány Signál (🟡 beze změny, smíšené), KPI, Poslední výsledky, Guidance, Katalyzátory, cena (oprava close 18. 11. na 84,37) | [Quartr FQ2](https://web.quartr.com/m/events/736903), [Reuters/BR](https://www.brecorder.com/news/40449739/alibaba-tops-revenue-estimates-on-ai-cloud-growth-profit-up-on-investment-gains) |
 | 28. 11. 2026 | 27. 11. ADR ~+4,2 % (close nedohledán, odhad ~89,90 USD): Státní rada vyzvala „národní tým“ ke stabilizaci trhu (HS Tech +6 %, STAR50 +15 %). Inbox: Gavekal (27. 11.) – pravidla pro zámořská DC a blacklist Megaspeedu omezují čínský pronájem computu v JV Asii; cla na Čínu 45 % / bez prodloužení příměří od 10. 1. až 65 %; HSBC Čína Neutral (od 9. 11.). Signál beze změny | [Blockonomi](https://blockonomi.com/alibaba-baba-stock-climbs-as-beijing-rolls-out-new-support-for-chinese-equities), log 2026-11 · Gavekal 27. 11. |
 | 29. 11. 2026 | Research Inbox: MS vyřadila BABA z China/HK Focus List (rating OW/PT 180 nezmíněn), SG – 62 % dodavatelů z US, GS – Southbound +399 mil. USD. Web: advokátní kancelář BFA Law oznámila hromadnou žalobu pro údajné klamání investorů v souvislosti s tvrzeními o porušení exportních kontrol (dřívější propad akcie o 7 %) – běžná „class action“ reklama, dopad zatím nečitelný. Signál 🟡 beze změny (bez nových dat k cloudu a pravidlům BIS) [Názor] | log 2026-11, [GlobeNewswire 27. 11.](https://globenewswire.com/news-release/2026/11/27/3411145/0/en/baba-legal-news-alibaba-sued-for-securities-fraud-after-export-control-allegations-spark-7-stock-drop-investors-notified-to-contact-bfa-law.html) |
+| 1. 12. 2026 | **Deep dive v1**: signál 🟡 Sledovat – držet, přikupovat podmíněně (+ ⚡ ke zvážení přikoupit k ~6 % pod ~80 USD / po 🟢). Scénáře bear 45,0 / base 135,5 / bull 238,4 USD (30/50/20), vážený cíl 128,9 USD, ~21 % p. a. vs. požadovaných 14–17 %, Buy ≤ 85,9 USD. Rámec pozice Tomáš 4–6 % (dnes 4,5 %), Michal 0 %. Nově: Apex na Entity List (23. 11.), vlastnická struktura, placing (710 mil. akcií za 112,70 HKD), valuace, KPI (capex/tržby cloudu, EBITA e-commerce, AI Labs, regulace), katalyzátory (konec příměří, licence DC, FQ4), Potvrdí/Vyvrátí s čísly. Refresh po FQ3 FY27 (18. 3. 2027) | [deep-dive-v1.md](deep-dive-v1.md), [Claude Doc](https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe) |
 
 ## Zdroje
 

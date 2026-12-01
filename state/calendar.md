@@ -14,10 +14,10 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 29. 11. 2026 | lock-up | TNEK – uvolnění 1M lock-upů – **proběhlo** | 1 785 498 akcií (16,0 %), free float ~47 %; 30. 11. akcie +16 % (13:30 KST) | [Infostock](https://www.infostockdaily.co.kr/news/articleView.html?idxno=219146) |
 | 26. 11. 2026 | earnings | SMSH – výsledky Q3 2026 – **proběhlo** | tržby 17,7 mil. USD (+119 %), hrubá marže 59 %, čistý zisk 6,2 mil., výhled 2026 52–54 mil.; akcie +~25 % (alert 27. 11.) | [Globes](https://www.globes.co.il/news/article.aspx?did=1001565121) |
 | do 30. 11. 2026 | restrukturalizace | TKCC – nový návrh k francouzské jednotce pro úřad práce (po zrušeném prodeji Mutares) | malé, test správy portfolia | ad-hoc-news, 20. 11. 2026 |
-| 30. 11. 2026 | konference | RHM – vystoupení na investorské konferenci | potvrzení Q4 cash a Arminius (deep dive v1) | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-fuenf-gewinntage-in-folge-738-millionen-aus-rumaenien-jetzt) |
+| 30. 11. 2026 | konference | RHM – vystoupení na investorské konferenci – **proběhlo** | nic nového nad CMD (guidance 2026 potvrzena); týž den škrty cílů JPM 930, DB 1 350, DZ 1 066 EUR, akcie −2,1 % | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-fuenf-gewinntage-in-folge-738-millionen-aus-rumaenien-jetzt) |
 | 1. 12. 2026 | makro | Flash HICP eurozóny (listopad), US ISM výroba | ECB 17. 12. | [ECB](https://www.ecb.europa.eu/press/calendars/statscal/ges/html/sthicp.en.html) |
 | 1. 12. 2026 | konference | MU – UBS Global Technology and AI Conference | | [Quartr](https://web.quartr.com/m/events/801563) |
-| 1. 12. 2026 | dividenda | MC – ex-dividenda 5,50 EUR | potvrzeno i Zonebourse | MarketScreener, Zonebourse |
+| 1. 12. 2026 | dividenda | MC – ex-dividenda 5,50 EUR (dnes) | mechanicky ~−1,4 % kurzu; potvrzeno i Zonebourse | MarketScreener, Zonebourse |
 | 2. 12. 2026 | konference | AQST – Piper Sandler Healthcare Conference (prezentace CEO) | 10:30 ET | [Quartr](https://web.quartr.com/m/events/805506) |
 | 2. 12. 2026 | makro | Brazílie – HDP Q3 | konsenzus −0,3 % q/q; NU, INTR (po jmenování ministra Trabuca) | [Rio Times](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/) |
 | 3. 12. 2026 | politika | Jensen Huang (Nvidia) před senátním výborem pro bankovnictví, 16:00 SEČ | správa Nvidie, exportní kontroly; MU, AI hardware | [Newsquawk](https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election) |
@@ -27,7 +27,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 7.–9. 12. 2026 | lock-up | LIME – konec 160denního lock-upu po IPO (~40,1 mil. akcií bez Uberu) | ~60 % akcií v oběhu, GS/JPM mohou uvolnit dřív; dřív chybně ~27. 12. | [S-1/A](https://www.sec.gov/Archives/edgar/data/0001699963/000162828026044471/neutronholdingsinc-sx1a1.htm), [Brimind](https://brimindinvest.com/lockup-radar/lime) |
 | 7. 12. 2026 | earnings | TKMS – výsledky FY 2025/26 | ráno | [Quartr](https://web.quartr.com/m/events/401365) |
 | 7. 12. 2026 | earnings | TKCC – předběžné výsledky FY 2025/26 (první po spin-offu) | quiet period 23. 11.–6. 12.; v Quartru zatím není | [IR tk accelis](https://www.investors.tkaccelis.com/) |
-| 8. 12. 2026 | earnings | TKA – výsledky FY 2025/26 + výhled 2026/27 | 06:30 CET; FCF, plán pro ocel, dividenda | [Quartr](https://web.quartr.com/m/events/722119) |
+| 8. 12. 2026 | earnings | TKA – výsledky FY 2025/26 + výhled 2026/27 | 06:30 CET; media call 10:00 CET ([Quartr](https://web.quartr.com/m/events/820594)), analytici 12:30 CET; FCF, plán pro ocel, dividenda | [Quartr](https://web.quartr.com/m/events/722119) |
 | 8. 12. 2026 | investor day | NU – první Investor Day | dlouhodobá strategie | [Quartr](https://web.quartr.com/m/events/744463) |
 | 8.–9. 12. 2026 | makro | FOMC (Fed) – rozhodnutí o sazbách | +25 bp v cenách na 94–98 % (Polymarket/FedWatch 27.–29. 11.), leden ~66 %; Waller zmínil +50 bp; dopad SOFI, NU, VTS, IBKR, biotech | Market Brief 30. 11. |
 | 9. 12. 2026 | kapitál | MU – konec omezení z CHIPS Act | vedení chce přebytečnou hotovost vracet akcionářům (možný buyback) | [Quartr](https://web.quartr.com/m/sources/s329493047807869614976) |
@@ -49,7 +49,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 3. 12. 2026 | dividenda | MC – výplata zálohy dividendy 5,50 EUR | ex-div 1. 12. | [Quartr H1](https://web.quartr.com/m/sources/s333713042019381349055) |
 | kdykoliv | regulace | GUTS – rozhodnutí Nasdaq Hearings Panelu o listingu | cena pod 1 USD od 27. 10. | SEC 10-Q 3Q26 |
 | 7. 12. 2026 | dividenda | PFE – výplata čtvrtletní dividendy | record date byl 6. 11. | [Fool](https://www.fool.com/investing/2026/11/19/pfizer-will-pay-its-352nd-straight-quarterly-divid/) |
-| 29. 12. 2026 | lock-up | TNEK – uvolnění 2M lock-upů | ~13 % akcií, free float → ~60 % | [ipokorea](https://ipokorea.kr/lockup), Eugene IPO report |
+| 29. 12. 2026 | lock-up | TNEK – uvolnění 2M lock-upů (akcie od 25. 11. ~+75 %, 1. 12. vnitrodenně ~19 200 KRW) | ~13 % akcií, free float → ~60 % | [ipokorea](https://ipokorea.kr/lockup), Eugene IPO report |
 | 10.–11. 1. 2027 | politika | Konec US–čínského příměří z Busanu | bez prodloužení možné clo až 65 % na část zboží (Gavekal); BABA | Gavekal 27. 11., MS Public Policy 23. 11. |
 | 25. 1. 2027 | politika | Slyšení k clům podle Section 301 (14 partnerů) | dřív nebudou účinná; BABA, MC, evropský průmysl | Hawkeye 25. 11. |
 | 15. 12. 2026 | dividenda | VTS – record/ex-date dividendy 0,4375 USD (výplata 31. 12.) | FCF Q3 dividendu nepokryl | [Q3 release](https://finviz.com/news/413530/vitesse-energy-announces-third-quarter-2026-results) |

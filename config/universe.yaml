@@ -65,7 +65,7 @@ instruments:
           sector: "Biotech – metabolické nemoci", themes: [biotech-funding, fda, glp1] }
 
   BABA: { name: Alibaba Group, isin: US01609W1027, exchange: NYSE, ccy: USD, quartr_id: 3609, tier: A, group: "Čína", source: quartr_watchlist,
-          sector: "Čínský internet, e-commerce, cloud/AI", themes: [china, ai-capex, us-china] }
+          sector: "Čínský internet, e-commerce, cloud/AI", themes: [china, ai-capex, us-china], last_deep_dive: 2026-12-01 }
   MC:   { name: LVMH, isin: FR0000121014, exchange: Euronext Paris, ccy: EUR, quartr_id: 4196, tier: A, group: "Spotřeba & cestování", source: quartr_watchlist,
           sector: "Luxus", themes: [china, luxury-demand, us-consumer] }
   LIME: { name: Neutron Holdings (Lime), isin: US64125S1042, exchange: NASDAQ, ccy: USD, quartr_id: 22606, tier: A, group: "Spotřeba & cestování", source: quartr_watchlist,

@@ -112,6 +112,7 @@ Vážený cíl **17,10 USD → ~17,6 % p. a.** vs. požadovaný výnos **14–18
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 30. 11. 2026 | BofA | Cíl 12 → 11 USD, **Underperform** potvrzen | web: [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-nu-nyse-nu-stock-price-target-cut-by-bank-of-america-2026-11-30/) |
 | 20. 11. 2026 | konsenzus | Buy, 23 analytiků (14 SB / 5 B / 3 H / 1 S), průměrný cíl 17,63 USD (z 18,77 v polovině října ⬇️) | web: [StockAnalysis](https://stockanalysis.com/stocks/nu/forecast/), [Investing](https://uk.investing.com/equities/nu-holdings-consensus-estimates) |
 | 20. 11. 2026 | GS (HFTM) | Na VIP listu nejoblíbenějších longů HF (47 fondů, 21× v top 10); HF drží 10 % kapitalizace (crowding), YTD −29 %. Relativní propad VIP koše je podobný jako u dna trhu v 12/2008 a 5/2022 | log 2026-11 · GS 20. 11. (HFTM) |
 | 18. 11. 2026 | Tracker | Q3 2026: tržby 6,26 mld. USD, zisk 1,09 mld., ROE 32 %, guidance efektivity 19–19,5 %, NPL 90+ 7,3 %. 13. 11. +11,75 %. Investor Day 8. 12. | briefs/alerts/2026-11-18.md |
@@ -138,6 +139,7 @@ Vážený cíl **17,10 USD → ~17,6 % p. a.** vs. požadovaný výnos **14–18
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 1. 12. 2026 | BofA cíl 12 → 11 USD (Underperform). Investor Day 8. 12. beze změny. Signál beze změny | [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-nu-nyse-nu-stock-price-target-cut-by-bank-of-america-2026-11-30/) |
 | 19. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 19. 11. 2026 | Novinky od 18. 11.: bez nových firemních zpráv. Cena 12,08 USD (−2,03 %, 18. 11.), od skoku 13. 11. zpět o cca 9 % | [Stock Events](https://stockevents.app/th/stock/NU) |
 | 26. 11. 2026 | **Deep dive v1.** Signál 🟡 Sledovat potvrzen (držet, přikupovat pod ~11,4 USD). Scénáře 7,96 / 17,10 / 26,26 USD (25/50/25 %), vážený ~17,6 % p. a. vs. požadovaných 14–18 %. Rámec pozice Tomáš 4–6 % (dnes 5,7 %), Michal 2–3 % (3,6 %). Nové KPI: NPL na IEP, náklady na úvěr vs. portfolio, kapitál, USD/BRL. Doplněna vlastnická struktura (Vélez 74,4 % hlasů), výměna CFO/CTO, sell-side (Itaú BBA, Citi, BofA, Monness), doplněn close dne voleb 26. 10. (−17 %; onboarding uváděl −12 % přes noc) a upřesněny TTM tržby (manažerské 22,3 mld.) | [deep-dive-v1](deep-dive-v1.md) |
