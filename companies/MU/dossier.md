@@ -1,6 +1,6 @@
 # Micron Technology (MU) – dossier
 
-_Poslední aktualizace: 29. 11. 2026 · Tier: A · Skupina: Polovodiče · Quartr: [Micron Technology (id 5199)](https://web.quartr.com/m/companies/5199) · IR: [investors.micron.com](https://investors.micron.com)_
+_Poslední aktualizace: 2. 12. 2026 · Tier: A · Skupina: Polovodiče · Quartr: [Micron Technology (id 5199)](https://web.quartr.com/m/companies/5199) · IR: [investors.micron.com](https://investors.micron.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -110,6 +110,7 @@ Micron je jeden ze tří globálních výrobců DRAM (z 10–15 hráčů kolem r
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 30. 11. 2026 | Hawkeye Terminal | Micron, Samsung a SK Hynix uzavírají víceleté smlouvy; SK Hynix má víc než polovinu kapacity 2027–28 pod smlouvou a nabídku fakticky vyprodanou do 2029 (údaje MU o SCA/RPO známé z FQ4). Proti tomu smluvní ceny NAND v listopadu −8 % (Sandisk −4,8 %) | log 2026-11 · Hawkeye 30. 11. (Optical networking) |
 | 30. 11. 2026 | MS (Wilson) / BCA MacroQuant / BCA Peta | MS Wilson poprvé od června býčí na semis (korekce dokončená), do FMBL LRCX a STX; Microsoft a Amazon v transkriptech zmiňují dražší paměti (MS Lentini). BCA MacroQuant cituje škrty GS (OP SK Hynix/Samsung 2028 −25 %, DRAM −19 %, NAND −21 %) a MS (marže SK Hynix 2029–35 53 → 28 %), BNP EPS MU 2028 −45 % už známe; historicky škrty EPS u MU přicházely až po poklesu akcie o 20–48 %. **Rozpor** MS (býčí) vs. BCA (IT neutral, akcie strong UW) | log 2026-11 · MS 30. 11. (Weekly Warm-up; What Are Companies Saying?), BCA 30. 11. (MacroQuant, Peta) |
 | 27. 11. 2026 | Hawkeye (denní přehled) / GS (Oppenheimer) | Hawkeye: MU +7,6 % v pátek (top 5 S&P), ale spotové ceny DRAM a NAND slábnou při vlažné poptávce a dodavatelé shánějí objednávky na vyčištění zásob; TrendForce podle zprávy sníží výhled NAND na 2027 kvůli slabší poptávce čínských cloudů [Fakt]. GS Oppenheimer (25. 11.): EM IT na P/E 5,4×, „Korean Memory“ mezi asijskými růstovými tématy [Názor GS]. | log 2026-11 · Hawkeye 27. 11., GS 25. 11. (Equity Strategy in 10 bullets) |
 | 27. 11. 2026 | GS (Duval, AI & Semis Symposium) / MS (Quant) / Gavekal (Miller) | Nepřímo (MU jménem nezmíněn): GS – paměť jako budoucí architektonické omezení AI, ASML vidí silnou paměťovou litografii 2027/28, Logitech tlačí marže rostoucí ceny pamětí [Fakt]; MS Quant – peeři Kioxia (č. 1 JP) a WDC (č. 3 US) nahoře ve faktorových screenech, MU v top 30 není; Gavekal – dodávky serverů Nvidie do JV Asie stojí, instalace computu mimo US krátkodobě zpomalí [Názor autora] | log 2026-11 · GS 27. 11., MS 27. 11., Gavekal 27. 11. |
@@ -146,6 +147,7 @@ Micron je jeden ze tří globálních výrobců DRAM (z 10–15 hráčů kolem r
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 2. 12. 2026 | **UBS Global Technology and AI Conference 1. 12.** (CEO Mehrotra, CFO Murphy): poptávka silná, nabídka těsná, 2027 a 2028 napjatější než 2026, ceny CQ4 „v souladu se silným trendem“ [Fakt]. SCA už přes 26 (aktualizace na výsledcích), část prodloužená do 2031+, cenová podlaha s maržemi nad minulými vrcholy, SCA uzavřené po CQ2 mají vyšší stropy [Fakt]. Buyback 35 mld. USD od 9. 12. (programově i oportunisticky), FCF FQ4 33 mld., ve FQ1 „výrazně víc“; podle CFO akcie pod 4x konsenzuálního zisku [Fakt]. Nabídka v odvětví 2027–28 +low 20s %, ID1 a Tongluo od pol. 2027, Japonsko a ID2 pol. 2028, NAND fab 2028; vertikální HBM 2028–29 [Fakt]. Moderátor (UBS Arcuri): DRAM ceny dál rostou, smluvní NAND mírně dolů; MU z mobilního NAND prakticky venku, těží z DC SSD [Fakt]. Close 1. 12. ~718,70 USD (~+4 %, nepotvrzeno). Nic nového pro body Potvrdí/Vyvrátí, signál beze změny [Názor] | [Quartr](https://web.quartr.com/m/events/801563), [Quartr – CEO](https://web.quartr.com/m/sources/s66910129101826087669259), [Quartr – CFO](https://web.quartr.com/m/sources/s59927364635649471267760) |
 | 1. 12. 2026 | Akcie 30. 11. +6,7 % na 690,46 USD (vnitrodenně +8,4 %) s korejskou rally pamětí (SK Hynix +11,4 %), bez firemní zprávy. Broker views z logu (MS Wilson semis býčí vs. BCA). UBS konference dnes 1. 12. Signál beze změny | [techi](https://www.techi.com/nvidia-ends-november-worst-month-ai-hardware-stocks-close-rally/), log 2026-11 · MS/BCA 30. 11. |
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Quartr, research log, web |
 | 21. 11. 2026 | 20. 11. close 594,51 USD (−13,9 % d/d z 690,44; v repu bylo 681,89 → −12,8 %), čipový výprodej (SOX −10,7 %, Nvidia −14 % po zprávě Reuters o šetření SEC); firemní zpráva žádná. Nové zmínky: GS/MS 13F, BCA Berezin, SG MAP, TrendForce (NAND od 1Q27 dolů). Signál 🟡 beze změny | briefs/alerts/2026-11-21.md, research log 19.–20. 11. |

@@ -1,6 +1,6 @@
 # TNE Korea (TNEK, 티앤이코리아) – dossier
 
-_Poslední aktualizace: 30. 11. 2026 · Tier: B (plánovaný nákup) · Skupina: Energie (návrh, viz níže) · Quartr: mimo Quartr (search_companies 18. 11. 2026 firmu nenašel) · IR: [IRGO – IR stránka 0053F0](https://m.irgo.co.kr/IR-COMP/0053F0/)_
+_Poslední aktualizace: 2. 12. 2026 · Tier: B (plánovaný nákup) · Skupina: Energie (návrh, viz níže) · Quartr: mimo Quartr (search_companies 18. 11. 2026 firmu nenašel) · IR: [IRGO – IR stránka 0053F0](https://m.irgo.co.kr/IR-COMP/0053F0/)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -101,6 +101,7 @@ Q3 2026 (první čtvrtletka po IPO) zatím nedohledána. DART nebyl z tohoto bě
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 1.–2. 12. 2026 | Korea Investment & Securities (přes tisk) | TNEK „druhá volba“ v korejském dodavatelském řetězci Bloom Energy; tržby 2027E 108 mld. KRW (+130,6 %), EBIT 21,4 mld. KRW [Fakt]. Přímá role TNEK u SpaceX/Bloom nepotvrzena | web: [WideDaily](https://www.widedaily.com/news/articleView.html?idxno=305250), [JobPost](https://www.job-post.co.kr/news/articleView.html?idxno=242261) |
 | 29.–30. 11. 2026 | MS (Korea Outlook, Seok) / MS (Wilson) | Nejmenována. MS: cíl KOSPI 9 000 → 7 000, v první fázi oživení preferuje kvalitní large capy (protivítr pro KOSDAQ small capy), riziko načasování zakázek u dodavatelů zařízení na výrobu elektřiny, rozpočet 2027 pro průmysl/MSP/energetiku +29,7 %. Wilson přidal Bloom Energy (BE) do FMBL – TNEK je pravděpodobně dodavatel BE [Odhad] | log 2026-11 · MS 29. 11. (2027 South Korea Outlook), MS 30. 11. (Weekly Warm-up) |
 | 7. 10. 2026 | Eugene Investment & Securities | IPO report bez ratingu: peer P/E 19,5× na diskontovaném zisku 2027 → férová hodnota 21 291 KRW. Pásmo IPO se slevou 28–41 % | web: [Eugene PDF](https://www.finuts.co.kr/datas/report/8e1a62a56727ca683320d27826eba3a3646cab8f.pdf) |
 | 13. 11. 2026 | GS (EM Equity) | Korea OW, KOSPI cíl 7 500 (+40 % lokálně), EPS 2027 +38 % (nepřímo) | research/log/2026-11.md, GS 13. 11. |
@@ -114,6 +115,7 @@ _Rozpor [Fakt]: **KRW: GS 1 280 vs. SG 1 410.** Silnější KRW by zvedl hodnotu
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 2. 12. 2026 | Close 1. 12. **18 070 KRW (+17,87 %)**, pátá rostoucí seance; 2. 12. ráno ~21 950–22 700 KRW (+21 až +26 %, 09:12–09:13 KST). Tah dál Bloomberg 30. 11. (SpaceX ~4,3 GW palivových článků Bloom u Starbase; Bloom +18 % 30. 11. i 1. 12.) a KIS (tržby 2027E +130,6 %). Firemní oznámení o kontraktu žádné. Další lock-up 29. 12. (1,47 mil. akcií). Od 25. 11. cca +2,3x [Odhad, výpočet z cen v deníku]. Tier B, nedržen → bez alertu; riziko prudkého obratu po spekulativním růstu a uvolnění lock-upů [Názor] | [JobPost](https://www.job-post.co.kr/news/articleView.html?idxno=242261), [WideDaily](https://www.widedaily.com/news/articleView.html?idxno=305250) |
 | 1. 12. 2026 | Close 30. 11. 15 330 KRW (+17,7 %, první den po 1M lock-upu); 1. 12. vnitrodenně 19 100–19 260 (+25 %) po zprávě Bloombergu, že SpaceX podle žádosti u TCEQ plánuje ~4,3 GW palivových článků Bloom Energy u Starbase (TNEK dodává blowery do SOFC Bloomu; nepotvrzeno, firemní oznámení žádné). Od 25. 11. ~+75 %. Tier B, nedržen → bez alertu, do týdenní kontroly 7. 12. | [etoday](https://www.etoday.co.kr/news/view/2655148), [Wide Daily](https://www.widedaily.com/news/articleView.html?idxno=305166) |
 | 18. 11. 2026 | Založen dossier (onboarding). Sektor navržen: energetické vybavení / turbostroje pro SOFC a vodík. Signál 🟡 Sledovat do deep dive. Quartr: nenalezeno | web (Eugene, Newstop, IB Tomato, Kokstock, Investing) |
 | 18. 11. 2026 | Novinky 11.–18. 11.: bez firemních oznámení (DART neověřen), jen silná volatilita: 11. 11. +9,1 %, 12. 11. −13,7 %, 13. 11. −6,2 %, 16. 11. −12,4 %, 17. 11. +2,9 % (close 15 440 KRW) | Kokstock (KRX data) |

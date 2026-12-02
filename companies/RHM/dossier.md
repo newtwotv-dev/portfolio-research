@@ -1,6 +1,6 @@
 # Rheinmetall (RHM) – dossier
 
-_Poslední aktualizace: 30. 11. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
+_Poslední aktualizace: 2. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
 _Poslední deep dive: companies/RHM/deep-dive-v1.md (29. 11. 2026, [Claude Doc](https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx))_
 
 ## Signál
@@ -110,6 +110,7 @@ FY2026: tržby **~13,2 mld. EUR (dřív 13,7–14,2 mld.)**, operating marže **
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 30. 11. 2026 (doplněno 2. 12.) | UBS / Kepler / Mediobanca | Po CMD: UBS Buy, cíl 1 100 → 1 050 EUR; Kepler 1 453 → 1 074 EUR; Mediobanca Outperform 1 520 EUR [Fakt] | web: [Börse Global](https://www.boerse-global.de/rheinmetall-aktie-ubs-kappt-das-ziel-und-bleibt-bei-buy/847882), [Goldesel](https://goldesel.de/aktien/news/rheinmetall-aktie-analysten-senken-kursziele-nach-gekapptem-2030-umsatzziel) |
 | 30. 11. 2026 | JPM (Perry) / Deutsche Bank / DZ Bank | Po CMD další škrty cílů: **JPM 1 150 → 930 EUR (Neutral)**, **DB 1 650 → 1 350 EUR (Buy)**, **DZ 1 205 → 1 066 EUR (Kaufen)**; ratingy beze změny. JPM je teď pod naším váženým cílem 968 EUR (deep dive v1), DB a DZ nad ním. Akcie 30. 11. −2,1 % na 774,40 EUR (ráno 806,45) [Fakt] | web: [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-dax-verlierer-am-abend-erst-ueber-806-euro-dann-der-absturz), [ARIVA/dpa](https://www.ariva.de/news/aktie-im-fokus-rheinmetall-schwaecheln-wieder-analysten-12224770) |
 | 30. 11. 2026 | MS (Zavolock) | Obrana v pořadí EU sektorů pro „rotační býčí trh“ pod indexem (20. z 31), vyřazena z cyklik; Aerospace 6. Rozpor uvnitř MS s EEMEA (sezónní rally obrany) a s GS (OW) (nepřímo) | log 2026-11 · MS 30. 11. (Rotational Bear to Rotational Bull) |
 | 30. 11. 2026 | SG (Martinez, Annenkov) | Německé výdaje na obranu leden–červenec 2026 cca +25 % r/r (cca 38 vs. 30 mld. EUR), obranná složka fiskálního balíku cca 1,0 → 1,6 p. b. HDP do 2029 (nepřímo, pozitivní) | log 2026-11 · SG 30. 11. (European Economic Outlook) |
@@ -141,6 +142,7 @@ FY2026: tržby **~13,2 mld. EUR (dřív 13,7–14,2 mld.)**, operating marže **
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 2. 12. 2026 | Doplněny další škrty cílů po CMD (UBS 1 050, Kepler 1 074, Mediobanca 1 520 Outperform) – follow-through CMD, ratingy beze změny, bez alertu. Close 1. 12. 768,30 EUR Xetra (−0,8 %). Signál beze změny | [Börse Global](https://www.boerse-global.de/rheinmetall-aktie-ubs-kappt-das-ziel-und-bleibt-bei-buy/847882), [onvista](https://www.onvista.de/aktien/Rheinmetall-Aktie-DE0007030009) |
 | 1. 12. 2026 | Broker views: JPM 930, DB 1 350, DZ 1 066 EUR (škrty po CMD, ratingy beze změny); Rumunsko objednalo dalších 66 Lynx za ~738 mil. EUR (27. 11., odvolávka z rámce SAFE, celkem 298 ks, dodávky 2028–30). Signál beze změny (🟡 / u Michala ⚡ redukovat) – škrty cílů potvrzují deep dive v1, ne nová informace o byznysu [Názor] | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-dax-verlierer-am-abend-erst-ueber-806-euro-dann-der-absturz), [ARIVA/dpa](https://www.ariva.de/news/aktie-im-fokus-rheinmetall-schwaecheln-wieder-analysten-12224770), [defence-industry.eu](https://defence-industry.eu/romania-orders-66-more-lynx-combat-vehicles-from-rheinmetall-under-a-e738-million-deal/) |
 | 19. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 19. 11. 2026 | Research Inbox: zmínka SG 9. 11. (exekuční riziko backlogu); BCA 18. 11. čeká i při příměří na Ukrajině další vlnu evropských zbrojních výdajů (sektorově) | log 2026-11 · SG 9. 11., BCA 18. 11. |

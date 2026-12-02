@@ -1,6 +1,6 @@
 # Novo Nordisk (NOVO) – dossier
 
-_Poslední aktualizace: 20. 11. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Novo Nordisk (id 3875)](https://web.quartr.com/m/companies/3875) · IR: [novonordisk.com/investors](https://www.novonordisk.com/investors.html)_
+_Poslední aktualizace: 2. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Novo Nordisk (id 3875)](https://web.quartr.com/m/companies/3875) · IR: [novonordisk.com/investors](https://www.novonordisk.com/investors.html)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -11,6 +11,7 @@ _Poslední deep dive: zatím ne_
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
 | 20. 11. 2026 | 🟡 Sledovat | Onboarding. Silné Q3 (upr. EBIT +27 % CER, guidance ↑), ale cenová eroze v US, LOE semaglutidu a konkurence Lilly. Výchozí stav do deep dive | [Quartr Q3 2026](https://web.quartr.com/m/events/537153) |
+| 2. 12. 2026 | 🟡 Sledovat (přehodnoceno, beze změny) | BofA Underperform opakuje rizika, která dossier už má (ceny GLP-1, CagriSema vs. tirzepatid, LOE semaglutidu); nová data nepřináší a její cíl 285 DKK je na úrovni ceny. Třetí velká banka na UW/Sell (MS UW od 15. 11.) proti Scotiabank Outperform. Rozhodne FDA k CagriSema (do konce 2026) a guidance 2027 (3. 2. 2027) [Názor] | [Investing.com](https://ca.investing.com/news/stock-market-news/bofa-cuts-novo-nordisk-stock-on-low-visibility-4988402) |
 
 ## Pozice
 
@@ -107,6 +108,8 @@ Novo je vedle Eli Lilly jedním ze dvou globálních lídrů GLP-1 léčby diabe
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 1. 12. 2026 | BofA (Sachin Jain) | **Downgrade na Underperform** (předchozí rating článek neuvádí; podle starších zpráv BofA šla Buy → Neutral), **cíl 350 → 285 DKK** (≈ cena 1. 12.). Nízká viditelnost růstu (US objemy, tempo launchů mimo US), střednědobá nejistota cen GLP-1, konkurence AZ a Roche, LOE semaglutidu 2031 (dvouciferný dopad na tržby), nejasná M&A strategie; CagriSema slabší než tirzepatid 15 mg (váha i HbA1c), tržby CagriSema 2027E 3,6 mld. DKK. Tržby a EBIT 2027 −3 až +5 % CER ≈ konsenzus; P/E ~11x vs. sektor ~13x [Fakt] | web: [Investing.com](https://ca.investing.com/news/stock-market-news/bofa-cuts-novo-nordisk-stock-on-low-visibility-4988402), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-aktie-b-of-a-stuft-titel-auf-underperform-herab/70572770) |
+| 30. 11. 2026 | Scotiabank | Zahájení pokrytí ADR (NVO): Sector Outperform, cíl 50 USD [Fakt] | web: [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-stock-scotiabank-starts-coverage-at-sector-outperform/70571567) |
 | 30. 11. 2026 | MS (Zavolock) | V Bottom 50 screenu pro „rotační býčí trh“ (č. 34, analyst UW, cena 277,25 DKK); defenzivní farma má v odrazu zaostávat. UW známý od 15. 11. | log 2026-11 · MS 30. 11. (Rotational Bear to Rotational Bull) |
 | 22. 11. 2026 | MS (BluePaper Europe AI) | Novo jako příklad měřitelné AI produktivity v R&D (3× hit rate, 10× rychlejší reporty studií; zdroj Novo CMD 2026); v Europe AI 50 není, farma vítězové Roche, AZ, Novartis | log 2026-11 · MS 22. 11. (BluePaper Europe AI) |
 | 19. 11. 2026 | Tracker | ObesityWeek: post hoc REDEFINE 1 (early respondeři −25,4 %), Novocare, nový CFO, guidance −2 až +2 % CER, ADR 18. 11. −3,1 %, CagriSema FDA stále Q4 2026 | state.json pending_mentions · state/calendar.md |
@@ -129,6 +132,7 @@ Novo je vedle Eli Lilly jedním ze dvou globálních lídrů GLP-1 léčby diabe
 |---|---|---|
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 20. 11. 2026 | Novinky od 18. 11.: close 19. 11. 265,15 DKK (−2,32 %). Dánsko odškodnilo 31 pacientů s podezřením na poškození zraku (19. 11.), AI partnerství s nference (18. 11.). Bez dopadu na tezi | [MarketScreener](https://www.marketscreener.com/quote/stock/NOVO-NORDISK-A-S-1412980/) |
+| 2. 12. 2026 | **BofA Underperform, cíl 350 → 285 DKK** (1. 12.) a Scotiabank Sector Outperform na ADR (30. 11.) – rozpor bank. Close 1. 12. 284,40 DKK (+1,48 %), od onboardingu (265,15) +7 %. 1. 12. propouštění v produktové strategii v Dánsku (Bloomberg) a partnerství s Noom pro Wegovy. FDA k CagriSema ani Ozempic pill 25 mg zatím nerozhodla. Signál 🟡 beze změny, **alert 2. 12.** (změna doporučení velké banky u držené firmy) | [Investing.com](https://ca.investing.com/news/stock-market-news/bofa-cuts-novo-nordisk-stock-on-low-visibility-4988402), [NPinvestor](https://npinvestor.dk/nyheder/vestas-og-gn-store-nord-trak-c25-op-tirsdag/), [finanznachrichten](https://www.finanznachrichten.de/nachrichten-aktien/novo-nordisk-a-s.htm) |
 
 ## Zdroje
 
