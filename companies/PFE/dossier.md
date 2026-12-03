@@ -131,6 +131,7 @@ Pfizer je jedna z největších farmaceutických firem světa s tržbami ~63 mld
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 3. 12. 2026 | FDA přijala sNDA k rozšíření LITFULO (ritlecitinib) na nesegmentální vitiligo, PDUFA ve 2H 2027 (oznámeno 2. 12.) [Fakt]. Malá opce v imunologii, guidance 2027 kolem 15. 12. rozhoduje víc [Názor]. Signál beze změny | [Investing.com](https://www.investing.com/news/company-news/fda-accepts-pfizers-litfulo-application-for-vitiligo-treatment-93CH-5061142), [GSM](https://gsmglobalnews.com/article/d20261202-mail-pfizerlitfulo1.html) |
 | 1. 12. 2026 | Jefferies cíl 36 → 37 USD; FDA formálně stáhla registraci Oxbryta (mimo trh od 9/2024, bez finančního dopadu). Signál beze změny | [MarketScreener](https://www.marketscreener.com/news/jefferies-adjusts-pfizer-price-target-to-37-from-36-ce7851ded18ef220), [Federal Register](https://www.federalregister.gov/documents/2026/11/30/2026-24166/global-blood-therapeutics-withdrawal-of-approval-of-new-drug-application-for-oxbryta-voxelotor) |
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 20. 11. 2026 | Novinky od 18. 11.: close 19. 11. 27,57 USD (−1,73 %), od 4. 11. −10 %. Bez nových firemních zpráv po licenci od Starna (18. 11.) | [INDmoney](https://www.indmoney.com/us-stocks/pfizer-inc-share-price-pfe) |

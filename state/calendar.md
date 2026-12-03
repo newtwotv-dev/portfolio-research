@@ -5,7 +5,6 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 
 | Datum | Typ | Firma / událost | Poznámka | Zdroj |
 |---|---|---|---|---|
-| 25. 11. 2026 | makro | US core PCE (říjen), HDP Q3 2. odhad – **proběhlo** | core +0,3 % m/m, **3,3 % r/r** (odhad 3,2 %); HDP Q3 +4,3 % (odhad 3,6 %); FedWatch 97–98 % na hike 9. 12. | [stockanalysis](https://stockanalysis.com/news/us-pce-inflation-october-2026/) |
 | 26. 11. 2026 | makro | TNEK – Bank of Korea, rozhodnutí o sazbách – **proběhlo** | +25 bp na 3,25 % (Gavekal Daily 26. 11.) | Gavekal, 26. 11. 2026 |
 | 26. 11. 2026 | makro | US Thanksgiving (trhy zavřené), zápis ECB; 27. 11. zkrácený obchod do 13:00 ET | | newsquawk / Hawkeye 22. 11. |
 | 27. 11. 2026 | CMD | RHM – Capital Markets Day – **proběhlo** | cíle 2030 tržby 33–37 mld. EUR, marže ~20 %, cash conversion >50 %; guidance 2027 v 1Q27; akcie +3,3 % na 791,10 EUR (alert 28. 11.) | [Quartr](https://web.quartr.com/m/events/683576) |
@@ -18,7 +17,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 1. 12. 2026 | makro | Flash HICP eurozóny (listopad), US ISM výroba – **proběhlo** | HICP **3,7 %** r/r (konsenzus 3,9 %, říjen 4,0 %), jádro 2,4 % (Newsquawk uvádí 2,1 %, rozpor); ISM výroba 55,4; JOLTS 7,739 mil.; US 10Y ~5,04 % | [Newsquawk](https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---1st-december-2026), [Trading Economics](https://tradingeconomics.com/united-states/government-bond-yield/news/605965) | [ECB](https://www.ecb.europa.eu/press/calendars/statscal/ges/html/sthicp.en.html) |
 | 1. 12. 2026 | konference | MU – UBS Global Technology and AI Conference – **proběhlo** | 2027–28 napjatější než 2026, SCA přes 26, buyback od 9. 12.; akcie ~+4 % | [Quartr](https://web.quartr.com/m/events/801563) |
 | 1. 12. 2026 | dividenda | MC – ex-dividenda 5,50 EUR (dnes) | mechanicky ~−1,4 % kurzu; potvrzeno i Zonebourse | MarketScreener, Zonebourse |
-| 2. 12. 2026 | konference | AQST – Piper Sandler Healthcare Conference (prezentace CEO) | 10:30 ET | [Quartr](https://web.quartr.com/m/events/805506) |
+| 2. 12. 2026 | konference | AQST – Piper Sandler Healthcare Conference – **proběhlo** | AdCom se nečeká, ~70 reps, hotovost YE26 >70 mil. USD, nic nového nad deep dive | [Quartr](https://web.quartr.com/m/events/805506) |
 | 2. 12. 2026 | makro | Brazílie – HDP Q3 | konsenzus −0,3 % q/q; NU, INTR (po jmenování ministra Trabuca) | [Rio Times](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/) |
 | 3. 12. 2026 | politika | Jensen Huang (Nvidia) před senátním výborem pro bankovnictví, 16:00 SEČ | správa Nvidie, exportní kontroly; MU, AI hardware | [Newsquawk](https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election) |
 | prosinec 2026 | regulace | VST – ERCOT určí způsobilost base-load zdrojů („batch zero“) | klíčové pro texaská DC | MS, 6. 11. 2026 |
@@ -44,7 +43,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | do 31. 12. 2026 | FDA | NOVO – rozhodnutí FDA k CagriSema | uvedení v US začátkem 2027 | ad-hoc-news, 17. 11. 2026 |
 | do 31. 12. 2026 | FDA | GUTS – zahájení De Novo podání (Revita) | plné podání závisí na 12M datech | [Quartr](https://web.quartr.com/m/events/729202) |
 | do 31. 12. 2026 | regulace | AQST – podání Anaphylm v Kanadě | | Quartr (Jefferies, 16. 11. 2026) |
-| do 31. 12. 2026 | FDA | NOVO – rozhodnutí FDA k Ozempic pill 25 mg | | [Quartr](https://web.quartr.com/m/sources/s54291559100890016499254) |
+| 2. 12. 2026 | FDA | NOVO – FDA schválila Ozempic pill 25 mg – **proběhlo** | launch v US v lednu 2027 (alert 3. 12.) | [RTTNews](https://www.rttnews.com/3719999/fda-approves-higher-dose-of-novo-s-ozempic-pill-for-adults-with-type-2-diabetes.aspx) |
 | konec 2026 | LOE | PFE – Eliquis ztrácí exkluzivitu mimo US (v US 2027 Ibrance, Xtandi) | | [Quartr](https://web.quartr.com/m/sources/s88719764388669426303097) |
 | 31. 12. 2026 | management | NOVO – odchod CFO Knudsena, od 1. 1. Luigi La Corte | guidance 2027 sestaví nový CFO | [Quartr](https://web.quartr.com/m/sources/s72388224937) |
 | 3. 12. 2026 | dividenda | MC – výplata zálohy dividendy 5,50 EUR | ex-div 1. 12. | [Quartr H1](https://web.quartr.com/m/sources/s333713042019381349055) |
@@ -78,6 +77,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 11. 2. 2027 | earnings | TKA – Q1 2026/27 | | Quartr event 735368 |
 | 11. 2. 2027 | earnings | COIN – výsledky Q4 2026 | po zavření trhu | [Quartr](https://web.quartr.com/m/events/786517) |
 | 24. 2. 2027 | earnings | IOVA – výsledky Q4 2026 | | Quartr event 784028 |
+| 2H 2027 | FDA | PFE – PDUFA LITFULO (ritlecitinib) pro nesegmentální vitiligo | sNDA přijata 2. 12. 2026 | [Investing.com](https://www.investing.com/news/company-news/fda-accepts-pfizers-litfulo-application-for-vitiligo-treatment-93CH-5061142) |
 | 24. 2. 2027 | earnings | NU – výsledky Q4 2026 | po zavření trhu | [Quartr](https://web.quartr.com/m/events/800028) |
 | 25. 2. 2027 | earnings | VST – výsledky Q4 2026 | | [Quartr](https://web.quartr.com/m/events/795456) |
 | 1. 3. 2027 | earnings | VTS – výsledky Q4 2026 | po zavření | [Quartr](https://web.quartr.com/m/events/772987) |

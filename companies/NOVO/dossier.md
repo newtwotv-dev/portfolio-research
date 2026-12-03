@@ -85,7 +85,7 @@ Novo je vedle Eli Lilly jedním ze dvou globálních lídrů GLP-1 léčby diabe
 | Datum | Událost | Proč na tom záleží |
 |---|---|---|
 | do 31. 12. 2026 | Rozhodnutí FDA k CagriSema (launch v US začátkem 2027) | Hlavní nový produkt. Odpověď Lilly na tirzepatid |
-| do 31. 12. 2026 | Rozhodnutí FDA k Ozempic pill 25 mg | Posílení perorální řady v diabetu ([Quartr](https://web.quartr.com/m/sources/s54291559100890016499254)) |
+| ~~do 31. 12. 2026~~ **2. 12. 2026 – schváleno** | Rozhodnutí FDA k Ozempic pill 25 mg | FDA schválila (T2D vč. snížení KV rizika), launch v US v lednu 2027 ([RTTNews](https://www.rttnews.com/3719999/fda-approves-higher-dose-of-novo-s-ozempic-pill-for-adults-with-type-2-diabetes.aspx)) |
 | přelom 2026/27 | Frehemgo (denecimig, hemofilie): první launche v EU, v US 1H 2027 | Diverzifikace mimo GLP-1 ([Quartr](https://web.quartr.com/m/sources/s66788711009)) |
 | 31. 12. 2026 / 1. 1. 2027 | Odchod CFO Knudsena, nástup La Corteho. Snížení ceníkových cen v US na 675 USD | Guidance 2027 sestaví nový CFO. Cenový dopad |
 | 3. 2. 2027 | [Výsledky FY 2026 + guidance 2027](https://web.quartr.com/m/events/728062) | Návrat k růstu tržeb? |
@@ -133,6 +133,7 @@ Novo je vedle Eli Lilly jedním ze dvou globálních lídrů GLP-1 léčby diabe
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 20. 11. 2026 | Novinky od 18. 11.: close 19. 11. 265,15 DKK (−2,32 %). Dánsko odškodnilo 31 pacientů s podezřením na poškození zraku (19. 11.), AI partnerství s nference (18. 11.). Bez dopadu na tezi | [MarketScreener](https://www.marketscreener.com/quote/stock/NOVO-NORDISK-A-S-1412980/) |
 | 2. 12. 2026 | **BofA Underperform, cíl 350 → 285 DKK** (1. 12.) a Scotiabank Sector Outperform na ADR (30. 11.) – rozpor bank. Close 1. 12. 284,40 DKK (+1,48 %), od onboardingu (265,15) +7 %. 1. 12. propouštění v produktové strategii v Dánsku (Bloomberg) a partnerství s Noom pro Wegovy. FDA k CagriSema ani Ozempic pill 25 mg zatím nerozhodla. Signál 🟡 beze změny, **alert 2. 12.** (změna doporučení velké banky u držené firmy) | [Investing.com](https://ca.investing.com/news/stock-market-news/bofa-cuts-novo-nordisk-stock-on-low-visibility-4988402), [NPinvestor](https://npinvestor.dk/nyheder/vestas-og-gn-store-nord-trak-c25-op-tirsdag/), [finanznachrichten](https://www.finanznachrichten.de/nachrichten-aktien/novo-nordisk-a-s.htm) |
+| 3. 12. 2026 | **FDA schválila Ozempic pill 25 mg** (perorální semaglutid, diabetes 2. typu, vč. snížení KV rizika; oznámeno 2. 12. po close Kodaně). PIONEER PLUS: HbA1c −1,9 p. b. vs. −1,5 u 14 mg, hmotnost −7,0 vs. −4,5 kg za 52 týdnů. Uvedení v US v lednu 2027 [Fakt]. Jeden z katalyzátorů do konce 2026 splněn, CagriSema dál čeká. Close 2. 12. 283,45 DKK (−0,33 %), ADR 41,21 USD (+1,05 %). Signál 🟡 přehodnocen, beze změny (posílení perorální řady v diabetu, segmentu −5 % CER, teze stojí na obezitě, cenách v US a CagriSema) [Názor]. **Alert 3. 12.** | [RTTNews](https://www.rttnews.com/3719999/fda-approves-higher-dose-of-novo-s-ozempic-pill-for-adults-with-type-2-diabetes.aspx), [NPinvestor](https://npinvestor.dk/nyheder/oersted-steg-492-pct-paa-en-onsdag-hvor-c25-lukkede-op-124-pct/) |
 
 ## Zdroje
 

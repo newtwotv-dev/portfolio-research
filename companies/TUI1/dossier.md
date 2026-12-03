@@ -102,6 +102,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 2. 12. 2026 | JPMorgan | Overweight, cíl 12,20 → 12,60 EUR (před výsledky 9. 12.) | web: [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-mdax-verlierer-des-tages-2026-12-02) |
 | 30. 11. 2026 | MS (kredit) / SG | MS: CDS 248 bp (BB3, z 252), akcie −24 % YTD, v EU screenu „nejdražší CDS vůči akciím“; Zavolock preferuje tituly citlivé na otevření Hormuzu. SG: přes Hormuz teče jen ~17 % normálu produktů, jet fuel cca 40 % nad Brentem, letenky dál zdraží (negativní) | log 2026-11 · MS 30. 11. (Global Credit), SG 30. 11. (Commodity Compass, European Economic Outlook) |
 | 23. 11. 2026 | MS (Global Credit) | Screen akcie vs. kredit: CDS 252 bp (+17 bp YTD), akcie −24 % YTD – akcie slabší než kredit | log 2026-11 · MS 23. 11. (Global Credit) |
 | 22. 11. 2026 | MS (BluePaper Europe AI) | TUI jako stock idea v Travel & Leisure: integrovaný model a AI-bookable obsah (Mindtrip, ChatGPT app); package holidays ale střední riziko agentické disrupce, v Europe AI 50 není | log 2026-11 · MS 22. 11. (BluePaper Europe AI) |
@@ -124,6 +125,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 |---|---|---|
 | 21. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 30. 11. 2026 | Handelsblatt (29. 11.): CEO Ebel chce TUI víc profilovat jako hotely, výletní lodě a volný čas (strategie, ne guidance) – detail čekat 9. 12. s výsledky FY26. OPEC+ 29. 11. kvóty 2027 odložil na červen, ropa beze změny trendu (listopad ~−20 %, pro TUI příznivé). Signál beze změny | [Börse Express, 29. 11.](https://www.boerse-express.com/news/articles/tui-aktie-ebel-will-den-konzern-neu-aufstellen-967951), [digg/OPEC](https://digg.com/world-business/lh71mxdw) |
+| 3. 12. 2026 | JPM OW, cíl 12,20 → 12,60 EUR. Close 2. 12. **6,808 EUR (−2,24 %, nejhorší v MDAX)** při WTI ~87 USD po útocích na tankery v Zálivu. Výsledky FY26 9. 12. Signál beze změny | [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-mdax-verlierer-des-tages-2026-12-02), log 2026-12 · Hawkeye 1. 12. |
 
 ## Zdroje
 

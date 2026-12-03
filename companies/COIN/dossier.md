@@ -104,6 +104,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 1. 12. 2026 | Hawkeye Terminal | COIN +5,5 % (nejlepší ve financích) na odraz BTC a technologií, podpořeno Jefferies Buy z 30. 11. | log 2026-12 · Hawkeye 1. 12. |
 | 30. 11. 2026 | Jefferies | Převzala pokrytí: **Buy, cíl 151 USD** (spot objemy v listopadu +19 % m/m vs. trh +3 %, zisk podílu po hacku Binance, strategie „Everything Exchange“) | web: [Investing.com](https://www.investing.com/news/analyst-ratings/jefferies-assumes-coinbase-stock-coverage-with-buy-rating-151-target-93CH-5055317) |
 | 30. 11. 2026 | MS (Stratmann) | Coinbase premium (US poptávka) na 3. percentilu; burzy jsou v 2027 regulačně nejexponovanější segment (dohled Kongresu po hacku Binance, cost-basis reporting od února 2027, GENIUS/OCC od 18. 1. 2027); BTC 12M medián +27–45 %, ~1/3 šance na pokles, bear 25–31 tis. USD. Uvnitř MS Cyprys COIN UW | log 2026-11 · MS 30. 11. (Crypto Market Outlook 2027) |
 | 20. 11. 2026 | GS (US Weekly, HFTM) | Týden −20 %, 12M −58 %, fwd P/E 71x; short interest 12 % kapitalizace (3. nejvyšší mezi firmami nad 25 mld. USD), BTC −29 % YTD | log 2026-11 · GS 20. 11. (US Weekly Kickstart, HFTM) |
@@ -123,6 +124,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 3. 12. 2026 | Close 2. 12. **108,10 USD (−1,36 %)** blízko 52W minima, bez firemní zprávy; BTC ~59,4 tis. USD. GS Financial Services Conference 7. 12. Signál beze změny | [JournalArta](https://journalarta.com/en/2026/12/03/coinbase-shares-close-at-108-10-near-their-one-year-low/), log 2026-12 · Hawkeye 1. 12. |
 | 1. 12. 2026 | Jefferies převzala pokrytí (Buy, 151 USD); 8-K: nový Chief Accounting Officer Saqib Baig (ex-Peloton) od 30. 11. (CAO, ne CFO); akcie 30. 11. −2,9 % na ~103,92 USD při BTC pod 60 tis. MS Crypto Outlook 2027 v logu. Signál beze změny | [Investing.com](https://www.investing.com/news/analyst-ratings/jefferies-assumes-coinbase-stock-coverage-with-buy-rating-151-target-93CH-5055317), [SEC 8-K](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/coin-20261130.htm) |
 | 21. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 21. 11. 2026 | 20. 11. close 101,97 USD (−6,3 %), BTC poprvé od července pod 60 tis. USD (21. 11. ráno ~55,8 tis.) | briefs/alerts/2026-11-21.md |
