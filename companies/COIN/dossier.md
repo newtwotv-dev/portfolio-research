@@ -1,22 +1,23 @@
 # Coinbase Global (COIN) – dossier
 
-_Poslední aktualizace: 25. 11. 2026 · Tier: A · Skupina: Fintech · Quartr: [Coinbase Global (id 4189)](https://web.quartr.com/m/companies/4189) · IR: [investor.coinbase.com](https://investor.coinbase.com)_
+_Poslední aktualizace: 4. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [Coinbase Global (id 4189)](https://web.quartr.com/m/companies/4189) · IR: [investor.coinbase.com](https://investor.coinbase.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
 
-**Aktuální:** 🟡 **Sledovat:** Krypto cyklus jde proti firmě. Q3 2026 tržby klesly o 35 % r/r a transakční o 44 %. Q4 začal slabě: za 25 dní října jen ~165 mil. USD transakčních tržeb. BTC je na ~61–64 tis. USD, pod náklady těžby (JPM ~86 tis.). Akcie je −41 % QTD (GS 19. 11.) a 19. 11. udělala nové 52W minimum (close 108,87 USD). Strukturální ukazatele se přitom zlepšují: podíl na objemech je 10,7 % (proti 5,6 % r/r), předplatné a služby tvoří 49 % čistých tržeb, prediction markets mají run-rate přes 200 mil. USD a firma má 11 mld. USD zdrojů. Do deep dive bez akčního signálu. [Názor] · _od 21. 11. 2026_
-**Co by ho zvrátilo:** 🟢 Stabilizace BTC a návrat volatility a objemů, transakční tržby Q4 nad ~600 mil. USD, další růst podílu na trhu a USDC zůstatků, regulatorní pokrok (tržní struktura krypta), odliv klientů od Binance po hacku. 🔴 BTC dál dolů (pod ~55 tis. USD) s kapitulací retailu, transakční tržby Q4 výrazně pod odhadem MS (~607 mil.), ztráta podílu ve prospěch Robinhoodu a dalších, zhoršení regulace po nástupu demokratického Kongresu, problém s klíčovým partnerem (protistrana s 27 % tržeb).
+**Aktuální:** 🔴 **Teze oslabena:** BTC 3. 12. spadl o 12–15 % na ~51–52,5 tis. USD, nejníž od srpna 2024. Poprvé od března 2023 sáhl na realized price a likvidace přesáhly 2 mld. USD. Spouštěčem byla výzva NSA zrychlit přechod na postkvantovou kryptografii. Tím nastal 🔴 spouštěč z dossieru (BTC pod ~55 tis. USD s kapitulací pákových pozic). Akcie spadla o 9,1 % na 98,27 USD, nové 52W minimum. Transakční tržby Q4 tak nejspíš skončí pod laťkou ~600 mil. USD. Nové je i riziko kvantové bezpečnosti, které zasahuje celé krypto (Coinbase podle médií vyhlásila interní „code red“ na postkvantové zabezpečení). Strukturální plusy (podíl 10,7 %, předplatné 49 % tržeb, 11 mld. USD zdrojů) platí dál. Pozice je malá (Michal 1,7 %). [Názor] · _od 4. 12. 2026_
+**Co by ho zvrátilo:** 🟢/🟡 BTC zpět nad ~60 tis. USD a stabilizace objemů, transakční tržby Q4 nad ~600 mil. USD, konkrétní a důvěryhodný plán postkvantového zabezpečení (Bitcoin i Coinbase), regulatorní pokrok a další růst podílu a USDC zůstatků. **Tezi by definitivně rozbilo:** BTC měsíce pod realized price s propadem objemů jako v letech 2018–19 a 2022, záporná upravená EBITDA, výrazný odliv USDC nebo změna smlouvy s Circle, bezpečnostní incident nebo regulatorní zhoršení.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
 | 21. 11. 2026 | 🟡 Sledovat | Onboarding. Slabé transakční tržby a BTC pod tlakem, akcie na 52W minimu, MS UW 120. Strukturálně ale podíl a předplatné rostou. Výchozí stav do deep dive | [Quartr Q3 2026](https://web.quartr.com/m/events/720306), GS 19. 11. 2026, MS 7. 11. 2026 |
+| 4. 12. 2026 | 🔴 Teze oslabena (z 🟡) | BTC −12 až −15 % na ~51–52,5 tis. USD (realized price poprvé od 3/2023, likvidace >2 mld.) po výzvě NSA k postkvantové kryptografii, tedy spouštěč „BTC pod ~55 tis.“. Akcie −9,1 % na 98,27 USD (52W minimum), Q4 transakční tržby pravděpodobně pod ~600 mil. ARK přikoupila za ~13 mil. USD. [Názor] | [The Block](https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656), [JKN](https://news.jkn.co.kr/editions/english/post/1143647) |
 
 ## Pozice
 
 | Účet | Vlastník | Počet | Prům. cena | Měna | Váha v portfoliu vlastníka |
 |---|---|---|---|---|---|
-| t212_michal (Trading 212) | Michal | 0,12578467 | 166,21 | USD | **1,9 %** (k 19. 11. 2026, `tools/portfolio.py`) |
+| t212_michal (Trading 212) | Michal | 0,12578467 | 166,21 | USD | **1,7 %** (k 3. 12. 2026, `tools/portfolio.py`) |
 
 Tomáš COIN nedrží. Nerealizovaný P&L u Michala při 108,87 USD (close 19. 11.) je cca −34,5 % v USD, bez kurzu. [Fakt, výpočet]
 
@@ -104,6 +105,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 3. 12. 2026 | ARK Invest / Gavekal (L. Gave) | ARK přikoupila COIN za ~13,1 mil. USD v den propadu [Fakt]. Gavekal L. Gave (3. 12.): BTC a krypto mezi nejhoršími aktivy roku, obrat jen s novou likviditou [Názor] | [Wisevoter](https://wisevoter.com/world/us/2026/12/04/ark-invest-buys-coinbase-circle-shares), log 2026-12 · Gavekal 3. 12. (Inflationary Boom Trades) |
 | 1. 12. 2026 | Hawkeye Terminal | COIN +5,5 % (nejlepší ve financích) na odraz BTC a technologií, podpořeno Jefferies Buy z 30. 11. | log 2026-12 · Hawkeye 1. 12. |
 | 30. 11. 2026 | Jefferies | Převzala pokrytí: **Buy, cíl 151 USD** (spot objemy v listopadu +19 % m/m vs. trh +3 %, zisk podílu po hacku Binance, strategie „Everything Exchange“) | web: [Investing.com](https://www.investing.com/news/analyst-ratings/jefferies-assumes-coinbase-stock-coverage-with-buy-rating-151-target-93CH-5055317) |
 | 30. 11. 2026 | MS (Stratmann) | Coinbase premium (US poptávka) na 3. percentilu; burzy jsou v 2027 regulačně nejexponovanější segment (dohled Kongresu po hacku Binance, cost-basis reporting od února 2027, GENIUS/OCC od 18. 1. 2027); BTC 12M medián +27–45 %, ~1/3 šance na pokles, bear 25–31 tis. USD. Uvnitř MS Cyprys COIN UW | log 2026-11 · MS 30. 11. (Crypto Market Outlook 2027) |
@@ -124,6 +126,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 4. 12. 2026 | Close 3. 12. **98,27 USD (−9,09 %)**, vnitrodenně až 94,85 (−12,3 %), druhý zdroj 97,38. BTC −12 až −15 % na ~51–52,5 tis. USD po výzvě NSA (2. 12.) ke zrychlení přechodu na postkvantovou kryptografii, likvidace >2 mld. USD, Strategy −14 %. Coinbase podle médií vyhlásila interní „code red“ na postkvantové zabezpečení. ARK nákup ~13 mil. USD. **Signál 🟡 → 🔴.** GS konference (CFO) 7. 12. Alert 4. 12. | [The Block](https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656), [JKN](https://news.jkn.co.kr/editions/english/post/1143647), [Coin Edition](https://coinedition.com/coinbase-declares-code-red-to-accelerate-quantum-security-plans/) |
 | 3. 12. 2026 | Close 2. 12. **108,10 USD (−1,36 %)** blízko 52W minima, bez firemní zprávy; BTC ~59,4 tis. USD. GS Financial Services Conference 7. 12. Signál beze změny | [JournalArta](https://journalarta.com/en/2026/12/03/coinbase-shares-close-at-108-10-near-their-one-year-low/), log 2026-12 · Hawkeye 1. 12. |
 | 1. 12. 2026 | Jefferies převzala pokrytí (Buy, 151 USD); 8-K: nový Chief Accounting Officer Saqib Baig (ex-Peloton) od 30. 11. (CAO, ne CFO); akcie 30. 11. −2,9 % na ~103,92 USD při BTC pod 60 tis. MS Crypto Outlook 2027 v logu. Signál beze změny | [Investing.com](https://www.investing.com/news/analyst-ratings/jefferies-assumes-coinbase-stock-coverage-with-buy-rating-151-target-93CH-5055317), [SEC 8-K](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/coin-20261130.htm) |
 | 21. 11. 2026 | Onboarding (rychlý dossier) | Tracker |

@@ -1,22 +1,23 @@
 # Vistra (VST) – dossier
 
-_Poslední aktualizace: 24. 11. 2026 · Tier: A · Skupina: Energie · Quartr: [Vistra (id 3840)](https://web.quartr.com/m/companies/3840) · IR: [investor.vistracorp.com](https://investor.vistracorp.com)_
+_Poslední aktualizace: 4. 12. 2026 · Tier: A · Skupina: Energie · Quartr: [Vistra (id 3840)](https://web.quartr.com/m/companies/3840) · IR: [investor.vistracorp.com](https://investor.vistracorp.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
 
-**Aktuální:** 🟡 **Sledovat:** Fundamenty jsou silné. Upravená EBITDA za Q3 2026 vzrostla o 50 % r/r na 2,38 mld. USD. Firma zvedla střed guidance na 2026 a poprvé dala guidance na 2027 (EBITDA 7,7–8,5 mld. USD), kterou má z ~98 % zajištěnou. Akcie ale po midterms spadla o cca 19 % (140 → 112,89 USD), protože trh se bojí moratoria na datacentra v Texasu, a dnes stojí 124,15 USD. To odpovídá FCF yieldu cca 11 % na guidance 2027. GS (20. 11.) nevidí žádný blízký katalyzátor do texaské legislativy nebo dalšího PPA s datacentrem. Do deep dive bez akčního signálu. [Názor] · _od 21. 11. 2026_
+**Aktuální:** 🟢 **Teze posílena:** 2. 12. Vistra oznámila JV s Diamondback Energy a Helix Digital Infrastructure na napájení AI kampusu Bryant Ranch u Midlandu (TX). První fáze má 486 MW (modulární plyn + baterie) s 15letou smlouvou o dodávkách s nejmenovaným předním AI labem. Investice je ~2,3 mld. USD, provoz od 4Q27 s náběhem do 2Q28 a od 2029 možné připojení k síti až 800 MW. Vistra projekt vyvine a provozuje. Je to bod „Potvrdí“ z dossieru (nové plynové PPA s AI zákazníkem v ERCOT) a první texaský datacentrový kontrakt po midterms. Ukazuje, že poptávka běží i před legislativou Hinojosy. [Fakt/Názor] Výhrady: podíl Vistry v JV ani ekonomiku firma nezveřejnila, vůči flotile je projekt malý a závisí na procesu ERCOT Batch Zero. BMO (3. 12.) snížila cíl 196 → 190 USD. Fundamenty: Q3 EBITDA +50 % r/r, guidance 2027 7,7–8,5 mld. USD (~98 % zajištěno). [Fakt] · _od 4. 12. 2026_
 **Co by ho zvrátilo:** 🟢 Nové jaderné PPA (Beaver Valley, 2. část Comanche Peak) nebo plynové PPA v ERCOT, texaská legislativa jen se „zvednutou laťkou“ místo moratoria, zotavení forwardů ERCOT, Q4 a potvrzení guidance 2027 (25. 2.). 🔴 Plošné moratorium na nová DC v Texasu po nástupu Hinojosy (19. 1.), ohrožení projektu AWS u Comanche Peak, další pokles forwardů ERCOT pod nízké 50 USD/MWh, převis nabídky po lock-upu (30. 1.), zhoršení ratingu.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
 | 21. 11. 2026 | 🟡 Sledovat | Onboarding. Silné Q3 a guidance 2027, ale akcie je po midterms pod tlakem kvůli Texasu a bez blízkého katalyzátoru. Výchozí stav do deep dive | [Quartr Q3 2026](https://web.quartr.com/m/events/727815), GS 20. 11. 2026 |
+| 4. 12. 2026 | 🟢 Teze posílena (z 🟡) | JV s Diamondback a Helix: 486 MW plyn + baterie pro AI kampus u Midlandu, 15letá smlouva s předním AI labem, ~2,3 mld. USD, COD 4Q27 (bod Potvrdí: plynové PPA v ERCOT). Podíl VST v JV a ekonomika nezveřejněny. [Názor] | [RTTNews](https://www.rttnews.com/3719856/vistra-diamondback-helix-form-joint-venture-for-texas-ai-data-center-project.aspx), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/vistra-corp-stock-joins-usd-2-3-billion-texas-data-center-venture/70606100) |
 
 ## Pozice
 
 | Účet | Vlastník | Počet | Prům. cena | Měna | Váha v portfoliu vlastníka |
 |---|---|---|---|---|---|
-| t212_michal (Trading 212) | Michal | 0,17997611 | 127,50 | USD | **3,1 %** (k 19. 11. 2026, `tools/portfolio.py`) |
+| t212_michal (Trading 212) | Michal | 0,17997611 | 127,50 | USD | **3,3 %** (k 3. 12. 2026, `tools/portfolio.py`) |
 
 Tomáš VST nedrží. Nerealizovaný P&L u Michala při 124,15 USD (close 19. 11.) je cca −2,6 % v USD, bez kurzu. [Fakt, výpočet]
 
@@ -110,6 +111,8 @@ Vistra je největší konkurenční výrobce elektřiny v US. Po převzetí Coge
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 3. 12. 2026 | BMO | Cíl 196 → 190 USD (rating zdroj neuvádí) | web: [MarketScreener](https://www.marketscreener.com/news/bmo-capital-adjusts-vistra-price-target-to-190-from-196-ce7851dddc81f623) |
+| 2.–3. 12. 2026 | GS (Schneider, semis) / Hawkeye | GS: Texas dává 20 % čistých přírůstků US DC v 2027 a 27 % v 2028, moratorium by zasáhlo nové, ne rozestavěné projekty (VST jménem nezmíněn) [Názor]. Hawkeye 2. 12.: Williams podepsal s hyperscalerem 20letý kontrakt na plynovou elektrárnu Argo 2,5 GW v Texasu (konkurenční kapacita v ERCOT od 4Q28) [Fakt] | log 2026-12 · GS 3. 12., Hawkeye 2. 12. |
 | 22. 11. 2026 | MS (Powering AI) | OW, PT **211 USD** (v logu 8. 11. bylo 224), upside 83 % k ceně 20. 11., ve výběru „What to Own“; US výpadek energie pro DC ~80 GW 2026–30, exportní kontroly zužují přelití do Asie → roste hodnota zajištěné US energie; US CCGT ~7,7 c/kWh pod velkoobchodem ~9 c. Rozpor s GS (Buy PT 200, „bez katalyzátoru“) | log 2026-11 · MS 22. 11. (Powering AI) |
 | 20. 11. 2026 | GS (HFTM) | „Falling star“: −18 HF v Q3 (na 110), druhý největší úbytek popularity mezi AI tituly; HF rotují z IPP do regulovaných utilit. Na VIP listu zůstává (46 fondů, YTD −23 %) | log 2026-11 · GS 20. 11. (HFTM) |
 | 20. 11. 2026 | GS (Mehta, EUM Pulse) | Sentiment k IPP utlumený, po poklesu omezený downside, ale investoři nekupují. U VST chybí blízký katalyzátor, čeká pohyb v pásmu do jasna v Texasu nebo dalšího DC PPA. Preferuje Talen a CEG | log 2026-11 · GS 20. 11. (EUM Pulse) |
@@ -129,6 +132,7 @@ Vistra je největší konkurenční výrobce elektřiny v US. Po převzetí Coge
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 4. 12. 2026 | **JV Bryant Ranch (oznámeno 2. 12., v běhu 3. 12. nezachyceno):** s Diamondback (pozemek, plyn) a Helix: 1. fáze 486 MW (modulární plyn + baterie), 15letá smlouva s „předním AI labem“, ~2,3 mld. USD, COD 4Q27, náběh do 2Q28, připojení k síti až 800 MW od 2029 (podle ERCOT Batch Zero). Vistra projekt vyvine, provozuje a dodává energetické služby. Akcie 1. 12. +3,26 %, 2. 12. premarket 130,55 USD. BMO cíl 196 → 190. **Signál 🟡 → 🟢.** Alert 4. 12. | [RTTNews](https://www.rttnews.com/3719856/vistra-diamondback-helix-form-joint-venture-for-texas-ai-data-center-project.aspx), [World Oil](https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/), [MarketScreener](https://www.marketscreener.com/news/bmo-capital-adjusts-vistra-price-target-to-190-from-196-ce7851dddc81f623) |
 | 21. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 21. 11. 2026 | 20. 11. close 115,25 USD (−7,2 %), AI/energetický výprodej, firemní zpráva žádná. Nové zmínky GS EUM Pulse (20. 11.) a MS US Credit (19. 11.) | briefs/alerts/2026-11-21.md |
 | 24. 11. 2026 | 23. 11. ~124,80 USD (+8,3 %, nepotvrzený close) – rally AI power titulů po návratu Huanga do Nvidie (GEV +9,1 %, CEG +5,8 %, Bloom ~+22 %). MS Powering AI (22. 11.): OW, PT 211 USD (dříve 224), US výpadek energie pro DC ~80 GW. Signál 🟡 beze změny | briefs/alerts/2026-11-24.md, [TipRanks](https://www.tipranks.com/news/ai-power-stocks-rally-hard-as-jensen-huangs-nvidia-return-sparks-energy-rally), log 2026-11 · MS 22. 11. |

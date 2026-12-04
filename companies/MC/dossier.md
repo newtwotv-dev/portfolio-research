@@ -1,6 +1,6 @@
 # LVMH (MC) – dossier
 
-_Poslední aktualizace: 30. 11. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
+_Poslední aktualizace: 4. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -106,6 +106,7 @@ Kontext H1 2026: tržby 38,6 mld. EUR (+2 % org.), provozní zisk 8,7 mld. (mar�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 3. 12. 2026 | HSBC / ING | HSBC cíl 440 → 430 EUR, Hold [Fakt]. ING (2. 12.): do francouzských voleb vstupuje pro-tržní kandidát Lisnard, podle ING spíš víc nejistoty [Názor] | web: [ideal-investisseur](https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-rebound-by-nearly-1-5-among-the-strongest-gains-in-the-cac-40/30892.html); log 2026-12 · ING 2. 12. |
 | 30. 11. 2026 | MS (kredit, Patkar) / MS (Zavolock) | CDS 35 bp (AA3) beze změny, akcie 401 EUR (−38 % YTD, 14. percentil) po odrazu z 382; stále mezi „nejdražšími CDS vůči akciím“. Zavolock: luxus v pořadí pro rotační býčí trh těsně pod indexem | log 2026-11 · MS 30. 11. (Global Credit; Rotational Bear to Rotational Bull) |
 | 27.–29. 11. 2026 | nejmenovaný broker | Další mírný škrt cíle 495 → 490 EUR (Buy) vedle JPM 455 a Jefferies 380 (už v dossieru); Hermès 30. 11. −1,1 % po škrtech čínských čísel Q4 (Bernstein, UBS) – read-across | web: [ad-hoc-news](https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/lvmh-draws-twin-target-cuts-as-analysts-brace-for-a-tough-year-end/70567359) |
 | 27. 11. 2026 | JPM, Jefferies | Snížení cílových cen: **JPM 500 → 455 EUR**, **Jefferies 415 → 380 EUR**, ratingy beze změny (JPM zůstává pozitivní, Jefferies cíl pod cenou ~401 EUR) – banky se připravují na slabý konec roku [Fakt] | web: [Börse Express](https://www.boerse-express.com/news/articles/lvmh-aktie-jpmorgan-stutzt-das-kursziel-auf-455-euro-967419), [it-boltwise](https://www.it-boltwise.de/lvmh-ueber-broker-zielen-jefferies-und-jpmorgan-senken-ratings-bleiben.html) |

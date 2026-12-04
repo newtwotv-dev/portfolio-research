@@ -1,6 +1,6 @@
 # thyssenkrupp (TKA) – dossier
 
-_Poslední aktualizace: 30. 11. 2026 · Tier: A · Skupina: Průmysl · Quartr: [thyssenkrupp (id 5770)](https://web.quartr.com/m/companies/5770) · IR: [thyssenkrupp.com/en/investors](https://www.thyssenkrupp.com/en/investors/calendar)_
+_Poslední aktualizace: 4. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [thyssenkrupp (id 5770)](https://web.quartr.com/m/companies/5770) · IR: [thyssenkrupp.com/en/investors](https://www.thyssenkrupp.com/en/investors/calendar)_
 _Poslední deep dive: companies/TKA/deep-dive-v1.md (18. 11. 2026)_
 
 ## Signál
@@ -14,6 +14,7 @@ _Poslední deep dive: companies/TKA/deep-dive-v1.md (18. 11. 2026)_
 | 18. 11. 2026 | ⚡ Ke zvážení: redukovat (teze 🟡) | Deep dive v1: vážený výnos ~4 % p. a. vs. požadovaných 12–15 %, scénáře 5,10 / 12,00 / 20,40 EUR (25/50/25). Pozice 13,4 % vs. rámec 5–8 %, rodina thyssenkrupp ~17,7 %. Doporučení: postupně k ~7–8 %, část před 8. 12. | companies/TKA/deep-dive-v1.md |
 | 21. 11. 2026 | 🟡 Sledovat (redukce pozastavena) | Cena 10,31 EUR pod spouštěčem ~10,4 EUR při stejných fundamentech → vážený výnos ~13 % p. a. ≈ laťka 12–15 %. Koncentrace 13 % zůstává, přehodnotit 8. 12. [Odhad/Názor] | briefs/alerts/2026-11-21.md, deep-dive-v1 |
 | 30. 11. 2026 | ⚡ Ke zvážení: redukovat (teze 🟡), část před 8. 12. | Cena 11,065 EUR (close 27. 11.) zpět nad spouštěčem ~10,4 EUR při stejných fundamentech → vážený výnos ~8 % p. a. < laťka 12–15 %; pozice 12,9 % vs. rámec 5–8 %. Pauza z 21. 11. tím končí [Odhad/Názor] | briefs/portfolio/2026-11-30.md, deep-dive-v1 |
+| 4. 12. 2026 | ⚡ Ke zvážení: redukovat (teze 🟡), beze změny (přehodnoceno) | JPM (O'Kane) Neutral → **Overweight, cíl 18 EUR** (vyšší ceny oceli v EU). Je to názor brokera, ne data. Cíl 18 EUR leží mezi naším base (12,00) a bull (20,40) scénářem, scénáře se nemění, dokud nevyjde FY 8. 12. Cena ~11,2 EUR (+~1 % od weekly) je nad spouštěčem ~10,4, pozice 12,8 % nad rámcem 5–8 %. Logika „menší část před 8. 12.“ (snížit riziko eventu) platí. Upgrade ale zvyšuje šanci, že výsledky překvapí nahoru. [Názor] | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/thyssenkrupp-aktie-jpmorgan-stuft-auf-overweight-hoch/70608927), deep-dive-v1 |
 
 ## Pozice
 
@@ -118,6 +119,7 @@ Steel CMD (28. 9. 2026): střednědobě 1,2 mld.+ EUR adj. EBITDA, většinou ze
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 3. 12. 2026 | JPM (D. O'Kane) | **Neutral → Overweight, cíl 15,50 → 18,00 EUR** (studie 2. 12., důvod: vyšší ceny oceli v Evropě). V dossieru byl naposled Neutral 12,80 (13. 7.), mezikrok na 15,50 nemáme. Akcie ráno až +4 % (11,57–11,63), zavřela jen ~+1 % (~11,2) [Fakt] | web: [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/thyssenkrupp-aktie-jpmorgan-stuft-auf-overweight-hoch/70608927) |
 | 23. 11. 2026 | Kepler Cheuvreux | Cíl 17 → 14 EUR, Buy (doplněno 1. 12., dosud v dossieru chybělo) | web: [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/thyssenkrupp-aktie-kepler-cheuvreux-senkt-kursziel-auf-14-euro/70569822) |
 | 30. 11. 2026 | SG / Gavekal | SG: elektřina v Německu koncem listopadu cca 148 EUR/MWh (~1,7× proti jaru) brzdí energeticky náročný průmysl; EU chystá tři obchodní nástroje proti Číně. Gavekal: fwd EPS evropských průmyslovek od 2023 +54 % díky AI a elektrifikaci (nepřímo) | log 2026-11 · SG 30. 11. (European Economic Outlook), Gavekal 30. 11. (Europe And AI) |
 | 18. 11. 2026 | Deutsche Bank | Buy potvrzen, cíl 17 EUR; čeká solidní Q4 a opatrný výhled 26/27 | web: [Börse Express](https://www.boerse-express.com/news/articles/thyssenkrupp-aktie-synagowitz-sieht-kurstreiber-bei-tk-accelis-964248) |
@@ -132,6 +134,7 @@ Steel CMD (28. 9. 2026): střednědobě 1,2 mld.+ EUR adj. EBITDA, většinou ze
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 4. 12. 2026 | JPM Neutral → Overweight, cíl 18 EUR (3. 12.). Close 3. 12. ~11,2 EUR (nepotvrzeno, Stuttgart 21:55 11,16). Inbox: BCA Sima uzavřela long čínských materiálů s −29 % (čínské nadkapacity), Alpine GTAAI škrtá komodity. Signál ⚡ beze změny (přehodnoceno), výsledky FY + výhled 8. 12. (06:30 CET). Pozice 12,8 % (`tools/portfolio.py`, 3. 12.). Alert 4. 12. | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/thyssenkrupp-aktie-jpmorgan-stuft-auf-overweight-hoch/70608927), log 2026-12 · BCA 2. 12., Alpine 3. 12. |
 | 1. 12. 2026 | Doplněn Kepler (23. 11.: 17 → 14 EUR, Buy). Akcie 30. 11. ~11,21 EUR (+1,3 %, odhad). Výsledky FY 8. 12. (Quartr: i media call 09:00 UTC). Signál beze změny (⚡ ke zvážení redukovat, část před 8. 12.) | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/thyssenkrupp-aktie-kepler-cheuvreux-senkt-kursziel-auf-14-euro/70569822), [Quartr](https://web.quartr.com/m/events/820594) |
 | 18. 11. 2026 | Založen dossier (onboarding). Signál 🟡. Ověřeno, že FY 2025/26 ještě nevyšlo (termín 8. 12. 2026) | Quartr, IR kalendář, web |
 | 18. 11. 2026 | Novinky 11.–18. 11.: varování SSAB a odklad DRI na 2029 → −2,5 % (13. 11.). GS pod 5 % (16. 11.). Za týden −8 %, žádný jednodenní pohyb ≥ 8 % | ad-hoc-news, MarketScreener |

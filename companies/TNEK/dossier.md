@@ -1,6 +1,6 @@
 # TNE Korea (TNEK, 티앤이코리아) – dossier
 
-_Poslední aktualizace: 2. 12. 2026 · Tier: B (plánovaný nákup) · Skupina: Energie (návrh, viz níže) · Quartr: mimo Quartr (search_companies 18. 11. 2026 firmu nenašel) · IR: [IRGO – IR stránka 0053F0](https://m.irgo.co.kr/IR-COMP/0053F0/)_
+_Poslední aktualizace: 4. 12. 2026 · Tier: B (plánovaný nákup) · Skupina: Energie (návrh, viz níže) · Quartr: mimo Quartr (search_companies 18. 11. 2026 firmu nenašel) · IR: [IRGO – IR stránka 0053F0](https://m.irgo.co.kr/IR-COMP/0053F0/)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -115,6 +115,7 @@ _Rozpor [Fakt]: **KRW: GS 1 280 vs. SG 1 410.** Silnější KRW by zvedl hodnotu
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 4. 12. 2026 | Close 3. 12. **22 600 KRW (+2,7 %)**, od 27. 11. (13 030) +73 %. 4. 12. ráno propad −8 až −12 % (19 850–20 700, rozpětí 19 460–23 550), realizace zisků bez oznámení na DART/KIND. Inbox: MS Cross-Asset (Korea E/P na 20letém extrému levnosti), Gavekal Gatley (odolnost Koreje stojí na čipech), Gavekal box (CPI 2,7 %, BoK dál utahuje). Lock-up 29. 12. Tier B, nedrženo | [investing](https://www.investing.com/equities/tne-korea), [Seoul Shinmun](https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500030) |
 | 3. 12. 2026 | Close 2. 12. **22 000 KRW (+21,75 %)**, high 23 450; za dva dny +43,5 % (z 15 330), od 25. 11. přes +100 %. Tah dál Bloomberg (SpaceX ~4,3 GW palivových článků Bloom u Starbase, odvozeno z žádosti o emisní povolení, smlouva nepotvrzena). KIS vede TNEK jako druhou volbu mezi korejskými dodavateli Bloomu (po Vinatechu). 3. 12. ráno ~22 600 (+2,7 %, nepotvrzeno). Korejský export polovodičů v listopadu +265 % r/r. Riziko: 2M lock-up ~1,47 mil. akcií 29. 12. Tier B, nedržen → bez alertu | [Job-post](https://www.job-post.co.kr/news/articleView.html?idxno=242542), [Vegannews](https://www.vegannews.co.kr/news/article.html?no=415305), [Etoday](https://www.etoday.co.kr/news/view/2655148), log 2026-12 · Hawkeye 1. 12. |
 | 2. 12. 2026 | Close 1. 12. **18 070 KRW (+17,87 %)**, pátá rostoucí seance; 2. 12. ráno ~21 950–22 700 KRW (+21 až +26 %, 09:12–09:13 KST). Tah dál Bloomberg 30. 11. (SpaceX ~4,3 GW palivových článků Bloom u Starbase; Bloom +18 % 30. 11. i 1. 12.) a KIS (tržby 2027E +130,6 %). Firemní oznámení o kontraktu žádné. Další lock-up 29. 12. (1,47 mil. akcií). Od 25. 11. cca +2,3x [Odhad, výpočet z cen v deníku]. Tier B, nedržen → bez alertu; riziko prudkého obratu po spekulativním růstu a uvolnění lock-upů [Názor] | [JobPost](https://www.job-post.co.kr/news/articleView.html?idxno=242261), [WideDaily](https://www.widedaily.com/news/articleView.html?idxno=305250) |
 | 1. 12. 2026 | Close 30. 11. 15 330 KRW (+17,7 %, první den po 1M lock-upu); 1. 12. vnitrodenně 19 100–19 260 (+25 %) po zprávě Bloombergu, že SpaceX podle žádosti u TCEQ plánuje ~4,3 GW palivových článků Bloom Energy u Starbase (TNEK dodává blowery do SOFC Bloomu; nepotvrzeno, firemní oznámení žádné). Od 25. 11. ~+75 %. Tier B, nedržen → bez alertu, do týdenní kontroly 7. 12. | [etoday](https://www.etoday.co.kr/news/view/2655148), [Wide Daily](https://www.widedaily.com/news/articleView.html?idxno=305166) |

@@ -1,6 +1,6 @@
 # Nu Holdings (NU) – dossier
 
-_Poslední aktualizace: 2. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [Nu (id 11343)](https://web.quartr.com/m/companies/11343) · IR: [ir.nu](https://www.investidores.nu/en/)_
+_Poslední aktualizace: 4. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [Nu (id 11343)](https://web.quartr.com/m/companies/11343) · IR: [ir.nu](https://www.investidores.nu/en/)_
 _Poslední deep dive: [v1 – 26. 11. 2026](deep-dive-v1.md) ([Claude Doc](https://claude.ai/artifact/4bd5LE66A6hFaCHC3eRcwU)) · valuace [valuation-v1.py](valuation-v1.py)_
 
 ## Signál
@@ -139,6 +139,7 @@ Vážený cíl **17,10 USD → ~17,6 % p. a.** vs. požadovaný výnos **14–18
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 4. 12. 2026 | Insider prodeje (MarketBeat): spoluzakladatelka Cristina Junqueira 250 tis. akcií za 12,96 USD (27. 11., ~3,2 mil. USD, vůči jejímu podílu malé; zřejmě shodné s Form 4 z 1. 12.), ředitel Fragelli 20 tis. za 13,00 (30. 11.). 3. 12. vnitrodenně ~12,30 (−1,6 %), brazilské banky slabé, USD/BRL 5,66. Inbox: Gavekal box HDP Brazílie 3Q −0,4 % q/q, MS inflace 2027 3,9 % pod konsenzem. Investor Day 8. 12. Signál beze změny | [MarketBeat](https://www.marketbeat.com/instant-alerts/options-nu-nyse-nu-stock-sees-heavy-call-option-buying-2026-12-03/), log 2026-12 · Gavekal 3. 12., MS 1. 12. |
 | 2. 12. 2026 | Close 1. 12. 12,90 USD. Form 4 (1. 12.): US CEO prodal akcie třídy A za ⌀ 12,96 USD (objem neověřen, zřejmě rutinní). Ibovespa −2,08 % (fiskální projev Trabuca), Gavekal (1. 12.) naopak konstruktivně k Brazílii (silnější BRL → prostor pro nižší Selic). Investor Day 8. 12. Signál beze změny | [StockTitan](https://stocktitan.net/overview/NU/), [Brasil Inovador](https://brasilinovador.com.br/ibovespa-b3-recua-208-aos-174-631-pontos-com-cautela-fiscal-e-dolar-fecha-a-r-558/), log 2026-12 · Gavekal 1. 12. |
 | 1. 12. 2026 | BofA cíl 12 → 11 USD (Underperform). Investor Day 8. 12. beze změny. Signál beze změny | [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-nu-nyse-nu-stock-price-target-cut-by-bank-of-america-2026-11-30/) |
 | 19. 11. 2026 | Onboarding (rychlý dossier) | Tracker |

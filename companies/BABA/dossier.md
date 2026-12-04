@@ -1,6 +1,6 @@
 # Alibaba Group (BABA) – dossier
 
-_Poslední aktualizace: 2. 12. 2026 · Tier: A · Skupina: Čína · Quartr: [Alibaba Group (id 3609)](https://web.quartr.com/m/companies/3609) · IR: [alibabagroup.com](https://www.alibabagroup.com/en-US/ir-financial-reports-quarterly-results)_
+_Poslední aktualizace: 4. 12. 2026 · Tier: A · Skupina: Čína · Quartr: [Alibaba Group (id 3609)](https://web.quartr.com/m/companies/3609) · IR: [alibabagroup.com](https://www.alibabagroup.com/en-US/ir-financial-reports-quarterly-results)_
 _Poslední deep dive: [companies/BABA/deep-dive-v1.md](deep-dive-v1.md) (1. 12. 2026, výpočty `valuation-v1.py`) · Claude Doc: [Deep dive: Alibaba Group (BABA) – 1. 12. 2026](https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe)_
 
 ## Signál
@@ -119,6 +119,7 @@ Formální finanční guidance Alibaba nedává. Z FQ1 FY27: růst cloudu má d�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 2. 12. 2026 | BCA (Sima, China strategie) | China Key Views 2027: A-shares OW → Neutral, **offshore (MSCI China) Neutral potvrzen**. Alibaba jmenovitě mezi platformami, které můžou těžit z AI adopce, cloudu a levnějších čínských modelů. Upgrade ale BCA nedává: AI infrastruktura je kapitálově náročná, konkurence tvrdá, monetizace pomalá a slabá poptávka domácností dusí reklamu a e-commerce [Názor BCA]. Reflační pivot až koncem 2027 nebo začátkem 2028, hiky Fedu v příštích 3–6 M tlačí na likviditu v HK [Názor BCA]. Z grafu: MSCI China vs. ACWI na minimu od 2016 [Fakt z grafu]. **Rozpor** uvnitř BCA (Berezin long MCHI, Budaghyan OW offshore v EM) a s GS (H-shares OW) | log 2026-12 · BCA 2. 12. (China Key Views 2027) |
 | 1. 12. 2026 | Hawkeye Terminal (Reuters) | Reuters: Megaspeed měl kontrakty na hardware Nvidie pod US exportními kontrolami za 13,3 mld. USD, včetně transakcí s dcerou Alibaby; které proběhly a zda byly licence, Reuters nezjistil [Fakt]. Další detail kauzy, ne nový krok US vlády | log 2026-12 · Hawkeye 1. 12. |
 | 1. 12. 2026 | BOCOM International | Buy, cíl 128 HKD po snížení předpokladů pro cloud [Fakt] | web: [Blockchain.news](https://blockchain.news/news/20261201-price-prediction-baba-shares-hold-near-short-term-support) |
 | 1. 12. 2026 | Gavekal (L. Gave) | Qwen mezi levnými čínskými modely („AI BYD zdarma“), které chtějí US laby zakázat; cenová výhoda vs. regulatorní riziko v US (Alibaba jménem nezmíněna) | log 2026-12 · Gavekal 1. 12. (AI Arms Race) |
@@ -159,6 +160,7 @@ Formální finanční guidance Alibaba nedává. Z FQ1 FY27: růst cloudu má d�
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 4. 12. 2026 | Close 3. 12. 87,26 USD (−1,1 %, close 2. 12. 88,24), HK 4. 12. otevření −1 % (85,3 HKD). Inbox: **BCA Sima** (A-shares OW → N, offshore N, Alibaba jménem s AI/cloud potenciálem bez upgradu, pivot až koncem 2027), MS Cross-Asset (MSCI China −19 % YTD), Gavekal C. Gave (bankovní index jako předstihový indikátor obratu úvěru), Hawkeye 2. 12. (MATCH Act, výslech právníka Nvidie). Huang v Senátu 3. 12. bez nového opatření. Signál beze změny, 🔴 spouštěče z deep dive nenastaly | log 2026-12 · BCA 2. 12., MS 1. 12., Gavekal 2. 12.; [gurufocus](https://www.gurufocus.com/news/9238565/chinese-adrs-mostly-fall-as-golden-dragon-index-drops-118-baba-pdd) |
 | 19. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 19. 11. 2026 | Novinky od 18. 11.: nové 52W minimum 81,81, close 81,90 USD (−2,93 %, 18. 11.). Aletheia zvedla cíl na 190 USD (Buy). Výsledky FQ2 FY27 19. 11. v době zpracování ještě nebyly zveřejněné | [eToro](https://www.etoro.com/markets/baba), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/alibaba-stock-aletheia-raises-target-to-190-us-dollars-before-results/70530716), [Quartr](https://web.quartr.com/m/events/736903) |
 | 19. 11. 2026 | Research Inbox: Gavekal (12., 13. a 17. 11.) – role Alibaby v kauze Megaspeed a spekulativní riziko US sankcí; BCA 18. 11.: kontroly čipů se 3–6 měsíců zpřísní, pak obnova příměří US–Čína | log 2026-11 · Gavekal 12./13./17. 11., BCA 18. 11. |
