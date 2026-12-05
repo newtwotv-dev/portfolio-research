@@ -131,6 +131,7 @@ SMSH sell-side pokrytí nemá. V logu je jen makro kontext (#israel, #eu-defense
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 5. 12. 2026 | Close 4. 12. **1 792 ag. (+5,6 %)**, zpráva nedohledána. Inbox: MS A&D – Elbit (nejbližší kotovaný izraelský peer) P/E CY27 35,8×, EW, cíl 840 USD. Signál beze změny | [Bizportal](https://www.bizportal.co.il/capitalmarket/quote/generalview/1237742), log 2026-12 · MS 4. 12. (A&D Flyby) |
 | 3. 12. 2026 | Close 2. 12. **1 650 ag. (−4,24 %)** bez dohledané zprávy (TA-35 −0,34 %), od 30. 11. (1 733) −4,8 %. Signál beze změny | [Bizportal](https://www.bizportal.co.il/capitalmarket/quote/generalview/1237742), [TheMarker](https://finance.themarker.com/stock/1237742) |
 | 1. 12. 2026 | Nová zakázka ~1,1 mil. USD od MO nejmenované evropské země NATO (první zákazník v zemi): SMASH 3000 SA proti dronům, dodávka Q2/2027, opce na SMASH X4 a HOPPER do konce 2028 (~2 % výhledu tržeb 2026, strategicky další země NATO) [Fakt]. Akcie 30. 11. vnitrodenně 1 733 ag. (+3,2 %). 26. 11. Hakshara Participations prodala 60 000 akcií za 1 608 ag. (blok). Signál beze změny | [Bizportal](https://www.bizportal.co.il/capitalmarket/news/article/20050979), [Raksha Anirveda](https://raksha-anirveda.com/smart-shooter-secures-contract-worth-1-1-million-with-a-new-customer-a-european-nato-member-nation/), [Globes](https://www.globes.co.il/portal/instrument.aspx?instrumentid=640583) |
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Deep dive – onboarding |

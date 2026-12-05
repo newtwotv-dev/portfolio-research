@@ -5,8 +5,6 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 
 | Datum | Typ | Firma / událost | Poznámka | Zdroj |
 |---|---|---|---|---|
-| 27. 11. 2026 | CMD | RHM – Capital Markets Day – **proběhlo** | cíle 2030 tržby 33–37 mld. EUR, marže ~20 %, cash conversion >50 %; guidance 2027 v 1Q27; akcie +3,3 % na 791,10 EUR (alert 28. 11.) | [Quartr](https://web.quartr.com/m/events/683576) |
-| 27. 11. 2026 | makro | Francie flash CPI (listopad) – **proběhlo** | výsledek v tomto běhu nedohledán (oček. 3,8 %) – ECB, #france-fiscal | Simply Wall St 23. 11. |
 | 29. 11. 2026 | makro | OPEC+ (7 zemí s dobrovolnými škrty; kvóty 2027) – **proběhlo** | kvóty 2027 nestanoveny, rozhodnutí do 6. 6. 2027 (posouzení max. kapacity); dobrovolné škrty na leden podle neověřených zpráv beze změny; ropa v Asii 30. 11. jen mírně (VTS, TUI1) | [digg/OPEC](https://digg.com/world-business/lh71mxdw), [tradersagency](https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets) |
 | 29. 11. 2026 | lock-up | TNEK – uvolnění 1M lock-upů – **proběhlo** | 1 785 498 akcií (16,0 %), free float ~47 %; 30. 11. akcie +16 % (13:30 KST) | [Infostock](https://www.infostockdaily.co.kr/news/articleView.html?idxno=219146) |
 | do 30. 11. 2026 | restrukturalizace | TKCC – nový návrh k francouzské jednotce pro úřad práce (po zrušeném prodeji Mutares) | malé, test správy portfolia | ad-hoc-news, 20. 11. 2026 |
@@ -18,7 +16,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 2. 12. 2026 | makro | Brazílie – HDP Q3 – **proběhlo** | −0,4 % q/q (konsenzus −0,3 %), r/r 1,1 %; NU, INTR | Gavekal box 3. 12. |
 | 3. 12. 2026 | politika | Jensen Huang (Nvidia) před senátním výborem pro bankovnictví – **proběhlo** | ostrá kritika z obou stran (Megaspeed, pašování čipů), žádný zákon ani nové opatření; vyšetřování pokračuje. NVDA −0,8 %, SOX +3,9 % | [Al Jazeera](https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways) |
 | prosinec 2026 | regulace | VST – ERCOT určí způsobilost base-load zdrojů („batch zero“) | klíčové pro texaská DC | MS, 6. 11. 2026 |
-| 4. 12. 2026 | makro | US NFP (listopad) | konsenzus +90 tis., nezaměstnanost 4,1 %, mzdy +0,3 % m/m; poslední velké číslo před FOMC | [Newsquawk](https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election), Hawkeye 29. 11. |
+| 4. 12. 2026 | makro | US NFP (listopad) – **proběhlo** | **−6 tis.** (konsenzus +80–88 tis.), revize září/říjen −78 tis., nezaměstnanost 4,0 % (úbytek pracovní síly), mzdy +0,2 % m/m / +3,0 % r/r; 10Y −6 bp na ~5,02 %, hike 9. 12. dál ~94 % | [BLS](https://www.bls.gov/news.release/empsit.htm), [capitaldigest](https://capitaldigest.com/treasury-yields-slip-after-november-payrolls-unexpectedly-fall-ahead-of-fed-meeting/) |
 | 4. nebo 11. 12. 2026 | index | Rebalancing Hang Seng indexů (HSTECH 30 → 50 členů) | >12,5 mld. USD pasivních toků; BABA | GS China Kickstart, 28. 11. 2026 |
 | 7.–9. 12. 2026 | lock-up | LIME – konec 160denního lock-upu po IPO (~40,1 mil. akcií bez Uberu) | ~60 % akcií v oběhu, GS/JPM mohou uvolnit dřív; dřív chybně ~27. 12. | [S-1/A](https://www.sec.gov/Archives/edgar/data/0001699963/000162828026044471/neutronholdingsinc-sx1a1.htm), [Brimind](https://brimindinvest.com/lockup-radar/lime) |
 | 7. 12. 2026 | konference | COIN – Goldman Sachs U.S. Financial Services Conference (CFO) | 17:20 UTC | [Quartr](https://web.quartr.com/m/events/823223) |
@@ -26,6 +24,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 7. 12. 2026 | earnings | TKCC – předběžné výsledky FY 2025/26 (první po spin-offu) | quiet period 23. 11.–6. 12.; v Quartru od 2. 12. (call 10:00 UTC) | [IR tk accelis](https://www.investors.tkaccelis.com/) |
 | 8. 12. 2026 | earnings | TKA – výsledky FY 2025/26 + výhled 2026/27 | 06:30 CET; media call 10:00 CET ([Quartr](https://web.quartr.com/m/events/820594)), analytici 12:30 CET; FCF, plán pro ocel, dividenda | [Quartr](https://web.quartr.com/m/events/722119) |
 | 8. 12. 2026 | investor day | NU – první Investor Day | dlouhodobá strategie | [Quartr](https://web.quartr.com/m/events/744463) |
+| 9. 12. 2026 | konference | COIN – 55th Annual Nasdaq Investor Conference | 13:00 UTC | [Quartr](https://web.quartr.com/m/events/825775) |
 | 8.–9. 12. 2026 | makro | FOMC (Fed) – rozhodnutí o sazbách | +25 bp v cenách na 94–98 % (Polymarket/FedWatch 27.–29. 11.), leden ~66 %; Waller zmínil +50 bp; dopad SOFI, NU, VTS, IBKR, biotech | Market Brief 30. 11. |
 | 9. 12. 2026 | kapitál | MU – konec omezení z CHIPS Act | vedení chce přebytečnou hotovost vracet akcionářům (možný buyback) | [Quartr](https://web.quartr.com/m/sources/s329493047807869614976) |
 | 9. 12. 2026 | earnings | TUI1 – výsledky FY 2026 + výhled FY27, výroční zpráva, konference pro analytiky | guidance upr. EBIT 1,2–1,3 mld. EUR | Quartr event 691155, ad-hoc-news 20. 11. |
@@ -44,7 +43,6 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | konec 2026 | LOE | PFE – Eliquis ztrácí exkluzivitu mimo US (v US 2027 Ibrance, Xtandi) | | [Quartr](https://web.quartr.com/m/sources/s88719764388669426303097) |
 | 31. 12. 2026 | management | NOVO – odchod CFO Knudsena, od 1. 1. Luigi La Corte | guidance 2027 sestaví nový CFO | [Quartr](https://web.quartr.com/m/sources/s72388224937) |
 | 3. 12. 2026 | dividenda | MC – výplata zálohy dividendy 5,50 EUR | ex-div 1. 12. | [Quartr H1](https://web.quartr.com/m/sources/s333713042019381349055) |
-| kdykoliv | regulace | GUTS – rozhodnutí Nasdaq Hearings Panelu o listingu | cena pod 1 USD od 27. 10. | SEC 10-Q 3Q26 |
 | 7. 12. 2026 | dividenda | PFE – výplata čtvrtletní dividendy | record date byl 6. 11. | [Fool](https://www.fool.com/investing/2026/11/19/pfizer-will-pay-its-352nd-straight-quarterly-divid/) |
 | 29. 12. 2026 | lock-up | TNEK – uvolnění 2M lock-upů (akcie od 25. 11. ~+75 %, 1. 12. vnitrodenně ~19 200 KRW) | ~13 % akcií, free float → ~60 % | [ipokorea](https://ipokorea.kr/lockup), Eugene IPO report |
 | 10.–11. 1. 2027 | politika | Konec US–čínského příměří z Busanu | bez prodloužení možné clo až 65 % na část zboží (Gavekal); BABA | Gavekal 27. 11., MS Public Policy 23. 11. |
@@ -79,6 +77,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 25. 2. 2027 | earnings | VST – výsledky Q4 2026 | | [Quartr](https://web.quartr.com/m/events/795456) |
 | 1. 3. 2027 | earnings | VTS – výsledky Q4 2026 | po zavření | [Quartr](https://web.quartr.com/m/events/772987) |
 | 3. 3. 2027 | earnings | GUTS – výsledky Q4 2026 | | [Quartr](https://web.quartr.com/m/events/763805) |
+| 9. 3. 2027 | regulace | GUTS – lhůta Nasdaq Hearings Panelu: bid ≥1 USD aspoň 10 obchodních dní (rozhodnutí 1. 12. 2026) | jinak delisting; maximum diskrece panelu | [SEC 8-K](https://www.sec.gov/Archives/edgar/data/1572616/000119312526488409/guts-20261130.htm) |
 | 5. 3. 2027 | earnings | AQST – výsledky Q4 2026 | | [Quartr](https://web.quartr.com/m/events/784036) |
 | 11. 3. 2027 | earnings | RHM – výsledky Q4/FY 2026 | | [Quartr](https://web.quartr.com/m/events/763869) |
 | 16. 3. 2027 | FDA | AQST – PDUFA Anaphylm | 75 mil. USD od RTW podmíněno schválením do 30. 6. 2027 | Quartr (Jefferies, 16. 11. 2026) |
@@ -94,6 +93,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 25. 3. 2027 | earnings | CSG – výsledky Q4/FY 2026 | | [Quartr](https://web.quartr.com/m/events/796107) |
 | 1H 2027 | klinika | IOVA – finální data IOV-LUN-202 (kongres), podklad pro sBLA v plicích | | [Quartr](https://web.quartr.com/m/events/786311) |
 | 5. 5. 2027 | earnings | NOVO – výsledky Q1 2027 | | [Quartr](https://web.quartr.com/m/events/796766) |
+| 1. 6. 2027 | regulace | GUTS – lhůta k MVLS ≥50 mil. a MVPHS ≥15 mil. USD (výzvy 30. 11. a 3. 12. 2026) | alternativa přechod na Nasdaq Capital Market | [SEC 8-K](https://www.sec.gov/Archives/edgar/data/1572616/000119312526488409/guts-20261130.htm) |
 | 12. 5. 2027 | earnings | TUI1 – výsledky Q2 FY27 | | [Quartr](https://web.quartr.com/m/events/801304) |
 | 13. 5. 2027 | earnings | TKA – Q2 2026/27 | | [Quartr](https://web.quartr.com/m/events/802167) |
 | polovina 2027 | kapacita | MU – první wafery z ID1 (Idaho) a dodávky z Tongluo | růst nabídky MU | [Quartr](https://web.quartr.com/m/sources/s66732233835527500060703) |

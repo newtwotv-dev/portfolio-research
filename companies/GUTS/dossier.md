@@ -5,7 +5,7 @@ _Poslední deep dive: zatím ne_
 
 ## Signál
 
-**Aktuální:** 🟡 Sledovat: Revita splnila 6M primární cíl studie REMAIN-1, ale firma má hotovost jen do 2Q27, varování going concern a běžící delistingové řízení na Nasdaqu. Do deep dive bez akčního signálu. [Názor] · _od 18. 11. 2026_
+**Aktuální:** 🟡 Sledovat: Revita splnila 6M primární cíl studie REMAIN-1, ale firma má hotovost jen do 2Q27, varování going concern a listing na Nasdaqu jen podmíněně do 9. 3. 2027 (bid ≥1 USD 10 dní; panel 1. 12. 2026) plus nové výzvy k MVLS/MVPHS (lhůta 1. 6. 2027). Do deep dive bez akčního signálu. [Názor] · _od 18. 11. 2026, text aktualizován 5. 12. 2026_
 **Co by ho zvrátilo:** 🟢 pokud 12M data REMAIN-1 (1Q27) splní druhý co-primary endpoint a firma získá financování / partnera bez drtivého ředění. 🔴 pokud Nasdaq panel rozhodne o delistingu, firma oznámí hluboce diskontovanou emisi nebo 12M data neprojdou.
 
 | Datum | Signál | Důvod | Zdroj |
@@ -65,7 +65,7 @@ Fractyl vyvíjí Revita – jednorázový ambulantní endoskopický zákrok, kte
 | Čtvrtletní provozní cash burn | těsně pod 16 mil. USD (3Q26); cíl ~8 mil. USD do konce 2Q27 | – | ↓ (plán) | [Quartr transcript Q3](https://web.quartr.com/m/events/729202) |
 | REMAIN-1 (pivotní) | 6M: regain 5,1 % vs. 8,2 % sham, p=0,0023; 12M topline 1Q27 | midpoint 1Y: 7,8 % vs. 13,0 % (deskriptivní) | čeká se | [Quartr study update](https://web.quartr.com/m/events/774177) |
 | Regulace a úhrady | De Novo podání plánováno koncem 4Q26; CPT 1122T od 1. 1. 2027; CMS RAPID rozhodnutí do začátku 1Q27 | – | – | [Quartr Q3 2026](https://web.quartr.com/m/events/729202) |
-| Listing na Nasdaqu | bid pod 1 USD od 27. 10. 2026; slyšení před panelem 19. 10. 2026, rozhodnutí nevydáno | po splitu 16 dní nad 1 USD (5.–26. 10.) | ↓ | [10-Q 3Q26](https://www.sec.gov/Archives/edgar/data/0001572616/000119312526458318/guts-20260930.htm) |
+| Listing na Nasdaqu | panel 1. 12. 2026: výjimka do 9. 3. 2027, podmínka bid ≥1 USD 10 dní po sobě; nové výzvy MVLS <50 mil. (30. 11.) a MVPHS <15 mil. USD (3. 12.), lhůta 1. 6. 2027 | bid pod 1 USD od 27. 10. 2026, panel bez rozhodnutí | ↓ | [10-Q 3Q26](https://www.sec.gov/Archives/edgar/data/0001572616/000119312526458318/guts-20260930.htm) |
 | Počet akcií (ředění) | 13,26 mil. (2. 11. 2026, po splitu 1:12); warranty Tranche B 1,76 mil. ks @ 12,60 USD | – | – | [10-Q 3Q26](https://www.sec.gov/Archives/edgar/data/0001572616/000119312526458318/guts-20260930.htm) |
 
 ## Poslední výsledky
@@ -82,7 +82,8 @@ Fractyl vyvíjí Revita – jednorázový ambulantní endoskopický zákrok, kte
 
 | Datum | Událost | Proč na tom záleží |
 |---|---|---|
-| kdykoliv | Rozhodnutí Nasdaq Hearings Panelu | Riziko delistingu na OTC; po nedávném reverse splitu Nasdaq obvykle nedává novou lhůtu [Odhad – ověřit pravidlo v deep dive] |
+| do 9. 3. 2027 | Lhůta Nasdaq Hearings Panelu: bid ≥1 USD aspoň 10 obchodních dní (rozhodnutí 1. 12. 2026, 8-K 4. 12.) | Jinak delisting na OTC; 9. 3. je maximum diskrece panelu. Při ceně ~0,7 USD nejspíš další reverse split nebo silný katalyzátor [Odhad] |
+| do 1. 6. 2027 | Lhůta k MVLS ≥50 mil. a MVPHS ≥15 mil. USD (10 dní), alternativa přechod na Nasdaq Capital Market | Druhá linie listingového rizika |
 | konec 4Q 2026 | Zahájení De Novo podání u FDA | Regulační milník; plné podání závisí na 12M datech |
 | 1. 1. 2027 | Účinnost CPT kódu 1122T pro Revitu | Kódování pro budoucí úhrady |
 | začátek 1Q 2027 | Rozhodnutí CMS o on-rampu v RAPID | Pokud ano, výrazně lepší pozice v úhradách Medicare než base case |
@@ -110,6 +111,7 @@ Fractyl vyvíjí Revita – jednorázový ambulantní endoskopický zákrok, kte
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 5. 12. 2026 | **Nasdaq (8-K 4. 12.):** Hearings Panel 1. 12. povolil další listing na Nasdaq Global Market **do 9. 3. 2027** pod podmínkou, že akcie do té doby uzavře na ≥1 USD aspoň 10 obchodních dní po sobě (plus průběžné zprávy o plánu). 9. 3. 2027 je podle panelu maximum jeho diskrece. Po splnění roční „Panel Monitor“. K tomu **dvě nové výzvy:** MVLS pod 50 mil. USD (30. 11.) a MVPHS pod 15 mil. USD (3. 12.), lhůta do 1. 6. 2027, alternativa přechod na Nasdaq Capital Market. Reverse split 8-K nezmiňuje (poslední 1:12 účinný 2. 10. 2026). Akcie kolem 0,69–0,71 USD, ke splnění chybí cca +40–45 % [Odhad]. Signál 🟡 beze změny: panel nerozhodl o delistingu (to by byl 🔴 spouštěč), ale riziko je časově ohraničené a bez katalyzátoru (12M data REMAIN-1 v 1Q27) nejspíš neprojde bez dalšího splitu [Názor] | [SEC 8-K](https://www.sec.gov/Archives/edgar/data/1572616/000119312526488409/guts-20261130.htm), [secwatch](https://secwatch.observer/filing/0001193125-26-488409) |
 | 18. 11. 2026 | Založen dossier (onboarding), signál 🟡 Sledovat, quartr_id 16403 ověřen | [Quartr](https://web.quartr.com/m/companies/16403) |
 | 18. 11. 2026 | Novinky 11.–18. 11.: výsledky 3Q26 + 10-Q (going concern, panel Nasdaq bez rozhodnutí, covenant), +11,27 % 13. 11. 2026 | [Quartr Q3 2026](https://web.quartr.com/m/events/729202), [Gotrade](https://www.heygotrade.com/en/us-stock/guts/) |
 | 19. 11. 2026 | 18. 11. close 1,08 USD (+11,9 %), první close nad 1 USD od 27. 10.; bez zprávy či filingu. Pro obnovení compliance obvykle ≥ 10 seancí s bidem ≥ 1 USD, panel má ale vlastní diskreci [Odhad]; rozhodnutí panelu zatím nepadlo. Q4 2026 výsledky 3. 3. 2027 (Quartr). Signál beze změny | [Seeking Alpha](https://seekingalpha.com/symbol/GUTS), [StockTitan](https://www.stocktitan.net/overview/GUTS/), [Quartr](https://web.quartr.com/m/events/763805) |

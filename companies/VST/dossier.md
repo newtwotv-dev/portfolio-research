@@ -111,6 +111,7 @@ Vistra je největší konkurenční výrobce elektřiny v US. Po převzetí Coge
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 3. 12. 2026 | Hawkeye Terminal | Diamondback zveřejnil požadavek 486 MW na AI kampus v Západním Texasu – jde o projekt JV s Vistrou z 2. 12. [Fakt]. Barclays: capex 6 hyperscalerů 1,3 bil. USD v 2027, riziko dražšího financování DC ve 2H27 [Názor autora] | log 2026-12 · Hawkeye 3. 12. |
 | 3. 12. 2026 | BMO | Cíl 196 → 190 USD (rating zdroj neuvádí) | web: [MarketScreener](https://www.marketscreener.com/news/bmo-capital-adjusts-vistra-price-target-to-190-from-196-ce7851dddc81f623) |
 | 2.–3. 12. 2026 | GS (Schneider, semis) / Hawkeye | GS: Texas dává 20 % čistých přírůstků US DC v 2027 a 27 % v 2028, moratorium by zasáhlo nové, ne rozestavěné projekty (VST jménem nezmíněn) [Názor]. Hawkeye 2. 12.: Williams podepsal s hyperscalerem 20letý kontrakt na plynovou elektrárnu Argo 2,5 GW v Texasu (konkurenční kapacita v ERCOT od 4Q28) [Fakt] | log 2026-12 · GS 3. 12., Hawkeye 2. 12. |
 | 22. 11. 2026 | MS (Powering AI) | OW, PT **211 USD** (v logu 8. 11. bylo 224), upside 83 % k ceně 20. 11., ve výběru „What to Own“; US výpadek energie pro DC ~80 GW 2026–30, exportní kontroly zužují přelití do Asie → roste hodnota zajištěné US energie; US CCGT ~7,7 c/kWh pod velkoobchodem ~9 c. Rozpor s GS (Buy PT 200, „bez katalyzátoru“) | log 2026-11 · MS 22. 11. (Powering AI) |
@@ -132,6 +133,7 @@ Vistra je největší konkurenční výrobce elektřiny v US. Po převzetí Coge
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 5. 12. 2026 | Akcie 4. 12. ~129,05 USD (~−3,5 %, vnitrodenní) s AI výprodejem (OpenAI); BMO cíl 190 už v alertu 4. 12. JPM 2027 Outlook čeká přesun nových DC z Texasu (rozpor s GS). Signál 🟢 beze změny | [marketbeat](https://www.marketbeat.com/instant-alerts/price-vistra-nyse-vst-stock-falls-35-following-analyst-downgrade-2026-12-04/), log 2026-12 · JPM 2. 12. |
 | 4. 12. 2026 | **JV Bryant Ranch (oznámeno 2. 12., v běhu 3. 12. nezachyceno):** s Diamondback (pozemek, plyn) a Helix: 1. fáze 486 MW (modulární plyn + baterie), 15letá smlouva s „předním AI labem“, ~2,3 mld. USD, COD 4Q27, náběh do 2Q28, připojení k síti až 800 MW od 2029 (podle ERCOT Batch Zero). Vistra projekt vyvine, provozuje a dodává energetické služby. Akcie 1. 12. +3,26 %, 2. 12. premarket 130,55 USD. BMO cíl 196 → 190. **Signál 🟡 → 🟢.** Alert 4. 12. | [RTTNews](https://www.rttnews.com/3719856/vistra-diamondback-helix-form-joint-venture-for-texas-ai-data-center-project.aspx), [World Oil](https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/), [MarketScreener](https://www.marketscreener.com/news/bmo-capital-adjusts-vistra-price-target-to-190-from-196-ce7851dddc81f623) |
 | 21. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 21. 11. 2026 | 20. 11. close 115,25 USD (−7,2 %), AI/energetický výprodej, firemní zpráva žádná. Nové zmínky GS EUM Pulse (20. 11.) a MS US Credit (19. 11.) | briefs/alerts/2026-11-21.md |
