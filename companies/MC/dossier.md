@@ -1,24 +1,26 @@
 # LVMH (MC) – dossier
 
-_Poslední aktualizace: 4. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
-_Poslední deep dive: zatím ne_
+_Poslední aktualizace: 6. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
+_Poslední deep dive: [v1 – 6. 12. 2026](deep-dive-v1.md) (výpočty [valuation-v1.py](valuation-v1.py), Claude Doc: https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs)_
 
 ## Signál
 
-**Aktuální:** 🟡 **Sledovat:** Q3 2026 přineslo jen +1 % organicky. Čínská klientela klesla o „mid-teens“ a Fashion & Leather Goods (jádro zisku) −5 %. Akcie je kolem 390 EUR, tedy cca −40 % od ročního maxima a těsně nad ročním minimem. Banky se k luxusu rozcházejí (JPM OW, GS ↑ Neutral, MS UW). Do deep dive bez akčního signálu. [Názor] · _od 20. 11. 2026_
-**Co by ho zvrátilo:** 🟢 FY 2026 (25. 1. 2027) s návratem F&LG k růstu, stabilizací čínské klientely a provozní marží kolem 22 % i přes FX. Potvrzení slibovaného FX tailwindu v 2027. 🔴 F&LG dál záporně i v Q4/Q1, Asie bez Japonska horší než −5 %, provozní marže pod ~20 %, další daňové zásahy ve Francii (surtax, program LFI) nebo fiskální šok kolem voleb 2027.
+**Aktuální:** 🟡 **Sledovat: držet** · ⚡ **ke zvážení přikoupit k ~5 %** jen při ceně ≤ ~330 EUR (vážený scénář +50 %, Buy) nebo po 🟢 FY 2026 a Q1 2027 (F&LG Q4 ≥ −2 %, Q1 ≥ 0 %, marže PRO ≥ 21 %) při ceně do ~430 EUR. Deep dive v1: vážený cíl 489 EUR (12/2028), ~13,4 % p. a. s dividendami vs. požadovaných 9–11 %, hranici Buy ale nesplňuje. Cena (P/E 16,9× 2027e) podle reverse DCF obsahuje pomalé zotavení (~3,6 % růst při marži 21 %), ne kolaps. Edge je mírná. [Názor] · _od 20. 11. 2026, potvrzeno 6. 12. 2026 ([deep dive v1](deep-dive-v1.md))_
+**Co by ho zvrátilo:** 🟢 FY 2026 (25. 1. 2027) s F&LG v Q4 ≥ −2 %, Asií bez Japonska ≥ −3 % a marží PRO ≥ 21 %, Q1 2027 s F&LG ≥ 0 % a volby (18. 4. / 2. 5. 2027) bez radikálního daňového výsledku → váhy 25/50/25 (~16 % p. a.), pozice k 5 %. 🔴 F&LG záporně i v Q1 2027, marže FY 2026 < 20,5 %, čínská klientela dál dvouciferně dolů, trvalá nebo vyšší daňová přirážka → redukovat k ~2 %. **Definitivně by tezi rozbilo**, kdyby LV klesal i v H1 2027 pod novým CEO a marže skupiny šla pod 19 %.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
 | 20. 11. 2026 | 🟡 Sledovat | Onboarding. Q3 +1 % org., Čína −mid-teens, F&LG −5 %, akcie u ročního minima, rozpor bank v luxusu. Výchozí stav do deep dive | [Quartr Q3 2026](https://web.quartr.com/m/events/716218) |
+| 6. 12. 2026 | 🟡 Sledovat (beze změny) + ⚡ ke zvážení přikoupit k ~5 % podmíněně (≤ ~330 EUR nebo 🟢 FY 2026 / Q1 2027) | Deep dive v1: bear 268 / base 509 / bull 768 EUR (30/50/20), vážený 489 EUR, ~13,4 % p. a. vs. 9–11 %. Mírná edge, LV pod novým CEO je hlavní riziko | [deep-dive-v1.md](deep-dive-v1.md) |
 
 ## Pozice
 
 | Účet | Vlastník | Počet | Prům. cena | Měna | Váha v portfoliu vlastníka |
 |---|---|---|---|---|---|
-| t212_tomas (Trading 212) | Tomáš | 0,5149949 | 614,49 | EUR | **3,4 %** (k 18. 11. 2026, `tools/portfolio.py`) |
+| t212_tomas (Trading 212) | Tomáš | 0,5149949 | 614,49 | EUR | **3,5 %** (k 4. 12. 2026, `tools/portfolio.py`) |
 
-Michal MC nedrží. Nerealizovaný P&L Tomáše při 388,10 EUR (close 18. 11.): **−36,8 %** (v EUR, bez kurzu). [Fakt, `tools/portfolio.py`]
+Michal MC nedrží. Nerealizovaný P&L Tomáše k 4. 12.: **−35,6 %** (`tools/portfolio.py` při 395,45 EUR, v EUR bez kurzu; při close 396,65 EUR −35,5 %). [Fakt]
+**Rámcová velikost (deep dive v1):** Tomáš **3–5 %** (dnes 3,5 %, v rámci, spodní polovina; nad 5 % ne kvůli koncentraci na čínskou spotřebu spolu s BABA). Michal 0 % teď, max. 0–2 % až po 🟢. [Názor]
 
 ## Snapshot
 
@@ -26,15 +28,15 @@ Michal MC nedrží. Nerealizovaný P&L Tomáše při 388,10 EUR (close 18. 11.):
 |---|---|---|
 | Sektor / subsektor | Apparel, Accessories & Luxury Goods (GICS). Konglomerát luxusu: Fashion & Leather Goods (LV, Dior, Celine, Loewe, Fendi, Loro Piana), Watches & Jewelry (Tiffany, Bvlgari), Wines & Spirits (Moët, Hennessy), Perfumes & Cosmetics, Selective Retailing (Sephora, DFS) [Fakt] | [Quartr](https://web.quartr.com/m/companies/4196), [Quartr Q3](https://web.quartr.com/m/events/716218) |
 | Země HQ, listingy | Paříž, Francie. Euronext Paris (MC, CAC 40), ADR v US (OTC) [Fakt] | [Quartr](https://web.quartr.com/m/companies/4196) |
-| Market cap / EV | 193,8 mld. EUR při close 19. 11. 2026 [Fakt] ([ABC Bourse](https://abcbourse.com/cotation/MCp)). Quartr uvádí 198,9 mld. EUR (starší kotace) ([Quartr](https://web.quartr.com/m/companies/4196)). EV cca 202 mld. EUR (market cap + čistý dluh 8,2 mld. k 30. 6., bez leasingů) [Odhad] | |
-| Cena, 52W low–high | **391,90 EUR** (close 19. 11. 2026, +0,98 % d/d). Roční rozpětí 375,65–654,30 EUR [Fakt]. Od maxima −40 % [Fakt, výpočet]. 2. 10. stála 378,55 EUR, −41 % YTD [Fakt] ([MarketScreener](https://uk.marketscreener.com/quote/stock/LVMH-4669/news-press-releases/)) | [ABC Bourse](https://abcbourse.com/cotation/MCp) |
-| Free float / insider ownership | Free float 49,3 % [Fakt] ([Zonebourse](https://www.zonebourse.com/cours/action/LVMH-50914027/)). Rodina Arnault drží přes 50 % základního kapitálu [Fakt] ([Quartr FY 2025](https://web.quartr.com/m/sources/s355128298730278074861)) | |
+| Market cap / EV | **~196 mld. EUR** při close 4. 12. 2026 (~494 mil. akcií) [Fakt] ([Zonebourse](https://www.zonebourse.com/cours/action/LVMH-4669/)). EV ~212 mld. EUR (čistý dluh 8,2 + závazky na odkup menšin 6,4 + menšiny 1,6 mld. k 30. 6.), leasingy navíc 16,3 mld. [Výpočet, [valuation-v1.py](valuation-v1.py)] | |
+| Cena, 52W low–high | **396,65 EUR** (close 4. 12. 2026, −0,54 % d/d). 52W 375,65–654,30 EUR, od maxima −39 %. Za rok −35,8 % (s div.), MA50 387,91 / MA200 444,97 [Fakt]. Dno listopadu 382 EUR (23. 11.) [Fakt] | [Zonebourse](https://www.zonebourse.com/cours/action/LVMH-4669/), [ideal-investisseur 4. 12.](https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-fall-nearly-36-over-one-year-as-louis-vuitton-changes-its-chief-executive/31064.html) |
+| Free float / insider ownership | Free float 49,3 % [Fakt] ([Zonebourse](https://www.zonebourse.com/cours/action/LVMH-50914027/)). Rodina Arnault drží přes 50 % základního kapitálu [Fakt] ([Quartr FY 2025](https://web.quartr.com/m/sources/s355128298730278074861)); po fúzi Agache do Dioru Agache SCA přímo 49,76 % kapitálu a 65,55 % hlasů [Fakt] ([Business Standard](https://www.business-standard.com/world-news/arnault-tightens-control-on-lvmh-with-simpler-holding-structure-126092401515_1.html)) | |
 | Tržby (TTM) | cca 79,9 mld. EUR (Q4 2025 + 9M 2026) [Fakt, výpočet z: FY 2025 [80,8 mld.](https://web.quartr.com/m/sources/s311056402472904481844), 9M 2025 58,09 mld. a 9M 2026 [57,15 mld.](https://web.quartr.com/m/sources/s44152302440)]. FY 2025 −5 % reportovaně, −1 % organicky [Fakt] | Quartr |
 | Gross / EBIT / FCF / net margin | H1 2026: hrubá marže 67,1 %, provozní (PRO) marže 22,5 % (8,7 mld. EUR), čistý zisk 5,7 mld., FCF 4,1 mld. [Fakt] ([Quartr H1](https://web.quartr.com/m/events/648785)). FY 2025: provozní marže 22 %, FCF 11,3 mld. (cca 14 % tržeb), čistý zisk 10,9 mld. (cca 13,5 %) [Fakt/výpočet] ([Quartr FY25](https://web.quartr.com/m/events/398254)) | |
 | Net debt / EBITDA | Čistý finanční dluh 8,2 mld. EUR (30. 6. 2026), net debt/equity 11,8 % [Fakt] ([Quartr H1](https://web.quartr.com/m/sources/s68727778235)). EBITDA FY 2025 21,96 mld. EUR [Fakt] ([Quartr financials](https://web.quartr.com/m/documents/2675793)), tedy cca 0,3–0,4x bez leasingů [Odhad] | |
-| CEO | Bernard Arnault (předseda a CEO), CFO Cécile Cabanis [Fakt] | [Quartr Q3 call](https://web.quartr.com/m/sources/s73374981659350296894181) |
-| Konsenzus (rating, cílová cena) | 27 analytiků, průměr „Accumuler“, cíl 491 EUR (+25 % k 391,90) [Fakt] (Zonebourse, převzato Trackerem 19. 11., `state/calendar.md`). P/E na EPS 2025 (21,86 EUR) cca 17,9x [Odhad, výpočet z [Quartr](https://web.quartr.com/m/sources/s83814125327)]. Dividenda 2025 13 EUR, tedy výnos cca 3,3 % [Fakt/výpočet] ([Quartr](https://web.quartr.com/m/sources/s323498095457478404244)) | |
-| Denní likvidita | 19. 11. 597 571 ks, tedy cca 0,23 mld. EUR [Fakt/výpočet] ([ABC Bourse](https://abcbourse.com/cotation/MCp)). Průměr a kategorizaci doplnit v deep dive | |
+| CEO | Bernard Arnault (předseda a CEO, 77 let), CFO Cécile Cabanis. CEO Louis Vuitton od 1. 1. 2027 Damien Bertrand (Beccari zůstává předsedou LV a šéfem LVMH Fashion Group) [Fakt] | [Quartr Q3 call](https://web.quartr.com/m/sources/s73374981659350296894181), [BigGo/Reuters 30. 11.](https://finance.biggo.com/news/31159756-fe01-47bc-aa1b-19fb69d7e1ff) |
+| Konsenzus (rating, cílová cena) | 27 analytiků, průměr „Accumuler“, cíl **483,47 EUR** (+21,9 %; 19. 11. 491 EUR) [Fakt] ([Zonebourse 4. 12.](https://www.zonebourse.com/cours/action/LVMH-4669/)). P/E **18,2× 2026e / 16,9× 2027e** (konsenzus), 18,1× EPS 2025 (21,86). EV/EBITDA 2025 9,7×, FCF yield 5,8 %. Dividenda 13 EUR = 3,3 % [Fakt/výpočet] ([Quartr](https://web.quartr.com/m/sources/s323498095457478404244)). Peers: Hermès 27,4× 2027e, Richemont ~24,6× FY3/27e, Moncler 15,7× 2027e (deep dive v1, krok 9) | |
+| Denní likvidita | 4. 12. 503 786 ks (~0,20 mld. EUR), 19. 11. 597 571 ks (~0,23 mld.), asi 0,1 % mcap denně. Vůči velikosti a 49% free floatu **průměrná** [Fakt/Odhad] ([Zonebourse](https://www.zonebourse.com/cours/action/LVMH-4669/), [ABC Bourse](https://abcbourse.com/cotation/MCp)). RSI 14 neověřeno (odhad ~50) | |
 
 ## Byznys v kostce
 
@@ -42,19 +44,21 @@ LVMH je největší luxusní skupina světa s tržbami 80,8 mld. EUR za 2025. [F
 
 ## Investiční teze
 
-**Tomášova teze:** doplnit
+**Tomášova teze:** doplnit (Tomáš zatím vlastní tezi nezadal)
 
-**Pracovní teze / variant perception:** Po propadu o cca 40 % od ročního maxima trh oceňuje LVMH na ~18x zisku 2025. Implicitně tak čeká dlouhou stagnaci luxusu, strukturální ztrátu čínské poptávky a odchod aspirační střední třídy. Pracovní hypotéza: jde hlavně o cyklus (čínský spotřebitelský sentiment, FX, Blízký východ), ne o ztrátu desirability značek. Proti tomu mluví Dior pod novým kreativním vedením (YTD organicky v plusu, u Američanů dvouciferně), čekací listiny na LV P9, růst Watches & Jewelry o 8 % a Sephory o 6 %. Management navíc čeká, že FX headwind v 2027 polevuje. Pokud se F&LG vrátí k mírnému růstu a marže skupiny vydrží kolem 22 %, je konsenzuální cíl 491 EUR (+25 %) dosažitelný. Srovnání s historickými násobky doplní deep dive. Na Buy (+50 % a víc za 1–3 roky) by ale bylo potřeba výrazné obnovení růstu zisku a zatím to data nenaznačují. Protiargument: polarizace poptávky trvá, Francie zvedá daně (efektivní sazba 30 %) a čínská poptávka může zůstat slabá i v 2027. [Názor]
+**Pracovní teze / variant perception (deep dive v1, 6. 12. 2026):** Za 397 EUR (P/E 16,9× 2027e, nejníž za víc než dekádu) trh oceňuje LVMH zhruba na „pomalé zotavení“. Reverse DCF při WACC 8,5 % implikuje růst tržeb ~3,6 % ročně při marži PRO 21 %, tedy Berenbergův strukturální scénář (3–4 %) a polovinu tempa 2017–2025 (+8,3 %). Myslím si, že jde z větší části o cyklus (čínská klientela, FX −70 bp, Blízký východ, únava z cen) na vrcholu pesimismu: EPS 2026e ~21,8 EUR vs. 30,33 v 2023, W&J +8 %, Sephora +6 %, W&S +5 %, Dior pod Andersonem v plusu, rozvaha 0,4× EBITDA. Trh má ale pravdu v tom, že Louis Vuitton klesá třetí rok (čtvrtina tržeb, přes polovinu zisku), čínská domácí konkurence je měřitelná a francouzská přirážka může zůstat (Berenberg 50 %). Edge je proto jen **mírná a interpretační**. Vážený výnos ~13,4 % p. a. je nad laťkou 9–11 %, na Buy (+50 %) by cena musela klesnout k ~326 EUR. Nejsilnější protiargument: tři motory růstu 2010–2023 (čínská střední třída, levné peníze, zdražování o ~60 %) jsou pryč a P/E 17× pak není levné, ale férové pro firmu s růstem ~3 %. [Názor/Odhad, [deep dive v1](deep-dive-v1.md)]
 
-**Scénáře** (z posledního deep dive):
+**Scénáře** (z posledního deep dive, [v1 6. 12. 2026](deep-dive-v1.md), cíl k 12/2028 = P/E × EPS 2029E):
 
 | Scénář | Pravděpodobnost | Cílová cena | Klíčový předpoklad |
 |---|---|---|---|
-| Bear | – | – | doplní deep dive |
-| Base | – | – | doplní deep dive |
-| Bull | – | – | doplní deep dive |
+| Bear | 30 % | 268 EUR (−32 %) | LV se nechytí, Čína dál dolů (domácí značky), org. −2 / +1 / +2 %, marže PRO 19 %, trvalá daň 31 %, EPS 2029 ~19 EUR, P/E 14× |
+| Base | 50 % | 509 EUR (+28 %) | F&LG zpět k růstu v 2027, Čína stabilní ve 2H 2027, org. +3 / +5 / +5 %, marže 23 %, daň 28 %, EPS 2029 ~28,3 EUR, P/E 18× (≈ DCF při WACC 8,5 %) |
+| Bull | 20 % | 768 EUR (+94 %) | zotavení jako po 2020, org. +5 / +8 / +7 %, marže 24,5 %, EPS 2029 ~33,4 EUR, P/E 23× |
 
-**Potvrdí:** F&LG zpět v kladném organickém růstu (Q4 2026 nebo Q1 2027), čínská klientela se stabilizuje (zářijový exit rate byl lepší), provozní marže FY 2026 kolem 22 %, FX tailwind v 2027, pokračování buybacků. · **Vyvrátí:** F&LG záporně i v 1H 2027, LV pod průměrem skupiny, marže pod ~20 %, další francouzská daňová opatření, zhoršení US spotřeby bohatých domácností po hlubším AI výprodeji. [Názor]
+**Vážený cíl 489 EUR = +23 % (s dividendami +30 %) za 25 měsíců, ~13,4 % p. a. Požadovaný výnos 9–11 % p. a.** Laťku 9 / 10 / 11 % splní cena pod 431 / 423 / 415 EUR, hranici Buy cena ≤ 326 EUR. Při vahách 40/45/15 jen 9,4 % p. a. Conviction **střední** (směrodatná odchylka výnosu ~44 %). [Odhad, Python]
+
+**Potvrdí:** FY 2026 (25. 1. 2027): F&LG Q4 org. ≥ −2 %, Asie bez Japonska ≥ −3 %, marže PRO FY ≥ 21 %, buyback 2027 ≥ 2 mld., FX 2027 kladně · Q1 2027: skupina ≥ +2 %, F&LG ≥ 0 % · volby 2027 bez nových daní, konec přirážky · H1 2027 marže ≥ 22 % · FY 2027 EPS ≥ 23 EUR. **Vyvrátí:** F&LG Q4 ≤ −5 % a záporně i v Q1 2027, Asie < −5 %, marže FY 2026 < 20,5 %, LV klesá i v H1 2027 pod novým CEO, trvalá nebo vyšší daň po volbách, zhoršení US spotřeby bohatých domácností po hlubším AI výprodeji, EPS 2027 < 20 EUR. [Názor]
 
 ## KPI ke sledování
 
@@ -65,6 +69,8 @@ LVMH je největší luxusní skupina světa s tržbami 80,8 mld. EUR za 2025. [F
 | Asie bez Japonska / čínská klientela | Q3 −5 % (~−4,5 %), čínská klientela −mid-teens (onshore dvouciferně dolů, offshore −mid-single digit) | 9M +3 %, čínský cluster v Q2 zhruba flat | ↓ [Fakt] | [Quartr](https://web.quartr.com/m/sources/s56194144109), [Quartr call](https://web.quartr.com/m/sources/s79843932062420923559446) |
 | US organicky | Q3 +5 % (americká klientela +mid-single digit) | 9M +4 % | → / ↑ [Fakt] | [Quartr](https://web.quartr.com/m/sources/s56194144109), [Quartr call](https://web.quartr.com/m/sources/s70616827897600178465815) |
 | Provozní marže skupiny / F&LG | H1 2026 22,5 % / 34,1 %, FX dopad cca −70 bp i v H2 | FY 2025 22 % / 35 % | → (mírně ↓ u F&LG) [Fakt] | [Quartr H1](https://web.quartr.com/m/sources/s52016013042), [Quartr FY25](https://web.quartr.com/m/sources/s298786411794775831049), [Quartr Q3 call](https://web.quartr.com/m/sources/s50790792905954202765541) |
+| Louis Vuitton (odhad, LVMH značky nevykazuje) | Q3 2026 ~−4 % (Visible Alpha), třetí rok poklesu; nový CEO Damien Bertrand od 1. 1. 2027 | – | ↓ [Fakt/Odhad] | [Börse Global 4. 12.](https://www.boerse-global.de/lvmh-aktie-berenberg-traut-ihr-nur-noch-350-euro-zu/848454), [BigGo/Reuters](https://finance.biggo.com/news/31159756-fe01-47bc-aa1b-19fb69d7e1ff) |
+| Efektivní daňová sazba | FY 2025 32,8 % (francouzská přirážka); PLF 2027 přirážku snižuje o ~30 % | FY 2024 28,5 % | ↑ [Fakt] | [Quartr financials](https://web.quartr.com/m/documents/2675797), [TradingSat](https://www.tradingsat.com/actualites/marches-financiers/ils-reclamaient-sa-suppression-la-surtaxe-sur-les-grands-groupes-dont-ceux-du-cac-40-sera-reduite-de-30-dans-le-budget-2027-1170981.html) |
 | Watches & Jewelry organicky | Q3 +6 % (9M +8 %) | Q2 cca +11 % (podle analytika na callu) | ↓ ale kladně [Fakt] | [Quartr](https://web.quartr.com/m/sources/s69509995012), [Quartr call](https://web.quartr.com/m/sources/s86406534607854509538438) |
 
 ## Poslední výsledky
@@ -86,17 +92,24 @@ Kontext H1 2026: tržby 38,6 mld. EUR (+2 % org.), provozní zisk 8,7 mld. (mar�
 
 | Datum | Událost | Proč na tom záleží |
 |---|---|---|
-| 1. 12. 2026 | Ex-dividenda 5,50 EUR (záloha) | Potvrzeno MarketScreener i Zonebourse |
-| 3. 12. 2026 | Výplata zálohy dividendy | [Quartr H1](https://web.quartr.com/m/sources/s333713042019381349055) |
-| 25. 1. 2027 | [Výsledky FY 2026](https://web.quartr.com/m/events/767521) | Marže H2 po FX, F&LG v Q4, výhled 2027, dividenda a buyback |
-| průběžně | Čínská spotřeba (data, stimuly, „policy put“ před sjezdem KS Číny) | Čínská klientela je hlavní swing faktor (GS 16. 11. čeká zlepšení ve 2. pololetí 2027) |
-| průběžně | Francie: rozpočet a volby 2027 (Le Penová favoritkou, LFI chce vyšší daně firmám) | Daňová sazba už 30 % kvůli surtaxu, spready OAT (SG 10. 11., Gavekal 18. 11.) |
-| průběžně | EUR/USD a JPY, US cla (cognac) | FX dopad na marže, W&S |
+| prosinec 2026 | Francouzský rozpočet 2027 (49.3), S&P výhled negativní | přirážka −30 % (PLF 2027) vs. pád vlády |
+| 30. 12. 2026 | Hlasování akcionářů Dioru o fúzi Agache (nabídka minoritám Dioru v 1Q27 za 95 % NAV) | upevnění kontroly rodiny, pro MC neutrální |
+| 1. 1. 2027 | Damien Bertrand CEO Louis Vuitton, výměna šéfa LV pro Čínu | jádro teze: obrat LV |
+| 10.–11. 1. 2027 | Konec příměří US–Čína | nepřímo čínský spotřebitel |
+| 14. 1. 2027 | Richemont Q3 FY27 | read-across šperky a Čína |
+| 25. 1. 2027 | [Výsledky FY 2026](https://web.quartr.com/m/events/767521) + slyšení k Section 301 | 🟢 F&LG Q4 ≥ −2 %, Asie ≥ −3 %, marže PRO ≥ 21 %, buyback 2027 ≥ 2 mld. · 🔴 F&LG ≤ −5 %, marže < 20,5 % |
+| 11. 3. 2027 | Finální cla Section 301 | EU strop 15 % vs. eskalace |
+| ~13. 4. 2027 [Odhad] | Tržby Q1 2027 | 🟢 skupina ≥ +2 %, F&LG ≥ 0 % · 🔴 F&LG záporně potřetí v řadě |
+| 18. 4. / 2. 5. 2027 | Francouzské prezidentské volby | budoucnost přirážky a daní, spread OAT–Bund (BCA až 300 bp vs. GS 100 bp) |
+| ~23. 4. 2027 [Odhad] | AGM | nástupnictví, buyback |
+| ~27. 7. 2027 [Odhad] | H1 2027 | 🟢 marže ≥ 22 %, F&LG v růstu · 🔴 marže < 21 %, LV dál dolů |
+| 2H 2027 | Čínská spotřeba (GS čeká zlepšení) | hlavní swing faktor bear vs. base |
+| průběžně | EUR/USD a JPY (MS 1,08 vs. ING 1,18), US cla (cognac), US efekt bohatství | FX na marže, poptávka bohatých |
 
 ## Rizika
 
 1. **Čínská poptávka:** čínská klientela v Q3 −mid-teens, onshore dvouciferně. Slabá domácí spotřeba a smršťování spotřebitelských úvěrů (BCA 11. 11. 2026), HDP 4,7 % (SG 16. 11. 2026). [Fakt, [Quartr](https://web.quartr.com/m/sources/s79843932062420923559446)]
-2. **F&LG a Louis Vuitton:** divize s ~46 % tržeb a nejvyšší marží je organicky v minusu a LV je pod průměrem. Pokud self-help nezabere, marže skupiny klesne. [Fakt/Názor]
+2. **F&LG a Louis Vuitton:** divize s ~46 % tržeb a 71 % PRO (H1 2026) je organicky v minusu, LV klesá třetí rok a od 1. 1. 2027 má nového CEO (Bertrand). Pokud self-help nezabere, marže skupiny klesne k 19 % (bear). [Fakt/Názor]
 3. **Francie:** surtax drží efektivní daň na 30 %, program LFI a volby 2027, fiskální stres na OAT. [Fakt, [Quartr H1](https://web.quartr.com/m/sources/s209560914662834719553), SG 10. 11. 2026]
 4. **US spotřebitel a efekt bohatství:** US roste (+5 %), ale hlubší AI výprodej by zasáhl hlavně majetné domácnosti. [Názor, Gavekal 10. 11. 2026]
 5. **FX a cla:** USD, JPY a KRW, cla na cognac v Číně a US. [Fakt, [Quartr H1](https://web.quartr.com/m/sources/s51232613377)]
@@ -106,6 +119,9 @@ Kontext H1 2026: tržby 38,6 mld. EUR (+2 % org.), provozní zisk 8,7 mld. (mar�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 4. 12. 2026 | Berenberg / konsenzus / GS | **Berenberg Hold, 420 → 350 EUR** ⬇️: Q4 org. −2 p. b., nižší marže, 50% šance na trvalou daňovou přirážku [Fakt]. Konsenzus Zonebourse 491 → **483,47 EUR** (27 analytiků, Accumuler). GS: Consumer P&S YTD ~−7 %, Neutral | web: [Börse Global](https://www.boerse-global.de/lvmh-aktie-berenberg-traut-ihr-nur-noch-350-euro-zu/848454), [Finimize](https://finimize.com/content/berenberg-cut-lvmh-targets-as-luxury-headwinds-pile-up), [Zonebourse](https://www.zonebourse.com/cours/action/LVMH-4669/); log 2026-12 · GS 4. 12. |
+| 3. 12. 2026 | La Repubblica (zpráva) | LVMH odstoupila od 15% podílu v Armani (nízká ziskovost, velkoobchodní model, konflikt zájmů s L'Oréal a EssilorLuxottica) [Fakt, nepotvrzeno firmou] | web: [ABC Bourse](https://www.abcbourse.com/marches/lvmh-aurait-renonce-a-se-positionner-sur-le-dossier-armani-en-raison-d-un-manque_707087) |
+| 30. 11.–1. 12. 2026 | LVMH / Reuters | **Damien Bertrand CEO Louis Vuitton od 1. 1. 2027**, Beccari zůstává předsedou LV a šéfem LVMH Fashion Group; LV třetí rok klesá (čtvrtina tržeb, přes polovinu zisku) [Fakt] | web: [BigGo/Reuters](https://finance.biggo.com/news/31159756-fe01-47bc-aa1b-19fb69d7e1ff), [EuropaWire](https://news.europawire.eu/louis-vuitton-to-welcome-damien-bertrand-as-ceo-as-pietro-beccari-retains-chairmanship/2026/12/01/13/59/06/190753/) |
 | 3. 12. 2026 | HSBC / ING | HSBC cíl 440 → 430 EUR, Hold [Fakt]. ING (2. 12.): do francouzských voleb vstupuje pro-tržní kandidát Lisnard, podle ING spíš víc nejistoty [Názor] | web: [ideal-investisseur](https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-rebound-by-nearly-1-5-among-the-strongest-gains-in-the-cac-40/30892.html); log 2026-12 · ING 2. 12. |
 | 30. 11. 2026 | MS (kredit, Patkar) / MS (Zavolock) | CDS 35 bp (AA3) beze změny, akcie 401 EUR (−38 % YTD, 14. percentil) po odrazu z 382; stále mezi „nejdražšími CDS vůči akciím“. Zavolock: luxus v pořadí pro rotační býčí trh těsně pod indexem | log 2026-11 · MS 30. 11. (Global Credit; Rotational Bear to Rotational Bull) |
 | 27.–29. 11. 2026 | nejmenovaný broker | Další mírný škrt cíle 495 → 490 EUR (Buy) vedle JPM 455 a Jefferies 380 (už v dossieru); Hermès 30. 11. −1,1 % po škrtech čínských čísel Q4 (Bernstein, UBS) – read-across | web: [ad-hoc-news](https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/lvmh-draws-twin-target-cuts-as-analysts-brace-for-a-tough-year-end/70567359) |
@@ -137,9 +153,11 @@ Kontext H1 2026: tržby 38,6 mld. EUR (+2 % org.), provozní zisk 8,7 mld. (mar�
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Quartr, research log, web |
 | 25. 11. 2026 | Představenstvo Christian Dior 23. 11. schválilo fúzi Agache do Dioru (zjednodušení kontrolní struktury Arnaultů nad LVMH, ohlášeno 24. 9.); následovat má hotovostní nabídka na Dior za 95 % NAV v 1Q27, hlasování akcionářů Dioru 30. 12. Pro akcionáře LVMH bez přímého dopadu na čísla, posiluje kontrolu rodiny. [Fakt/Názor] | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/lvmh-stock-dior-board-approves-agache-merger-tied-to-lvmh-stake/70549357), [Business Standard](https://www.business-standard.com/world-news/arnault-tightens-control-on-lvmh-with-simpler-holding-structure-126092401515_1.html) |
 | 30. 11. 2026 | JPM (500 → 455 EUR) a Jefferies (415 → 380 EUR) 27. 11. snížily cíle, ratingy beze změny; LV podle Bloombergu mění šéfa pro Čínu kvůli propadu tržeb. Potvrzuje slabou čínskou klientelu (bod 🔴 „Asie bez Japonska“ zatím bez nových čísel). Signál 🟡 beze změny – nejde o změnu ratingu, není důvod k alertu [Názor]. Ex-div 5,50 EUR 1. 12. | web (Börse Express, it-boltwise, Investing/Bloomberg) |
+| 6. 12. 2026 | **Deep dive v1** ([deep-dive-v1.md](deep-dive-v1.md), [valuation-v1.py](valuation-v1.py)): signál 🟡 beze změny + ⚡ ke zvážení přikoupit k ~5 % podmíněně (≤ ~330 EUR nebo 🟢 FY 2026 / Q1 2027). Scénáře bear 268 / base 509 / bull 768 EUR (30/50/20), vážený 489 EUR, ~13,4 % p. a. vs. požadovaných 9–11 %, Buy až pod 326 EUR. Conviction střední, rámec 3–5 % (dnes 3,5 %). Nově v dossieru: výměna CEO LV (Bertrand od 1. 1. 2027), Berenberg 350 EUR, konsenzus 483 EUR, odstoupení od Armani, Agache 65,55 % hlasů, close 396,65 EUR (4. 12.) | Quartr, research log 2026-11 a 2026-12, web |
 
 ## Zdroje
 
 - Quartr: [firma](https://web.quartr.com/m/companies/4196) · [Q3 2026 event](https://web.quartr.com/m/events/716218) · [Q3 release](https://web.quartr.com/m/documents/3898506) · [H1 2026 event](https://web.quartr.com/m/events/648785) · [H1 report](https://web.quartr.com/m/documents/3669417) · [FY 2025 event](https://web.quartr.com/m/events/398254) · [FY 2025 report](https://web.quartr.com/m/documents/2675793) · [FY 2026 (25. 1. 2027)](https://web.quartr.com/m/events/767521)
 - Research log: research/log/2026-11.md (GS 4., 13. a 16. 11., MS 4. a 15. 11., JPM 9. 11., SG 9., 10. a 16. 11., Gavekal 10. a 18. 11., UBP 11. 11., BCA 11. 11.), research/house-views.md, state/calendar.md, state/state.json (pending_mentions)
-- Web: [ABC Bourse (close 19. 11., roční rozpětí, market cap)](https://abcbourse.com/cotation/MCp) · [Zonebourse (free float)](https://www.zonebourse.com/cours/action/LVMH-50914027/) · [MarketScreener (zprávy, cena 2. 10.)](https://uk.marketscreener.com/quote/stock/LVMH-4669/news-press-releases/) · [MarketScreener – kalendář](https://in.marketscreener.com/quote/stock/LVMH-4669/calendar/)
+- Deep dive: [deep-dive-v1.md](deep-dive-v1.md) (krok 14 má kompletní seznam zdrojů) · [valuation-v1.py](valuation-v1.py)
+- Web: [Zonebourse (close 4. 12., konsenzus, P/E)](https://www.zonebourse.com/cours/action/LVMH-4669/) · [BigGo/Reuters (CEO LV)](https://finance.biggo.com/news/31159756-fe01-47bc-aa1b-19fb69d7e1ff) · [Börse Global (Berenberg 4. 12.)](https://www.boerse-global.de/lvmh-aktie-berenberg-traut-ihr-nur-noch-350-euro-zu/848454) · [ABC Bourse (close 19. 11., roční rozpětí, market cap)](https://abcbourse.com/cotation/MCp) · [Zonebourse (free float)](https://www.zonebourse.com/cours/action/LVMH-50914027/) · [MarketScreener (zprávy, cena 2. 10.)](https://uk.marketscreener.com/quote/stock/LVMH-4669/news-press-releases/) · [MarketScreener – kalendář](https://in.marketscreener.com/quote/stock/LVMH-4669/calendar/)

@@ -344,8 +344,8 @@
       "TKCC",
       "TUI1"
     ],
-    "deep_dive": "SOFI v1, TKA v1, AQST v1 (18. 11.), CSG v1 (20. 11.), LIME v1 (24. 11., https://claude.ai/artifact/AZNH3RisbnWTyrLQcEawUq) na povel; NU v1 (26. 11., z fronty, https://claude.ai/artifact/4bd5LE66A6hFaCHC3eRcwU); RHM v1 (29. 11., z fronty, https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx); IOVA v1 (30. 11., z fronty, https://claude.ai/artifact/5Q8Q3PcGBwqier5ZAv2JWP); BABA v1 (1. 12., z fronty, https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe)",
-    "last_run_note": "6. 12. (neděle): bez alertu – žádná podmínka nesplněna (víkend, žádné obchodování, žádné výsledky/guidance, žádná změna signálu). Quartr: žádné nové dokumenty od 4. 12., události beze změny (vše už v kalendáři: TKMS a TKCC 7. 12., COIN GS konference 7. 12., TKA a NU Investor Day 8. 12., COIN Nasdaq 9. 12., MU 17. 12.). Web: BTC denní close 4. 12. 45 316 USD (pod realized price 52 250 poprvé od 1/2023), v noci na 6. 12. ~42–43 tis. (−14 % za 24 h), ETF odtoky, Standard Chartered cíl 60 tis. → COIN deník doplněn, 🔴 beze změny; v pondělí možný další tlak. Biotech (IOVA, AQST, GUTS), SMSH, TNEK bez novinek (burzy zavřené). Z Inboxu: MS RHM OW PT 1 100 EUR (bez změny ratingu), GS Buy VST po JV (🟢 platí), MU smíšené (GS plató EPS 2028, MS compute > paměti, NAND slábne) – signály beze změny. Ceny beze změny (close 4. 12.). Kalendář: nic ke smazání (nejstarší 29. 11. = 7 dní)."
+    "deep_dive": "SOFI v1, TKA v1, AQST v1 (18. 11.), CSG v1 (20. 11.), LIME v1 (24. 11., https://claude.ai/artifact/AZNH3RisbnWTyrLQcEawUq) na povel; NU v1 (26. 11., z fronty, https://claude.ai/artifact/4bd5LE66A6hFaCHC3eRcwU); RHM v1 (29. 11., z fronty, https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx); IOVA v1 (30. 11., z fronty, https://claude.ai/artifact/5Q8Q3PcGBwqier5ZAv2JWP); BABA v1 (1. 12., z fronty, https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe); MC v1 (6. 12., z fronty, https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs)",
+    "last_run_note": "6. 12. (neděle): bez alertu – žádná podmínka nesplněna (víkend, žádné obchodování, žádné výsledky/guidance, žádná změna signálu). Quartr: žádné nové dokumenty od 4. 12., události beze změny (vše už v kalendáři: TKMS a TKCC 7. 12., COIN GS konference 7. 12., TKA a NU Investor Day 8. 12., COIN Nasdaq 9. 12., MU 17. 12.). Web: BTC denní close 4. 12. 45 316 USD (pod realized price 52 250 poprvé od 1/2023), v noci na 6. 12. ~42–43 tis. (−14 % za 24 h), ETF odtoky, Standard Chartered cíl 60 tis. → COIN deník doplněn, 🔴 beze změny; v pondělí možný další tlak. Biotech (IOVA, AQST, GUTS), SMSH, TNEK bez novinek (burzy zavřené). Z Inboxu: MS RHM OW PT 1 100 EUR (bez změny ratingu), GS Buy VST po JV (🟢 platí), MU smíšené (GS plató EPS 2028, MS compute > paměti, NAND slábne) – signály beze změny. Ceny beze změny (close 4. 12.). Kalendář: nic ke smazání (nejstarší 29. 11. = 7 dní). Deep dive MC v1 (z fronty; TKMS přeskočen až po výsledcích 7. 12.): 🟡 držet + ⚡ přikoupit k ~5 % jen pod ~330 EUR nebo po 🟢 FY 2026/Q1 2027; scénáře 268/509/768 EUR (30/50/20), vážený 489 EUR, ~13,4 % p. a. vs. 9–11 %; conviction střední, rámec 3–5 % (dnes 3,5 %). MC zařazen do refresh_queue (26. 1. 2027). Fronta: TKMS (po 7. 12.) > MU > SMSH > VTS > NOVO > PFE > TKCC > INTR > GUTS > TUI1, VST, COIN > TNEK."
   },
   "market_brief": {
     "last_run": "2026-11-30T06:50:00Z",
@@ -495,7 +495,6 @@
   "onboarding_queue": [],
   "deep_dive_queue": [
     "TKMS",
-    "MC",
     "MU",
     "SMSH",
     "VTS",
@@ -572,6 +571,12 @@
       "ticker": "BABA",
       "reason": "výsledky FQ3 FY27 (18. 3. 2027; cloud ≥45 % / marže ≥15 % Potvrdí, <40 % / <13 % Vyvrátí); dřív při konci příměří US–Čína 10.–11. 1. 2027 bez prodloužení, rozšíření Entity List na mateřskou firmu nebo ceně pod 80 USD",
       "trigger_date": "2027-03-19",
+      "since": "deep-dive-v1"
+    },
+    {
+      "ticker": "MC",
+      "reason": "výsledky FY 2026 (25. 1. 2027; Potvrdí F&LG Q4 ≥ −2 %, marže PRO ≥ 21 %; Vyvrátí marže < 20,5 %), dále Q1 2027 (~13. 4.) a francouzské volby 18. 4. / 2. 5. 2027 (body Potvrdí/Vyvrátí v dossieru); dřív při ceně ≤ ~330 EUR (⚡ přikoupit)",
+      "trigger_date": "2027-01-26",
       "since": "deep-dive-v1"
     }
   ]
