@@ -1,6 +1,6 @@
 # CSG (Czechoslovak Group) (CSG) – dossier
 
-_Poslední aktualizace: 28. 11. 2026 · Tier: A · Skupina: Obrana · Quartr: [CSG (id 21954)](https://web.quartr.com/m/companies/21954) · IR: [investors.csg.com](https://investors.csg.com/case)_
+_Poslední aktualizace: 7. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [CSG (id 21954)](https://web.quartr.com/m/companies/21954) · IR: [investors.csg.com](https://investors.csg.com/case)_
 _Poslední deep dive: [companies/CSG/deep-dive-v1.md](deep-dive-v1.md), 20. 11. 2026 ([Claude Doc](https://claude.ai/artifact/BKYryLXPMitFSxrbgMBk3K))_
 
 ## Signál
@@ -85,6 +85,7 @@ FY 2026: tržby 7,4–7,6 mld. EUR potvrzeny. Adj. operating EBIT marže **cca 2
 
 | Datum | Událost | Proč na tom záleží |
 |---|---|---|
+| 21. 12. 2026 | Vyřazení ze STOXX Europe 600 (oznámeno 2. 12.) | Nucené prodeje pasivních fondů kolem 18.–21. 12. |
 | prosinec 2026 – leden 2027 | Guidance 2027 („at the year end“) | Test, jestli je pokles marže přechodný |
 | cca 18. 1. 2027 [Odhad] | Konec 360denního lock-upu Strnada a velkých akcionářů | Riziko převisu nabídky. Free float jen cca 15 % |
 | 25. 3. 2027 ([Quartr](https://web.quartr.com/m/events/796107)) | Výsledky FY 2026 | Uvolnění NWC, leverage, dividenda |
@@ -134,6 +135,7 @@ FY 2026: tržby 7,4–7,6 mld. EUR potvrzeny. Adj. operating EBIT marže **cca 2
 | 21. 11. 2026 | 20. 11. close 8,50 EUR v Amsterdamu (−8,8 %, na denním minimu; Praha 217 CZK −6,1 %). Nové škrty cílů: Oddo 25 → 14 (Neutral), Kepler 30 → 20 (Buy), Erste 26,1 → 15,6 (Buy, 19. 11.). Signál 🟡 (držet, nepřikupovat) beze změny – spouštěče jsou fundamentální (guidance 2027) | briefs/alerts/2026-11-21.md |
 | 28. 11. 2026 | Read-across z RHM CMD (27. 11.): RHM snížil plánovanou kapacitu SMArt 155 z 1,5 na ~1,1 mil. ks, posouvá mix na ~90 % dlouhý dostřel a uvádí cenu krátkého dostřelu 2 000–2 500 EUR za ránu (dlouhý 5 000–6 000 EUR); továrnu na Ukrajině nejspíš nedokončí, protože Ukrajina si krátký/střední dostřel vyrábí sama. Potvrzuje tlak na standardní munici, kde je CSG silná (riziko pro marži, viz 🔴 podmínky) [Fakt RHM; dopad na CSG Názor]. 26. 11. JV CSG Defence (51 %) + Bochemie (49 %) na chloristan amonný v Bohumíně (~25 mil. EUR). Barclays 24. 11. cíl 19 → 8 EUR (Underweight; titulek, neověřeno). Praha 27. 11. 228,00 CZK (+1,24 %). Signál beze změny | [Quartr RHM CMD](https://web.quartr.com/m/sources/s89773892409182457341025), [fxstreet 26. 11.](https://www.fxstreet.cz/zpravodajstvi-211193.html), [fxstreet 24. 11.](https://www.fxstreet.cz/zpravodajstvi-211002.html), [Patria](https://www.patria.cz/akcie/aa0d57c0-7f3a-4223-bac0-a035bce94c18/czechoslovak-group/online.html) |
 | 3. 12. 2026 | Dohledány škrty cílů z 24.–25. 11.: RBC 18 → 10 EUR (Sector Perform), Barclays 19 → 8 EUR (Underweight, dřív jen titulek). Cíle z 19.–20. 11. (Erste 15,6, Kepler 20, Oddo 14) jsou nad nimi, sell-side se rozchází o 8–20 EUR. 2. 12. obranné tituly v Evropě ~+3 % (STOXX 600 obrana). Signál beze změny. Bez alertu: škrt cíle bez změny ratingu, týden starý (precedent RHM/MC) | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/csg-shares-hover-near-52-week-low-as-two-brokers-slash-targets-within-a-week/70572284), [Reuters/AOL](https://www.aol.com/articles/european-shares-muted-rally-fed-081502000.html) |
+| 7. 12. 2026 | **Dohledáno (oznámeno 2. 12., v bězích 2.–6. 12. nezachyceno): CSG vypadne z indexu STOXX Europe 600 k 21. 12. 2026** (v indexu od března) kvůli propadu tržní kapitalizace (~9 mld. EUR vs. ~25 mld. při IPO). Close 1. 12. 9,02 EUR, 64 % pod IPO cenou 25 EUR [Fakt]. Pro pasivní fondy na STOXX 600 nucený prodej kolem 20.–21. 12. a menší zájem indexových investorů (velikost odlivu zdroj neuvádí) [Odhad]. Mechanický tlak navíc k malému free floatu (~15 %) a lock-upu Strnada (~18. 1. 2027). Signál beze změny (🟡, nepřikupovat), bez alertu (indexová změna, ne událost z podmínek alertu) | [Patria/ČTK](https://www.patria.cz/zpravodajstvi/7434824/csg-vypadne-z-indexu-stoxx-europe-600-pote-co-jeho-hodnota-vyrazne-klesla.html), [HN](https://byznys.hn.cz/c1-67967740-strnadova-csg-vypadne-z-evropskeho-indexu-stoxx-muze-za-to-propad-ceny-akcii) |
 
 ## Zdroje
 

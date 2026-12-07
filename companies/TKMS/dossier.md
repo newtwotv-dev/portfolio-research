@@ -1,16 +1,17 @@
 # TKMS (ThyssenKrupp Marine Systems) (TKMS) – dossier
 
-_Poslední aktualizace: 19. 11. 2026 · Tier: A · Skupina: Obrana · Quartr: [TKMS (id 21594)](https://web.quartr.com/m/companies/21594) · IR: [tkms.com/investor-relations](https://www.tkms.com/en/investor-relations)_
+_Poslední aktualizace: 7. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [TKMS (id 21594)](https://web.quartr.com/m/companies/21594) · IR: [tkms.com/investor-relations](https://www.tkms.com/en/investor-relations)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
 
-**Aktuální:** 🟡 **Sledovat (s pozitivním sklonem):** Backlog roste skokově: 2. tranše fregat MEKO A-200 DEU za ~5,3 mld. EUR (16.–17. 11.), Indie dokončila interní schválení 6 ponorek P75(I) a Kanada má podpis až 12 ponorek v plánu do konce roku. Guidance FY 25/26 byla v srpnu zvýšena. Akcie přesto za týden ztratila ~8 % na 73,90 EUR a nese nízkou marži (adj. EBIT 5,8 %) a slabší FCF. Do deep dive bez akčního signálu. [Názor] · _od 19. 11. 2026_
-**Co by ho zvrátilo:** 🟢 výsledky FY 7. 12. s marží u horní hranice (~6,5 %), výhled FY 26/27 s růstem tržeb nad 10 %, podpis Kanady nebo Indie. 🔴 marže pod 6 % a pomalejší konverze backlogu na tržby, ztráta Kanady (zatím jen preferovaný dodavatel), odklad nebo zmenšení F127, problémy s náběhem Wismaru, prodej podílu thyssenkruppu (51 %) do trhu.
+**Aktuální:** 🟡 **Sledovat (s pozitivním sklonem, potvrzeno po výsledcích FY 25/26):** Rok splnil horní konec zvýšené guidance: tržby **2,697 mld. EUR (+24 %)**, adj. EBIT **176 mil. (+35 %), marže 6,5 %**, ve 4Q dokonce 8,2 %. Ponorky se otočily (marže 1,4 → 5,1 %), FCF **304 mil. EUR** a první dividenda **0,70 EUR** (výplatní poměr 42 %). Backlog k 30. 9. **24,6 mld. EUR (+35 %)**, k tomu 2. tranše F128 (~4 mld.) v 1Q 26/27. [Fakt, [Quartr](https://web.quartr.com/m/documents/4277587)] Výhled **FY 26/27 je smíšený**: marže **>7 %** znamená střednědobý cíl o rok dřív (bod „Potvrdí“), tržby ale jen **+2 až +5 %** proti dosavadnímu tempu a střednědobému ~10 % (bod 🟢 „růst tržeb nad 10 %“ nesplněn). Capex vyskočí na ~300 mil. EUR (Wismar). Nové střednědobé cíle až na CMD 9.–10. 6. 2027. Kanada, Indie ani F127 zatím podepsané nejsou. Do deep dive (první ve frontě) bez akčního signálu. [Názor] · _od 7. 12. 2026_
+**Co by ho zvrátilo:** 🟢 podpis Kanady (až 12 ponorek) nebo Indie P75(I), marže FY 26/27 viditelně nad 7 % v 1H a důkaz, že zpomalení tržeb je jen timing (F128, 212CD náběh). 🔴 marže zpět pod 6 %, pomalejší konverze backlogu na tržby (FY 26/27 pod +2 %), ztráta Kanady, odklad nebo zmenšení F127, problémy s náběhem Wismaru, prodej podílu thyssenkruppu (51 %) do trhu.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
 | 19. 11. 2026 | 🟡 Sledovat | Onboarding. Rekordní zakázky (fregaty ~5,3 mld. EUR), backlog nad 25 mld. EUR, zvýšená guidance, ale nízká marže a FCF −204 mil. EUR za 9M. Výchozí stav do deep dive | [Quartr Q3 25/26](https://web.quartr.com/m/events/401350), briefs/alerts/2026-11-18.md |
+| 7. 12. 2026 | 🟡 Sledovat (potvrzeno) | FY 25/26 na horním konci guidance (tržby +24 %, marže 6,5 %, FCF 304 mil., dividenda 0,70 EUR), backlog 24,6 mld. Výhled 26/27: marže >7 % (cíl o rok dřív), ale tržby jen +2–5 % | [Quartr slides](https://web.quartr.com/m/documents/4277587) |
 
 ## Pozice
 
@@ -61,19 +62,23 @@ TKMS staví konvenční (nejaderné) ponorky, fregaty a korvety a přes Atlas El
 
 | KPI | Poslední hodnota | Předchozí | Trend | Zdroj |
 |---|---|---|---|---|
-| Backlog | 20,1 mld. EUR (6/2026), po dalších zakázkách „přes 25 mld.“ (8/2026). Po 2. tranši fregat (~5,3 mld.) čeká mwb téměř 30 mld. EUR | – | ↑ [Fakt/Odhad] | [Quartr Q3](https://web.quartr.com/m/sources/s229681704166220460845), [Börse Express](https://www.boerse-express.com/news/articles/tkms-aktie-mwb-research-bestaetigt-kaufempfehlung-964436) |
+| Backlog | **24,6 mld. EUR (9/2026, +35 % r/r)**; po 2. tranši F128 (~4 mld., 1Q 26/27) cca 28–29 mld. [Odhad]. Dřív 20,1 mld. EUR (6/2026), po dalších zakázkách „přes 25 mld.“ (8/2026). Po 2. tranši fregat (~5,3 mld.) čeká mwb téměř 30 mld. EUR | – | ↑ [Fakt/Odhad] | [Quartr Q3](https://web.quartr.com/m/sources/s229681704166220460845), [Börse Express](https://www.boerse-express.com/news/articles/tkms-aktie-mwb-research-bestaetigt-kaufempfehlung-964436) |
 | Order intake / book-to-bill | 9M 25/26 přes 3,6 mld. EUR, book-to-bill cca 2x | – | ↑ [Fakt] | [Quartr Q3](https://web.quartr.com/m/sources/s294975772427061201009) |
-| Tržby a adj. EBIT marže | 9M: 1,89 mld. EUR (+19 %), marže 5,8 %. FY guidance: růst 10–12 %, marže až 6,5 % | 9M 24/25 marže 6,1 %. Guidance dřív růst 2–5 % | tržby ↑, marže → [Fakt] | [Quartr Q3](https://web.quartr.com/m/sources/s361115213965580382885) |
-| Marže podle segmentů | Submarines 4,6 %, Surface 7,4 %, Atlas 9,6 % | – | ↑ u ponorek (doznívají staré zakázky) [Fakt] | [Quartr Q3](https://web.quartr.com/m/sources/s343965494071134742232) |
-| FCF a čistá finanční aktiva | FCF 9M −204 mil. EUR, čistá finanční aktiva 834 mil. EUR (−37 %) | FY 24/25 FCF +943 mil. EUR | ↓ (timing milníků) [Fakt] | [Quartr Q3](https://web.quartr.com/m/sources/s319148607011257069540), [Quartr FY 24/25](https://web.quartr.com/m/documents/2487415) |
+| Tržby a adj. EBIT marže | **FY 25/26: 2,697 mld. EUR (+24 %), marže 6,5 % (4Q 8,2 %)**. Guidance 26/27: +2–5 %, >7 %. Dřív 9M: 1,89 mld. EUR (+19 %), marže 5,8 % | 9M 24/25 marže 6,1 %. Guidance dřív růst 2–5 % | tržby ↑, marže → [Fakt] | [Quartr Q3](https://web.quartr.com/m/sources/s361115213965580382885) |
+| Marže podle segmentů | FY 25/26: Submarines 5,1 % (4Q 6,1 %), Surface 7,5 %, Atlas 10,0 % (4Q 11,2 %); 9M: 4,6 / 7,4 / 9,6 % | – | ↑ u ponorek (doznívají staré zakázky) [Fakt] | [Quartr Q3](https://web.quartr.com/m/sources/s343965494071134742232) |
+| FCF a čistá finanční aktiva | **FY 25/26 FCF +304 mil. EUR** (9M −204 mil., 4Q tedy ~+508 mil.), čistá finanční pozice 1,347 mld. EUR vč. penzí (9/2026) | FY 24/25 FCF +943 mil. EUR | ↓ (timing milníků) [Fakt] | [Quartr Q3](https://web.quartr.com/m/sources/s319148607011257069540), [Quartr FY 24/25](https://web.quartr.com/m/documents/2487415) |
 | Pipeline velkých tendrů | Kanada (až 12 ponorek, preferovaný dodavatel, podpis do konce 2026), Indie P75(I) (6 ponorek s MDL, čeká na vládu), F127 (německé fregaty), Belgie | – | ⏳ [Fakt] | [Quartr Q3](https://web.quartr.com/m/sources/s253149721886117355060), briefs/alerts/2026-11-18.md |
 
 ## Poslední výsledky
+
+**FY 25/26 (zveřejněno 7. 12. 2026):** tržby **2,697 mld. EUR (+24 % r/r)**, 4Q 806 mil. (+38 %). Adj. EBIT **176 mil. EUR (+35 %), marže 6,5 %** (FY 24/25 6,0 %), 4Q 66 mil. / **8,2 %**. Segmenty FY: Submarines tržby 1,403 mld. (+23 %), marže **5,1 %** (z 1,4 %, „turnaround“), Surface Vessels 650 mil. (+29 %), marže 7,5 % (z 10,2 %, loni jednorázové zisky >15 mil.), Atlas Electronics 843 mil. (+19 %), marže **10,0 %**. Order intake 9,033 mld. (book-to-bill 3,3×, 4Q 5,4 mld. díky 1. tranši F128). Čistý zisk 113 mil., EPS 1,67 EUR. Provozní CF 525 mil., net capex 221 mil. (8,2 % tržeb), **FCF 304 mil. EUR** (loni 784 mil. díky mimořádné záloze). Čistá finanční pozice 1,347 mld. EUR (likvidita 1,73 mld.), čistý provozní NWC −1,57 mld. (zálohy). Návrh dividendy **0,70 EUR** (42 % zisku). [Fakt, [Quartr slides](https://web.quartr.com/m/documents/4277587), [výroční zpráva](https://web.quartr.com/m/documents/3685647)]
 
 **9M / Q3 FY 25/26 (zveřejněno 12. 8. 2026):** tržby 1,89 mld. EUR (+19 % r/r), samotné Q3 722 mil. EUR (+37 %). Adj. EBIT 110 mil. EUR (+13 %), marže 5,8 % (vs. 6,1 % r/r) kvůli náběhu nových projektů a vyšším administrativním nákladům po spin-offu. Čistý zisk 56 mil. EUR (vs. 75 mil.), EPS 0,77 EUR. [Fakt, [Quartr Q3](https://web.quartr.com/m/events/401350), [report](https://web.quartr.com/m/documents/3685644)] Order intake přes 3,6 mld. EUR (book-to-bill ~2x), backlog 20,1 mld. EUR. FCF −204 mil. EUR kvůli načasování milníkových plateb. [Fakt, tamtéž] Přechodné: náklady spin-offu a timing záloh. Strukturální: doznívání starých ztrátových zakázek u ponorek a rostoucí podíl Atlasu se ziskovější marží. [Názor] Výsledky za celý FY 25/26 vyjdou 7. 12. 2026.
 
 ## Guidance a management
 
+- **FY 26/27 (7. 12. 2026): růst tržeb +2 až +5 %, adj. EBIT marže >7,0 %** (střednědobý cíl dosažen o rok dřív), capex ~300 mil. EUR včetně Wismaru (pak postupně k ~4 % tržeb), D&A ~4 % tržeb, kumulativní FCF >400 mil. EUR za 3 roky od FY 25/26, dividenda 30–50 % zisku. **Nové střednědobé cíle na CMD 9.–10. 6. 2027 (Hamburk).** [Fakt, [Quartr](https://web.quartr.com/m/sources/s56077420293)]
+- FY 25/26 splněn: tržby +24 %, tedy nad zvýšenou guidance růstu 10–12 % (rozdíl proti 9M +19 % zatím nevysvětlen, ověřit v callu/deep dive), marže 6,5 % = horní hranice; firma píše „na horním konci očekávání“. [Fakt, [Quartr](https://web.quartr.com/m/sources/s51535953431)]
 - FY 25/26 (do 30. 9. 2026): růst tržeb **10–12 % (dřív 2–5 %)**, adj. EBIT marže **až 6,5 %**. [Fakt, [Quartr](https://web.quartr.com/m/sources/s361115213965580382885)]
 - Střednědobě: růst tržeb ~10 % ročně, adj. EBIT marže nad 7 %, kumulativní FCF přes 400 mil. EUR za 3 roky. Strategické investice ~200 mil. EUR hlavně do Wismaru. [Fakt, [Quartr](https://web.quartr.com/m/sources/s44727480711)]
 - Dividenda: výplatní poměr 30–50 % od roku 2027. [Fakt, [Quartr](https://web.quartr.com/m/sources/s51244445280)]
@@ -83,10 +88,11 @@ TKMS staví konvenční (nejaderné) ponorky, fregaty a korvety a přes Atlas El
 
 | Datum | Událost | Proč na tom záleží |
 |---|---|---|
-| 7. 12. 2026 | [Výsledky Q4 a FY 25/26](https://web.quartr.com/m/events/401365) | Splnění zvýšené guidance, FCF, výhled FY 26/27, backlog po fregatách |
+| 7. 12. 2026 | [Výsledky Q4 a FY 25/26](https://web.quartr.com/m/events/401365) – **proběhlo** (call 11:00 UTC) | Guidance splněna, výhled 26/27 marže >7 %, tržby +2–5 % |
 | do konce 2026 | Podpis kontraktu Kanada (až 12 ponorek) | Největší možná zakázka v historii firmy. Zatím jen status preferovaného dodavatele |
 | bez data | Indie P75(I): 6 ponorek s MDL (indický partner 51 %). Interní schválení hotovo 17. 11., čeká na vládní výbor a podpis | Další velký kus backlogu |
 | bez data | F127 (německé protiponorkové fregaty), schválení Bundestagem | Bernstein (13. 11.) věří v zakázku, ale připouští odklad nebo menší rozsah |
+| 9.–10. 6. 2027 | CMD Hamburk | Nové střednědobé cíle |
 | 10. 2. 2027 | [Výsledky Q1 26/27](https://web.quartr.com/m/events/790994) | První kvartál s fregatami v backlogu, trend marže |
 
 ## Rizika
@@ -116,6 +122,7 @@ TKMS staví konvenční (nejaderné) ponorky, fregaty a korvety a přes Atlas El
 | Datum | Změna | Zdroj |
 |---|---|---|
 | 19. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
+| 7. 12. 2026 | **Výsledky FY 25/26 (ráno 7. 12.):** tržby 2,697 mld. (+24 %), adj. EBIT 176 mil. / 6,5 % (4Q 8,2 %), ponorky 5,1 %, FCF 304 mil., dividenda 0,70 EUR, backlog 24,6 mld. **Výhled 26/27: tržby +2–5 %, marže >7 %**, capex ~300 mil.; CMD 9.–10. 6. 2027. Signál 🟡 potvrzen (marže = Potvrdí, tržby pod 🟢 laťkou 10 %). Reakce akcie v době běhu neznámá (Xetra otvírá 8:00 CET). Alert 7. 12. Close 4. 12. 85,30 EUR | [Quartr slides](https://web.quartr.com/m/documents/4277587), [Quartr výroční zpráva](https://web.quartr.com/m/documents/3685647) |
 | 19. 11. 2026 | Novinky od 18. 11.: mwb research potvrdil Buy s cílem 140 EUR (18. 11.). Close 73,90 EUR (−1,60 %, 18. 11.). Dodavatel Rönner-Gruppe potvrzen pro všechny objednané fregaty | [Börse Express](https://www.boerse-express.com/news/articles/tkms-aktie-mwb-research-bestaetigt-kaufempfehlung-964436) |
 
 ## Zdroje

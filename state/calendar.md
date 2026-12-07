@@ -5,8 +5,6 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 
 | Datum | Typ | Firma / událost | Poznámka | Zdroj |
 |---|---|---|---|---|
-| 29. 11. 2026 | makro | OPEC+ (7 zemí s dobrovolnými škrty; kvóty 2027) – **proběhlo** | kvóty 2027 nestanoveny, rozhodnutí do 6. 6. 2027 (posouzení max. kapacity); dobrovolné škrty na leden podle neověřených zpráv beze změny; ropa v Asii 30. 11. jen mírně (VTS, TUI1) | [digg/OPEC](https://digg.com/world-business/lh71mxdw), [tradersagency](https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets) |
-| 29. 11. 2026 | lock-up | TNEK – uvolnění 1M lock-upů – **proběhlo** | 1 785 498 akcií (16,0 %), free float ~47 %; 30. 11. akcie +16 % (13:30 KST) | [Infostock](https://www.infostockdaily.co.kr/news/articleView.html?idxno=219146) |
 | do 30. 11. 2026 | restrukturalizace | TKCC – nový návrh k francouzské jednotce pro úřad práce (po zrušeném prodeji Mutares) | malé, test správy portfolia | ad-hoc-news, 20. 11. 2026 |
 | 30. 11. 2026 | konference | RHM – vystoupení na investorské konferenci – **proběhlo** | nic nového nad CMD (guidance 2026 potvrzena); týž den škrty cílů JPM 930, DB 1 350, DZ 1 066 EUR, akcie −2,1 % | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-fuenf-gewinntage-in-folge-738-millionen-aus-rumaenien-jetzt) |
 | 1. 12. 2026 | makro | Flash HICP eurozóny (listopad), US ISM výroba – **proběhlo** | HICP **3,7 %** r/r (konsenzus 3,9 %, říjen 4,0 %), jádro 2,4 % (Newsquawk uvádí 2,1 %, rozpor); ISM výroba 55,4; JOLTS 7,739 mil.; US 10Y ~5,04 % | [Newsquawk](https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---1st-december-2026), [Trading Economics](https://tradingeconomics.com/united-states/government-bond-yield/news/605965) | [ECB](https://www.ecb.europa.eu/press/calendars/statscal/ges/html/sthicp.en.html) |
@@ -26,6 +24,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 8. 12. 2026 | investor day | NU – první Investor Day | dlouhodobá strategie | [Quartr](https://web.quartr.com/m/events/744463) |
 | 9. 12. 2026 | konference | COIN – 55th Annual Nasdaq Investor Conference | 13:00 UTC | [Quartr](https://web.quartr.com/m/events/825775) |
 | 8.–9. 12. 2026 | makro | FOMC (Fed) – rozhodnutí o sazbách | +25 bp v cenách na 94–98 % (Polymarket/FedWatch 27.–29. 11.), leden ~66 %; Waller zmínil +50 bp; dopad SOFI, NU, VTS, IBKR, biotech | Market Brief 30. 11. |
+| 9. 12. 2026 [nepotvrzeno] | zakázka | RHM – Bundestag/rozpočtový výbor hlasuje o Arminius (Boxer, podíl RHM ~12,4 mld. EUR + servis) | firma čeká podpis 1Q27; jediný slabý zdroj | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-boxer-bundestag-9-dezember-prognose-2026-12-03) |
 | 9. 12. 2026 | kapitál | MU – konec omezení z CHIPS Act | vedení chce přebytečnou hotovost vracet akcionářům (možný buyback) | [Quartr](https://web.quartr.com/m/sources/s329493047807869614976) |
 | 9. 12. 2026 | earnings | TUI1 – výsledky FY 2026 + výhled FY27, výroční zpráva, konference pro analytiky | guidance upr. EBIT 1,2–1,3 mld. EUR | Quartr event 691155, ad-hoc-news 20. 11. |
 | 10. 12. 2026 | makro | US CPI (listopad) | | [BLS](https://www.bls.gov/schedule/2026/12_sched_list.htm) |
@@ -35,6 +34,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | 17. 12. 2026 | earnings | MU – výsledky FQ1 FY27 | guidance tržby 61,5 ± 1,5 mld. USD; Quartr 23. 11.: 17. 12. 21:30 UTC (po close), dřív uváděno 16. 12. | [Quartr](https://web.quartr.com/m/events/760934) |
 | prosinec 2026 / leden 2027 | guidance | CSG – guidance 2027 | CFO: „at the year end“ | Quartr, 9M call |
 | 18. 12. 2026 | výroční zpráva | TKCC – výroční zpráva FY 2025/26 | ověřit (IR se nenačetl) | finanzen.net, 31. 10. 2026 |
+| 21. 12. 2026 | index | CSG – vyřazení ze STOXX Europe 600 (oznámeno 2. 12.) | nucené prodeje pasivních fondů kolem 18.–21. 12. | [Patria/ČTK](https://www.patria.cz/zpravodajstvi/7434824/csg-vypadne-z-indexu-stoxx-europe-600-pote-co-jeho-hodnota-vyrazne-klesla.html) |
 | do 31. 12. 2026 | kontrakt | TKMS – podpis Kanady (až 12 ponorek) | management cílí do konce 2026, zatím preferovaný dodavatel | [Quartr Q3](https://web.quartr.com/m/sources/s253149721886117355060) |
 | do 31. 12. 2026 | FDA | NOVO – rozhodnutí FDA k CagriSema | uvedení v US začátkem 2027 | ad-hoc-news, 17. 11. 2026 |
 | do 31. 12. 2026 | FDA | GUTS – zahájení De Novo podání (Revita) | plné podání závisí na 12M datech | [Quartr](https://web.quartr.com/m/events/729202) |

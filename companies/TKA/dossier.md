@@ -1,6 +1,6 @@
 # thyssenkrupp (TKA) – dossier
 
-_Poslední aktualizace: 4. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [thyssenkrupp (id 5770)](https://web.quartr.com/m/companies/5770) · IR: [thyssenkrupp.com/en/investors](https://www.thyssenkrupp.com/en/investors/calendar)_
+_Poslední aktualizace: 7. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [thyssenkrupp (id 5770)](https://web.quartr.com/m/companies/5770) · IR: [thyssenkrupp.com/en/investors](https://www.thyssenkrupp.com/en/investors/calendar)_
 _Poslední deep dive: companies/TKA/deep-dive-v1.md (18. 11. 2026)_
 
 ## Signál
@@ -134,6 +134,7 @@ Steel CMD (28. 9. 2026): střednědobě 1,2 mld.+ EUR adj. EBITDA, většinou ze
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 7. 12. 2026 | Read-across před vlastními výsledky (8. 12.): TKMS (TKA drží 51 %) splnila FY 25/26 na horním konci guidance (tržby +24 %, marže 6,5 %, FCF 304 mil., dividenda 0,70 EUR → TKA jako 51% akcionář dostane cca 23 mil. EUR [Odhad]); výhled 26/27 marže >7 %, tržby +2–5 % [Fakt]. Signál ⚡ beze změny, rozhodne zítřek (FY 25/26, výhled 26/27, ocel) | [Quartr TKMS](https://web.quartr.com/m/documents/4277587) |
 | 5. 12. 2026 | Goldman Sachs překročil 5% podíl (5,005 %, hlasovací práva – banka, ne insider), Jefferies Buy (4. 12.). Akcie 4. 12. ~11,20 EUR (~−1,2 %, vnitrodenní). Výsledky FY 8. 12. Signál ⚡ ke zvážení redukovat (část před 8. 12.) beze změny – pondělí 7. 12. je poslední seance před výsledky | [boerse-express](https://www.boerse-express.com/news/articles/thyssenkrupp-aktie-jpmorgan-dreht-auf-overweight-969294) |
 | 4. 12. 2026 | JPM Neutral → Overweight, cíl 18 EUR (3. 12.). Close 3. 12. ~11,2 EUR (nepotvrzeno, Stuttgart 21:55 11,16). Inbox: BCA Sima uzavřela long čínských materiálů s −29 % (čínské nadkapacity), Alpine GTAAI škrtá komodity. Signál ⚡ beze změny (přehodnoceno), výsledky FY + výhled 8. 12. (06:30 CET). Pozice 12,8 % (`tools/portfolio.py`, 3. 12.). Alert 4. 12. | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/thyssenkrupp-aktie-jpmorgan-stuft-auf-overweight-hoch/70608927), log 2026-12 · BCA 2. 12., Alpine 3. 12. |
 | 1. 12. 2026 | Doplněn Kepler (23. 11.: 17 → 14 EUR, Buy). Akcie 30. 11. ~11,21 EUR (+1,3 %, odhad). Výsledky FY 8. 12. (Quartr: i media call 09:00 UTC). Signál beze změny (⚡ ke zvážení redukovat, část před 8. 12.) | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/thyssenkrupp-aktie-kepler-cheuvreux-senkt-kursziel-auf-14-euro/70569822), [Quartr](https://web.quartr.com/m/events/820594) |

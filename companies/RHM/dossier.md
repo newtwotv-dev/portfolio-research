@@ -1,6 +1,6 @@
 # Rheinmetall (RHM) – dossier
 
-_Poslední aktualizace: 2. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
+_Poslední aktualizace: 7. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
 _Poslední deep dive: companies/RHM/deep-dive-v1.md (29. 11. 2026, [Claude Doc](https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx))_
 
 ## Signál
@@ -89,6 +89,7 @@ FY2026: tržby **~13,2 mld. EUR (dřív 13,7–14,2 mld.)**, operating marže **
 | Datum | Událost | Proč na tom záleží |
 |---|---|---|
 | 30. 11. 2026 | RHM na investorské konferenci | potvrzení Q4 cash a Arminius v 1Q27 (aktiencheck 27. 11.) |
+| 9. 12. 2026 [nepotvrzeno] | Bundestag / rozpočtový výbor – hlasování o Arminius (Boxer), podíl RHM ~12,4 mld. EUR (aktiencheck 3. 12.) | Schválení přiblíží podpis (firma čeká 1Q27); test bodu „Potvrdí“ |
 | prosinec 2026 | Rozpočtový výbor Bundestagu (25mil. předlohy), zakázky po schválení rozpočtu 2027 (obrana 139,4 mld. EUR, +29 %) | velké zakázky mimo Arminius |
 | 17.–18. 12. 2026 | EU summit k financování Ukrajiny 2027 | 45 mld. EUR úvěru vč. vojenské části potřebuje jednomyslnost |
 | 1Q 2027 | Guidance 2027 | První rok cesty k cílům 2030 (33–37 mld. EUR, ~20 %); CMD 27. 11. proběhlo ([Quartr](https://web.quartr.com/m/events/683576)) |
@@ -143,6 +144,7 @@ FY2026: tržby **~13,2 mld. EUR (dřív 13,7–14,2 mld.)**, operating marže **
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 7. 12. 2026 | Víkend bez firemních zpráv. Nově: podle aktiencheck (3. 12., jediný a slabý zdroj, AI generovaný) má Bundestag **9. 12.** hlasovat o projektu **Arminius** (Boxer; podíl RHM ~12,4 mld. EUR pevně + servis ~2 mld.). Odpovídá říjnovým zprávám, že rozpočtový výbor schválí program „začátkem prosince“ (investing.com 7. 10., ~1 800 vozidel, ~25 mld. EUR napůl s KNDS). Firma na CMD mluvila o podpisu v 1Q27 [Fakt]. Schválení 9. 12. by podpis přiblížilo a naplnilo první část bodu „Potvrdí“ (výše slevy zůstává otevřená) [Názor]. Zapsáno do katalyzátorů a kalendáře jako nepotvrzené. Signál beze změny | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-boxer-bundestag-9-dezember-prognose-2026-12-03), [investing.com](https://de.investing.com/news/stock-market-news/rheinmetallaktie-im-dezember-fallt-die-milliardenentscheidung-zum-boxer-3693576) |
 | 5. 12. 2026 | Close 4. 12. **802,80 EUR (+4,89 %, dpa +4,6 %)**, nejlepší v DAXu: objednávka cvičné munice od Bundeswehru (desítky mil. EUR). Lynx Rumunsko (~738 mil.) už v dossieru z 27. 11. Inbox: MS A&D – US primes na P/E CY27 21,5×, evropská obrana podle GS ~20×, „diskont vůči US“ tedy jen na PEG [Odhad]. Signál beze změny | [finanzen.net](https://www.finanzen.net/nachricht/aktien/erholungstendenzen-rheinmetall-aktie-an-der-dax-spitze-bundeswehr-auftrag-treibt-erholung-renk-zieht-mit-16102343), log 2026-12 · MS 4. 12. (A&D Flyby) |
 | 2. 12. 2026 | Doplněny další škrty cílů po CMD (UBS 1 050, Kepler 1 074, Mediobanca 1 520 Outperform) – follow-through CMD, ratingy beze změny, bez alertu. Close 1. 12. 768,30 EUR Xetra (−0,8 %). Signál beze změny | [Börse Global](https://www.boerse-global.de/rheinmetall-aktie-ubs-kappt-das-ziel-und-bleibt-bei-buy/847882), [onvista](https://www.onvista.de/aktien/Rheinmetall-Aktie-DE0007030009) |
 | 1. 12. 2026 | Broker views: JPM 930, DB 1 350, DZ 1 066 EUR (škrty po CMD, ratingy beze změny); Rumunsko objednalo dalších 66 Lynx za ~738 mil. EUR (27. 11., odvolávka z rámce SAFE, celkem 298 ks, dodávky 2028–30). Signál beze změny (🟡 / u Michala ⚡ redukovat) – škrty cílů potvrzují deep dive v1, ne nová informace o byznysu [Názor] | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-dax-verlierer-am-abend-erst-ueber-806-euro-dann-der-absturz), [ARIVA/dpa](https://www.ariva.de/news/aktie-im-fokus-rheinmetall-schwaecheln-wieder-analysten-12224770), [defence-industry.eu](https://defence-industry.eu/romania-orders-66-more-lynx-combat-vehicles-from-rheinmetall-under-a-e738-million-deal/) |

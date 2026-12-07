@@ -1,16 +1,17 @@
 # tk accelis (TKCC) – dossier
 
-_Poslední aktualizace: 25. 11. 2026 · Tier: A · Skupina: Průmysl · Quartr: [tk accelis (id 25241)](https://web.quartr.com/m/companies/25241) · IR: [investors.tkaccelis.com](https://www.investors.tkaccelis.com/)_
+_Poslední aktualizace: 7. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [tk accelis (id 25241)](https://web.quartr.com/m/companies/25241) · IR: [investors.tkaccelis.com](https://www.investors.tkaccelis.com/)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
 
-**Aktuální:** 🟡 **Sledovat:** Spin-off z thyssenkruppu se obchoduje od 28. 10. 2026 a od té doby klesl z ~27–28 EUR na nové minimum 22,02 EUR (20. 11., −5,7 % za den). Fundamenty se mezitím nezměnily: za 9M 25/26 se adj. EBITDA marže zvedla z 1,8 na 2,8 %, firma má střednědobý cíl 4–5 % a dvě banky ji kryjí s Buy (DB 40, Berenberg 37 EUR). Trh oceňuje firmu zhruba na 5–6× EBITDA [Odhad], tlačí na ni ale prodeje po spin-offu a 51% overhang thyssenkruppu. První výsledky jako samostatné firmy vyjdou 7. 12. Do té doby a do deep dive bez akčního signálu. [Názor] · _od 21. 11. 2026_
-**Co by ho zvrátilo:** 🟢 FY 25/26 (7. 12.) v horní polovině guidance adj. EBITDA 315–365 mil. EUR, páka pod 1,0× k 30. 9., výhled 26/27 s marží nad 3 % a viditelnými úsporami po odpadnutí poplatků thyssenkruppu. 🔴 EBITDA pod 315 mil. EUR, pracovní kapitál a páka nad cílem, slabá poptávka po oceli v EU (zásoby, ceny), prodej podílu thyssenkruppu (51 %) do trhu.
+**Aktuální:** 🟡 **Sledovat (s pozitivním sklonem, po prvních výsledcích):** Předběžný FY 25/26 splnil dva ze tří bodů „Potvrdí“: adj. EBITDA **341 mil. EUR** (+49 %, střed guidance 315–365, marže 2,0 → 2,8 %) a páka **0,4×** (adj. čistý dluh 144 mil. EUR, cíl pod ~1,0×). Tržby 12,3 mld. (+7,8 %, nad guidance), FCF 182 mil. (+69 %). [Fakt, [Quartr](https://web.quartr.com/m/documents/4968671)] Výhled **FY 26/27**: tržby +6–9 %, adj. EBITDA **330–430 mil. EUR**, tedy marže zhruba 2,5–3,3 % (střed ~2,9 %) [Odhad], laťku „nad 3 %“ splní jen horní polovina. Široké pásmo, Q4 marže stagnovala na 2,6 % a čistý výsledek je pořád záporný (−2 mil. EUR). Střednědobé cíle (>4 % CAGR, marže 4–5 %) potvrzeny. Dividenda až za FY 26/27. Pozice 0,7 %, do deep dive bez akčního signálu. [Názor] · _od 7. 12. 2026_
+**Co by ho zvrátilo:** 🟢 1H 26/27 s marží nad 3 % a viditelným odpadnutím alokací thyssenkruppu (~36 mil. + trademark fee ~53 mil.), insider nákupy, jasný plán TKA s 51% podílem (blok strategickému investorovi). 🔴 EBITDA FY 26/27 mířící ke spodku pásma (330 mil.), marže Materials zpět pod 2 %, odpisy zásob při poklesu cen kovů, prodej podílu TKA do trhu se slevou.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
 | 21. 11. 2026 | 🟡 Sledovat | Onboarding. Čerstvý spin-off, akcie od listingu −20 %, zlepšující se marže, 2× Buy. Výchozí stav do deep dive | [Quartr – prezentace 10/2026](https://web.quartr.com/m/events/783811), [finanzen.net 31. 10.](https://www.finanzen.net/nachricht/aktien/zwei-buy-schwacher-kurs-tk-accelis-aktie-nach-dem-boersendebuet-reichen-analystenlob-und-margenziele-00-16023704), [onvista](https://www.onvista.de/aktien/handelsplaetze/tk-accelis-Group-Aktie-DE000TKCC1S8) |
+| 7. 12. 2026 | 🟡 Sledovat (pozitivní sklon) | Předběžný FY 25/26: adj. EBITDA 341 mil. (střed guidance), páka 0,4×, FCF 182 mil.; výhled 26/27 EBITDA 330–430 mil. (marže ~2,5–3,3 %) | [Quartr release](https://web.quartr.com/m/documents/4968671), [slides](https://web.quartr.com/m/documents/4968674) |
 
 ## Pozice
 
@@ -61,19 +62,23 @@ tk accelis (dřív thyssenkrupp Materials Services) nakupuje materiály od ~11 0
 
 | KPI | Poslední hodnota | Předchozí | Trend | Zdroj |
 |---|---|---|---|---|
-| Adj. EBITDA a marže (skupina) | LTM 327 mil. EUR (2,8 %). 9M 25/26 256 mil. (2,8 %). Guidance FY 25/26 315–365 mil. EUR (včetně ~30–35 mil. alokací TKA). Cíl střednědobě 4–5 % | FY 24/25 229 mil. (2,0 %), 9M 24/25 157 mil. (1,8 %) | ↑ [Fakt] | [Quartr](https://web.quartr.com/m/sources/s65459415209), [Quartr](https://web.quartr.com/m/sources/s56407950818) |
+| Adj. EBITDA a marže (skupina) | **FY 25/26 341 mil. EUR (2,8 %)**, guidance 26/27 330–430 mil. Dřív LTM 327 mil. EUR (2,8 %). 9M 25/26 256 mil. (2,8 %). Guidance FY 25/26 315–365 mil. EUR (včetně ~30–35 mil. alokací TKA). Cíl střednědobě 4–5 % | FY 24/25 229 mil. (2,0 %), 9M 24/25 157 mil. (1,8 %) | ↑ [Fakt] | [Quartr](https://web.quartr.com/m/sources/s65459415209), [Quartr](https://web.quartr.com/m/sources/s56407950818) |
 | Marže podle segmentů | Materials 2,1 % · Processing 3,5 % · Solutions 11,0 % (LTM 6/2026). Cíle ~3 % / 3–4 % / 12–14 % | – | ↑ [Fakt] | [Quartr](https://web.quartr.com/m/sources/s50637236846), [Quartr](https://web.quartr.com/m/sources/s56269473830) |
 | Růst tržeb (Processing Severní Amerika) | 9M tržby skupiny +6 % (9,1 vs. 8,6 mld.). Cíl skupiny >4 % CAGR, Processing 6–7 %, investiční program v USA ~100 mil. USD (Sinton, Richburg) | – | ↑ [Fakt] | [Quartr](https://web.quartr.com/m/sources/s56407950818), [Quartr CMD](https://web.quartr.com/m/sources/s75961088899122118561827) |
-| Páka a pracovní kapitál | Adj. čistý dluh 737 mil. EUR, 2,3× (6/2026). Cíl pod ~1,0× ke konci FY, NWC ~19 % tržeb | – | ⏳ (ověřit 7. 12.) [Fakt] | [Quartr](https://web.quartr.com/m/sources/s72505173532), [Quartr CMD](https://web.quartr.com/m/sources/s73376593156) |
+| Páka a pracovní kapitál | **Adj. čistý dluh 144 mil. EUR, 0,4× (9/2026)**, ONWC 18,1 % tržeb | 737 mil. EUR, 2,3× (6/2026, sezónně) | ↓ [Fakt] | [Quartr](https://web.quartr.com/m/sources/s72505173532), [Quartr CMD](https://web.quartr.com/m/sources/s73376593156) |
 | Solutions: opakující se tržby | ~110 mil. EUR (FY 24/25), 59 % smluv dlouhodobých | – | – [Fakt] | [Quartr CMD](https://web.quartr.com/m/sources/s51821374632) |
 | Korporátní náklady po spin-offu | Cíl 60–70 mil. EUR střednědobě (úspora 20–30 mil. po odpadnutí alokací). Přechodné náklady letos a příští rok, náklady spin-offu ~75 mil. EUR | – | ⏳ [Fakt] | [Quartr CMD](https://web.quartr.com/m/sources/s49775876922317843079640), [Börsen-Zeitung](https://www.boersen-zeitung.de/unternehmen-branchen/tk-accelis-enttaeuscht-zum-boersenstart) |
 
 ## Poslední výsledky
 
+**Předběžný FY 25/26 (7. 12. 2026, neauditováno):** tržby **12,319 mld. EUR (+7,8 %)**, 4Q 3,2 mld. Adj. EBITDA **341 mil. EUR (+48,9 %), marže 2,8 %** (4Q 85 mil. / 2,6 %, stejně jako loni). Adj. EBIT 198 mil. (1,6 %). Segmenty: Materials 7,6 mld. / EBITDA 172 mil. (**2,3 %** z 1,4 %; objemy −2,6 %), Processing 3,4 mld. / 113 mil. (**3,3 %**), Solutions 1,38 mld. / 146 mil. (10,5 %). Korporát −89 mil. (vč. alokace TKA −36 mil.), trademark fee TKA −53 mil., zvláštní položky −81 mil. (restrukturalizace 39, odpisy 29, náklady spin-offu 13). EBT −8 mil., **čistý výsledek −2 mil. EUR**. FCF **182 mil. EUR**, ONWC 18,1 % tržeb, ROCE 6,6 %. Čistý finanční dluh 93 mil., upravený 144 mil. → **páka 0,4×**. Penzijní závazky ~0,5 mld. EUR. [Fakt, [Quartr release](https://web.quartr.com/m/documents/4968671), [Quartr slides](https://web.quartr.com/m/documents/4968674)]
+
 Samostatné výsledky zatím nejsou, první vyjdou 7. 12. 2026 (předběžné FY 25/26). Z prezentace k listingu (10/2026): **9M FY 25/26** (do 30. 6. 2026) tržby 9,1 mld. EUR (+6 % r/r), adj. EBITDA 256 mil. EUR (vs. 157 mil.), marže 2,8 % (vs. 1,8 %). [Fakt, [Quartr](https://web.quartr.com/m/sources/s56407950818)] Za H1 adj. EBIT 96 mil. EUR proti celoroční guidance 125–225 mil. a Q2 s marží EBITDA 3,6 % (Q1 1,8 %). [Fakt, [Quartr CMD](https://web.quartr.com/m/sources/s57047367452)] Přechodné: část zlepšení dělají efekty zásob a cen kovů (viz výsledky thyssenkruppu za Q3) a jednorázové položky minulého roku. Strukturální: úsporný program (280+ opatření, zavřeno 25 skladů), mix směrem k Processing a Solutions a růst v Severní Americe. [Fakt/Názor, [Quartr CMD](https://web.quartr.com/m/sources/s79693620824697580459799), companies/TKA/dossier.md]
 
 ## Guidance a management
 
+- **FY 26/27 (7. 12. 2026): tržby +6–9 %, adj. EBITDA 330–430 mil. EUR**; páka na konci roku pod ~1,0×, NWC ~19 % tržeb, capex 0,5–1,0 % tržeb, daňová sazba ~25 %. Segmentové cíle střednědobě: Materials ~3 % tržby / ~3 % marže, Processing 6–7 % / 3–4 %, Solutions 4–5 % / 12–14 %. Korporát střednědobě 60–70 mil. EUR. Management: zotavení cen a postupně lepší trh jako podpora. [Fakt, [Quartr](https://web.quartr.com/m/sources/s54489155691)]
+- FY 25/26 splněna: 341 mil. EUR (guidance 315–365).
 - FY 25/26 (do 30. 9. 2026): adj. EBITDA **315–365 mil. EUR** (obsahuje ~30–35 mil. alokací nákladů thyssenkruppu). [Fakt, [Quartr](https://web.quartr.com/m/sources/s65459415209)]
 - Střednědobě (CMD 20. 7. 2026): růst tržeb **>4 % ročně**, adj. EBITDA marže **4–5 %**. Spodní hranice má být organická, horní s aktivní správou portfolia. Capex 0,5–1,0 % tržeb, páka pod ~1,0×. [Fakt, [Quartr CMD](https://web.quartr.com/m/sources/s80912731102490286833355), [Quartr](https://web.quartr.com/m/sources/s56269473830)]
 - Dividenda: 30–50 % čistého zisku, poprvé za FY 26/27 (výplata 2028), pokud ji pokryje FCF. [Fakt, [Quartr](https://web.quartr.com/m/sources/s56269473830), [finanzen.net](https://www.finanzen.net/nachricht/aktien/zwei-buy-schwacher-kurs-tk-accelis-aktie-nach-dem-boersendebuet-reichen-analystenlob-und-margenziele-00-16023704)]
@@ -85,9 +90,7 @@ Samostatné výsledky zatím nejsou, první vyjdou 7. 12. 2026 (předběžné FY
 
 | Datum | Událost | Proč na tom záleží |
 |---|---|---|
-| do 30. 11. 2026 | Nový návrh k francouzské jednotce pro úřad práce (po zrušeném prodeji Mutares) | Malé, ale ukáže, jak firma zvládá správu portfolia a restrukturalizaci |
-| 23. 11.–6. 12. 2026 | Quiet period | Bez komunikace firmy |
-| 7. 12. 2026 | Předběžné výsledky FY 25/26, první po spin-offu (v Quartru zatím není) | Splnění guidance EBITDA, páka k 30. 9., první výhled FY 26/27 jako samostatné firmy |
+| 7. 12. 2026 | Předběžné výsledky FY 25/26 – **proběhlo** (call 10:00 UTC) | EBITDA 341 mil., páka 0,4×, výhled 26/27 330–430 mil. |
 | 8. 12. 2026 | Výsledky FY thyssenkrupp (TKA) | Co holding řekne o 51% podílu v TKCC a dalších krocích (prodej, držba) |
 | 18. 12. 2026 | Výroční zpráva FY 25/26 (podle finanzen.net, ověřit na IR) | Plné výkazy a segmenty |
 | bez data | Prodej nebo umístění podílu thyssenkruppu (51 %) | Overhang i možný strategický kupec (DB vidí strategickou hodnotu přes 4 mld. EUR EV) |
@@ -119,6 +122,7 @@ Samostatné výsledky zatím nejsou, první vyjdou 7. 12. 2026 (předběžné FY
 | Datum | Změna | Zdroj |
 |---|---|---|
 | 21. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
+| 7. 12. 2026 | **Předběžné výsledky FY 25/26 (ráno 7. 12.):** tržby 12,3 mld. (+7,8 %), adj. EBITDA 341 mil. (2,8 %), FCF 182 mil., páka 0,4×, čistý výsledek −2 mil. **Výhled 26/27: tržby +6–9 %, EBITDA 330–430 mil.**; střednědobé cíle potvrzeny. Signál 🟡 s pozitivním sklonem (2 ze 3 bodů Potvrdí). Reakce akcie v době běhu neznámá. Alert 7. 12. | [Quartr release](https://web.quartr.com/m/documents/4968671), [Quartr slides](https://web.quartr.com/m/documents/4968674) |
 | 25. 11. 2026 | 24. 11. Xetra close 21,24 EUR; finanznachrichten uvádí předchozí close 23,06 (−7,9 %), proti našim 22,26 jen −4,6 % – předchozí cena v prices.json byla zřejmě chybná. Zprávu jsem nenašel (quiet period do 6. 12.). [Fakt] | [finanznachrichten](https://www.finanznachrichten.de/nachrichten-aktien/tk-accelis-group-ag-co-kgaa.htm) |
 
 ## Zdroje
