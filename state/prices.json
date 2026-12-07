@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04 (close 4. 12.: COIN, MU, BABA, RHM, TKMS, NOVO, SMSH potvrzeno, SOFI střední jistota; NU, VST, TKA, TUI1 vnitrodenní 4. 12.; CSG odhad z pražského −2,48 %; ostatní beze změny z 1.–3. 12.); kurzy ČNB 4. 12. 2026",
+  "as_of": "2026-12-04 (close 4. 12.: COIN, MU, BABA, RHM, TKMS, NOVO, SMSH, MC, PFE, SOFI, VST, IBKR, AQST potvrzeno/1 zdroj; CSPX NAV 4. 12.; vnitrodenní 4. 12.: NU, VTS, INTR (odhad z rozpětí), TKA, TKCC (Stuttgart), TUI1 (1 zdroj); CSG odhad z Prahy; IOVA, GUTS, LIME, SPYY beze změny z 1.–2. 12.); kurzy ČNB 4. 12. 2026",
   "fx_to_czk": {
     "USD": 22.589,
     "EUR": 24.4,
@@ -10,28 +10,28 @@
   "prices": {
     "BABA": 85.38,
     "SOFI": 12.94,
-    "PFE": 28.27,
-    "VTS": 14.19,
+    "PFE": 28.86,
+    "VTS": 13.67,
     "MC": 396.65,
     "TKA": 11.2,
     "RHM": 802.8,
-    "INTR": 4.76,
+    "INTR": 4.18,
     "TKMS": 85.3,
-    "AQST": 3.75,
+    "AQST": 3.83,
     "CSG": 8.81,
     "GUTS": 0.71,
     "LIME": 19.5,
     "NU": 11.98,
-    "TKCC": 23.24,
+    "TKCC": 24.38,
     "SPYY": 289.0,
-    "CSPX": 791.69,
+    "CSPX": 788.47,
     "COIN": 91.32,
-    "TUI1": 6.76,
+    "TUI1": 6.81,
     "IOVA": 7.27,
     "MU": 716.05,
     "VST": 129.05,
     "SMSH": 17.92,
-    "IBKR": 78.3,
+    "IBKR": 75.04,
     "NOVO": 286.2,
     "TNEK": 22600
   },
@@ -53,6 +53,7 @@
     "close_2_12": "Tracker 3. 12. (pomocný agent, web; většina US kotačních stránek měla staré snímky): potvrzené close 2. 12.: COIN 108,10 (−1,36 %, JournalArta), RHM 769,10 (+0,38 % Xetra; Xetra close 1. 12. byl 766,20, ne 768,30), TKMS 81,90 (+2,12 %; předchozí 80,20), TKA 11,10 (−1,07 %), TUI1 6,808 (−2,24 %, nejhorší v MDAX; close 1. 12. 6,96), MC 395,45 (−0,64 %), NOVO 283,45 DKK (−0,33 %), SMSH 1 650 ag. (−4,24 %, Bizportal/TheMarker), TNEK 22 000 KRW (+21,75 %, high 23 450; 3. 12. ráno ~22 600). Oprava: MU close 1. 12. = 731,58 (MarketBeat, financefeeds), ne 718,70; 2. 12. vnitrodenně 719,51 (−1,6 %). Nepotvrzené 2. 12.: VST vnitrodenně 134,34 (+2,5 %), NU rozpětí 12,55–12,83 (open 12,80), SOFI ~13,78 (statmuse, bez data), TKCC Tradegate 23,26, SPYY L&S 287,38 (3. 12. 07:36), CSG ~9,17 (bez data). Nedohledáno (ponecháno 1. 12.): SOFI, NU, INTR, IBKR, VST, VTS, PFE, IOVA, AQST, GUTS, LIME, BABA, TKCC, SPYY, CSPX, CSG. Indexy 2. 12.: S&P 500 7 401,26 (−0,04 %), Nasdaq 24 689,01 (−0,45 %), Dow 51 257,32 (+0,63 %), DAX 25 801,24 (+0,95 %), STOXX 600 656,02 (+1,1 %, obrana ~+3 %), US 10Y 5,076 %, WTI 86,99, Brent 95,33, BTC ~59,4 tis., TA-35 4 056,13 (−0,34 %), Hang Seng 22 663,35. ČNB 2. 12. přes kurzy.cz.",
     "zdroje_close_3_12": "MU 761,10 (+5,78 %, tickeron/finexus; JKN uvádí 747,18 – rozpor, obě varianty od weekly ≥15 %); COIN 98,27 (−9,09 %, JKN; finexus 97,38); BABA 87,26 (gurufocus; close 2. 12. 88,24 MarketBeat); TKMS 84,60 Xetra (aktiencheck); NOVO 288,10 DKK (npinvestor); SMSH 1 697 ag. (Bizportal, čas neuveden); TNEK 22 600 KRW (investing; 4. 12. vnitrodenně 19 850–20 700); SOFI close 2. 12. 13,78 (MarketBeat); IOVA close 2. 12. 7,27 (StockTitan). Nedohledáno: SOFI/NU/INTR/IBKR/VST/VTS/PFE/IOVA/AQST/GUTS/LIME close 3. 12., RHM (Xetra 16:28 767,10), TKA (~11,2), TKCC, TUI1, MC (vnitrodenně ~398–401), CSG Amsterdam (Praha 222 CZK ≈ 9,12 EUR), SPYY, CSPX. FX ČNB 3. 12. přes kurzy.cz.",
     "close_4_12": "Tracker 5. 12. (pomocný agent, web extended): potvrzené close 4. 12. COIN 91,32 (−6,22 %, longbridge), MU 716,05 (−5,92 %, JKN), BABA 85,38 (−2,15 %, AAII/gurufocus), RHM 802,80 EUR (+4,89 %, finanzen.net; dpa +4,6 %), TKMS 85,30 (+0,83 %, aktiencheck), NOVO 286,20 DKK (−0,66 %, npinvestor), SMSH 1 792 agor (+5,6 %, bizportal), SOFI 12,94 (−4,0 %, gurufocus, střední). Vnitrodenní: NU ~11,98 (marketbeat), VST ~129,05 (gurufocus/marketbeat), TKA ~11,20 (boerse-express 19:13), TUI1 ~6,76 (dopoledne). CSG Praha 216,50 CZK −2,48 % → EUR odhad 8,81. Nedohledáno: INTR, VTS, PFE, IOVA, GUTS, LIME, IBKR, TKCC, MC, SPYY, CSPX, TNEK (2. 12. 22 000). AQST 3,83 (stocktitan, 0,00 % – podezřelé, nepoužito). Indexy: S&P 7 297,07 (−1,47 %), Nasdaq −2,37 %, DAX 25 917 (+0,40 %), STOXX 600 656,60, KOSPI −5,0 %, KOSDAQ −5,9 %, 10Y 5,02 % (−6 bp), BTC ~43–45 tis. USD 5. 12. ráno.",
-    "close_4_12_doplneni": "Deep dive MC 6. 12.: MC close 4. 12. 396,65 EUR (−0,54 %, Zonebourse + ideal-investisseur). Ostatní ceny beze změny (víkend 5.–6. 12.). BTC denní close 4. 12. 45 316 USD, 6. 12. v noci ~42–43,3 tis. (bitcoinworld, IT Times)."
+    "close_4_12_doplneni": "Deep dive MC 6. 12.: MC close 4. 12. 396,65 EUR (−0,54 %, Zonebourse + ideal-investisseur). Ostatní ceny beze změny (víkend 5.–6. 12.). BTC denní close 4. 12. 45 316 USD, 6. 12. v noci ~42–43,3 tis. (bitcoinworld, IT Times).",
+    "weekly_7_12": "Týdenní souhrn 7. 12. (pomocný agent, web extended): PFE 28,86 (+1,91 %, DJ roundup přes marketscreener + tickeron), IBKR 75,04 (−2,73 %, stockanalysis), VST 129,05 (−3,5 %, gurufocus po zavření = close), SOFI 12,94 (gurufocus po zavření, potvrzeno), AQST 3,83 (Robinhood 7. 12. + stocktitan; 0,00 % u stocktitanu chybné), CSPX NAV 788,47 (−1,46 %, iShares). Vnitrodenní: VTS 13,665 (−3,1 %, nové 52W minimum, MarketBeat), NU 11,977 (−1,5 %, MarketBeat; prev close 12,16), INTR rozpětí 4,12–4,23 (public.com, datum nejisté) → 4,18 odhad, TKA 11,19–11,25 (Xetra nepotvrzeno, ponecháno 11,20), TKCC Stuttgart 21:55 24,38 (+1,25 %; Xetra nedohledán), TUI1 6,81 (aktiencheck, Xetra close podle popisku grafu; finanzen.at 6,78). Nedohledáno: IOVA, GUTS, LIME, CSG Amsterdam (Praha 216,50 CZK), SPYY, TNEK (KOSDAQ 4. 12. −5,92 %)."
   }
 }
