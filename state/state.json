@@ -1,23 +1,21 @@
 {
   "schema_version": 1,
   "research_inbox": {
-    "last_processed_at": "2026-12-06T22:33:44Z",
-    "last_run": "2026-12-07",
+    "last_processed_at": "2026-12-07T19:11:04Z",
+    "last_run": "2026-12-08",
     "last_run_stats": {
-      "plne_extrakty": 0,
-      "z_toho_gmail_reportu": 0,
+      "plne_extrakty": 10,
+      "z_toho_gmail_reportu": 10,
       "z_toho_outlook": 0,
       "jen_titulek": 0,
-      "bez_extraktu_zalogovano": 2,
+      "bez_extraktu_zalogovano": 4,
       "zahozeno": 0,
-      "gmail": "2 nová vlákna od 5. 12. 21:46 UTC (okno 5. 12. překryv – 7. 12. ~05:20 UTC): Simply Wall St Market Insights 6. 12. (týdenní newsletter, ne firemní alert) a Fiscal.ai Buffett 6. 12. – obě bez firem z universe → jen řádky v logu (Ostatní). Žádné nové reporty od martinec@jtfg.com (víkend).",
-      "outlook": "Bez nových mailů od 5. 12. (Hawkeye o víkendu neposlal recap ani week ahead; poslední daily 4. 12. už zpracován). T212 bez nového výpisu.",
-      "okno": "2026-12-05 (překryv) až 2026-12-07 ~05:20 UTC",
-      "poznamka": "Klidný víkendový Inbox. needs_pdf beze změny (3 položky). house-views a themes beze změny (žádný report). Market Brief běh 7. 12. (souběžně) zpracoval stejná 2 vlákna, sloučeno bez duplicit."
+      "gmail": "14 nových vláken od 6. 12. 22:33 UTC (okno 6. 12. překryv – 8. 12. ~05:20 UTC). Plné extrakty (3 pomocní agenti, všechna PDF dostupná, tituly sedí): SG US 2027 Outlook (Kabra, cíl S&P 8 500), SG Europe Macro Radar, SG TA 10Y UST, MS IT Hardware 2027 Outlook (117 s., 9,7 MB), MS Weekly Warm-up, GS Equity Vol Monitor, Gavekal Daily (Denyer), Gavekal Ideas (Kaletsky), Gavekal Dragonomics (PBoC), HSBC Transport & Logistics (report 4. 12.). Řádky v logu: PFI Monthly (newsletter), 2× Fiscal.ai login, Google bezpečnostní upozornění.",
+      "outlook": "2 maily T212 (rubi293): 'Deposit successful' 7. 12. 11:45 UTC a 'Account activity statement for 07.12.2026' (výpis jen v aplikaci) → možná změna pozic v t212_tomas 7. 12. (TKA redukce před výsledky?), zapsáno do portfolio_mismatch. Hawkeye bez nových mailů.",
+      "okno": "2026-12-06T22:33Z (překryv) až 2026-12-08 ~05:20 UTC",
+      "poznamka": "Zmínky do dossieru jen MU (SG jménem; MS/GS kontext). Ostatní zmínky nepřímé (sektor/téma) – v themes.md. needs_pdf beze změny (3 položky)."
     },
     "processed_thread_ids": [
-      "1a1e45e357dcbd23",
-      "1a1e48c0977718e9",
       "1a1e96102ca7470b",
       "1a1ea25a7435b4fd",
       "1a1ea6a0cd58d4d1",
@@ -54,12 +52,8 @@
       "1a1f3443dc64e80a",
       "1a1eaaa5ae130f5e",
       "1a1ea7215a31de59",
-      "1a1e4844aa17161e",
       "1a1ea9b5f62d4819",
-      "1a1e3a51fe6751f2",
       "1a1ea66b185f338f",
-      "1a1e39d641578906",
-      "1a1e3a47c3120e1b",
       "1a1eab6c0b34cdc5",
       "1a1ea6a82789ad90",
       "1a1ea6884dbe29e4",
@@ -243,9 +237,23 @@
       "1a24818b0e56a5e3",
       "1a248125c25fadaa",
       "1a24d7de2499949b",
-      "1a24ab15eb6a46b8"
+      "1a24ab15eb6a46b8",
+      "1a250b40c9ee6be3",
+      "1a250b2f821ab8c1",
+      "1a250b044eb14534",
+      "1a24fb038c0e59aa",
+      "1a24fa8c62788ec9",
+      "1a24fa6401286883",
+      "1a24fa635ddead56",
+      "1a24fa3ae37fb17b",
+      "1a24fa1337ef5eb2",
+      "1a24fa0abccab0d3",
+      "1a250b96ee9d5ee9",
+      "1a251eab248ca3f6",
+      "1a251e8af939be19",
+      "1a251e85c9a0d86a"
     ],
-    "processed_note": "Mazat ID starší 21 dní podle data mailu (datum lze odvodit: int(id,16)>>20 = ms od epochy). 7. 12. smazána vlákna starší 16. 11. (3 ks).",
+    "processed_note": "Mazat ID starší 21 dní podle data mailu (datum lze odvodit: int(id,16)>>20 = ms od epochy). 8. 12. smazána vlákna starší 17. 11. (6 ks).",
     "backlog": [],
     "backlog_note": "Backlog prázdný (20. 11. 2026, 2. dávka na povel Tomáše).",
     "licence_decision": "18. 11. 2026 Tomáš: zpracovávat i GS a JPM reporty včetně PDF příloh (JPM příloha je důležitá).",
@@ -275,18 +283,20 @@
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEMAAAAQDtv_2m2pU_VVEzk9dr5YQAI3jaiFgAAAA==",
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEMAAAAQDtv_2m2pU_VVEzk9dr5YQAI3zLmqgAAAA==",
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI3zLTIAAAAA==",
-      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI3zLTIQAAAA=="
+      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI3zLTIQAAAA==",
+      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEMAAAAQDtv_2m2pU_VVEzk9dr5YQAI4Kt2tgAAAA==",
+      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEMAAAAQDtv_2m2pU_VVEzk9dr5YQAI4Kt2tQAAAA=="
     ],
     "outlook_note": "Hawkeye Terminal (newsletter@hawkeyeterminal.com) potvrzen Tomášem 19. 11. jako zdroj 'mailů z terminálu', zapsáno v config/sources.yaml.",
     "portfolio_mismatch": {
-      "date": "2026-12-01",
-      "text": "T212 poslal 1. 12. upozornění na měsíční výpis (listopad) – výpis je jen v aplikaci, změny pozic nejde ověřit. Trvá i otázka z 21. 11. (activity statement za 20. 11., 'Payment failed' u vkladu kartou) – zeptat se Tomáše, zda se pozice v t212 měnily.",
+      "date": "2026-12-08",
+      "text": "T212 (Tomáš) 7. 12.: 'Deposit successful' (11:45 UTC) a výpis aktivity za 7. 12. (jen v aplikaci) – pravděpodobně proběhly obchody (TKA redukce před výsledky 8. 12.?). Pozice nejde ověřit, zeptat se Tomáše. Trvá i otázka z 1. 12. (měsíční výpis listopad) a 21. 11.",
       "accounts": [
-        "t212_tomas",
-        "t212_michal"
+        "t212_tomas"
       ],
       "previous": {
-        "date": "2026-11-21"
+        "date": "2026-12-01",
+        "text": "T212 měsíční výpis listopad jen v aplikaci; otázka z 21. 11. (Payment failed u vkladu kartou)."
       }
     },
     "needs_pdf": [
@@ -315,10 +325,10 @@
     "needs_pdf_note": "20. 11. 2026: Tomáš nemá PDF k MS Cross-Asset October Recap (4. 11.) ani k plnému SG Commodity Compass (12. 11.) – uzavřeno s extrakty z těla mailu, nevyžadovat."
   },
   "portfolio_tracker": {
-    "last_run": "2026-12-07",
-    "last_window": "2026-12-06 ~06:30 až 2026-12-07 ~06:50 UTC (víkend + pondělní ráno, Xetra ještě zavřená)",
-    "alert": "briefs/alerts/2026-12-07.md",
-    "alert_doc": "https://claude.ai/artifact/BxL83z1ppPkDxwwdtmpF9x",
+    "last_run": "2026-12-08",
+    "last_window": "2026-12-07 ~06:50 až 2026-12-08 ~05:55 UTC",
+    "alert": "briefs/alerts/2026-12-08.md",
+    "alert_doc": "https://claude.ai/artifact/TtzitkZtaJGWKWtY2EPCwZ",
     "onboarded": [
       "GUTS",
       "INTR",
@@ -344,7 +354,7 @@
       "TUI1"
     ],
     "deep_dive": "SOFI v1, TKA v1, AQST v1 (18. 11.), CSG v1 (20. 11.), LIME v1 (24. 11., https://claude.ai/artifact/AZNH3RisbnWTyrLQcEawUq) na povel; NU v1 (26. 11., z fronty, https://claude.ai/artifact/4bd5LE66A6hFaCHC3eRcwU); RHM v1 (29. 11., z fronty, https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx); IOVA v1 (30. 11., z fronty, https://claude.ai/artifact/5Q8Q3PcGBwqier5ZAv2JWP); BABA v1 (1. 12., z fronty, https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe); MC v1 (6. 12., z fronty, https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs)",
-    "last_run_note": "7. 12. (pondělí): alert TKMS + TKCC (výsledky FY 25/26 v 7:00 SEČ). TKMS: tržby 2,697 mld. (+24 %), adj. EBIT 176 mil. / 6,5 %, FCF 304 mil., dividenda 0,70 EUR, backlog 24,6 mld.; výhled 26/27 tržby +2–5 %, marže >7 %, CMD 9.–10. 6. 2027 → 🟡 potvrzen (pozitivní sklon). TKCC: adj. EBITDA 341 mil. (2,8 %), páka 0,4×, FCF 182 mil.; výhled 26/27 EBITDA 330–430 mil. → 🟡 s pozitivním sklonem. Reakce akcií neznámá (běh před otevřením Xetry). Dohledáno: CSG vypadne ze STOXX Europe 600 k 21. 12. (oznámeno 2. 12.) – dossier + kalendář. RHM: Bundestag 9. 12. hlasuje o Arminius (jediný slabý zdroj aktiencheck) – katalyzátor + kalendář [nepotvrzeno]. COIN: BTC odraz na ~47 tis., Needham 143 (Buy), Monness 90 (Sell), 🔴 beze změny. MU: Nvidia NT 10-Q + pauza dodávek AI serverů z Tchaj-wanu do 5 zemí, signál beze změny. TKA read-across (dividenda TKMS), ⚡ redukovat část před 8. 12. platí. Quartr: kromě TKMS/TKCC žádné nové dokumenty; události beze změny. Tier B (pondělí): TNEK bez nových zpráv (cena nedohledána). Biotech, SMSH, LIME (lock-up 7.–9. 12.) bez novinek. Ceny bez nových close (víkend), prices.json beze změny. Kalendář: smazány události 29. 11. Deep dive odložen kvůli alertu; další TKMS (výsledky už venku)."
+    "last_run_note": "8. 12. (úterý): alert MU (Bernstein Outperform → Market Perform, cíl 760, −6,7 % na 678,12; autorizace buybacku podle 10-K 35,16 mld. USD, od 9. 12.), MC (DB Buy → Hold 435, Citi 514), SMSH (−9,6 % na 16,20 ILS bez zprávy), TKCC (JV service center s TK Steel 60/40), LIME (buyback 100 mil. USD v okně lock-upu). Signály všude beze změny. **TKA výsledky FY 25/26 (6:30 SEČ) v době běhu nedostupné (Quartr bez dokumentů do ~05:55 UTC, web neindexován) → NEZPRACOVÁNO, priorita příštího běhu: alert TKA + deep dive v2 (refresh_queue trigger 8. 12.) + rozhodnutí o ⚡.** Krátce: TKMS −4,45 % (81,50) po výsledcích; RHM −2,8 % (778), Arminius 9. 12. spíš posun do 2027; CSG Praha 208 CZK nové minimum; COIN GS konference (CFO), 🔴 beze změny; IOVA SARATOGA DDLPS první pacient; GUTS registr 3 roky; NOVO Wegovy pill DK/SE. NU Investor Day 8. 12. 18:30 UTC → zpracovat 9. 12. T212 vklad + výpis 7. 12. → dotaz na Tomáše v alertu. Ceny close 7. 12. u 12 titulů (pomocný agent). Kalendář: smazány události z 30. 11., doplněny TKCC Q1, RHM Q1, TKMS CMD, NOVO launch, DiversifyEU, Francie 11. 12. Deep dive odložen kvůli alertu."
   },
   "market_brief": {
     "last_run": "2026-12-07T08:00:00Z",
@@ -516,7 +526,7 @@
       "ref": "state/calendar.md"
     }
   ],
-  "notes": "Deep dive fronta podle velikosti pozice od největší po nejmenší (pokyn Tomáše 18. 11. 2026): nejdřív Tomášovy pozice podle váhy z tools/portfolio.py, pak pozice jen u Michala (TUI1, VST, COIN), nakonec nedržené firmy (TNEK). Nové firmy z watchlistu se řadí podle váhy, ne na začátek. Onboarding fronta stejně. Pořadí deep dive po přecenění k 18. 11. beze změny. 19. 11.: Tomáš potvrdil Hawkeye Terminal jako terminál; GS/JPM PDF obsahují doložky o zákazu vkládání do AI bez souhlasu – Tomáš upozorněn (zpracování GS/JPM je jeho rozhodnutí z 18. 11.). 20. 11.: ceny 19. 11. dohledávány přes web s různou kvalitou zdrojů (viz prices.json notes); Research Inbox i onboarding paralelně přes pomocné agenty, výstupy zkontrolovány a sloučeny. 20. 11.: Tomáš nahrál PDF k BCA HTE, BCA G10 FX, MS Oil Manual a SG (Curve & Carry Monitors) – extrakty nahrazeny plnými verzemi vč. grafů. Nové pokyny: řádek „Z grafů“ v extraktech, krok 9b deep dive (co píšou analytici), dotaz na téma v tasks/on-demand.md, seznam needs_pdf. 21. 11.: přecenění k 20. 11. – MC (3,7 %) předběhla TKMS (3,6 %) ve frontě deep dive. Onboarding fronta prázdná. 24. 11.: Tomáš rozhodl – RHM deep dive až po CMD 27. 11. (zůstává první ve frontě, spustit od 28. 11.), mezitím LIME v1 na povel. Lock-up LIME opraven na 7.–9. 12. 2026. 25. 11.: watchlist beze změny (20 firem). Ceny 24. 11. dohledány přes pomocného agenta (web), MU downgrade ověřen ve 4 zdrojích. VST close 23. 11. podle trefis 123,87 (v prices zůstává 124,80, ověřit). TKCC close 23. 11. zřejmě 23,06, ne 22,26. 26. 11.: bez alertu → deep dive NU v1 (RHM čeká na CMD 27. 11. podle pokynu 24. 11.); fronta přeřazena podle vah 25. 11. (NU 5,7 % > IOVA 5,6 %, TKMS 3,6 % > MC 3,6 %). 27. 11.: alert SMSH (Q3, +25 %), signál 🟡 → 🟢; v alertu návrh předřadit SMSH v deep dive frontě – rozhodnutí na Tomášovi (fronta zatím beze změny). RHM CMD 27. 11. proběhne po běhu – zítřejší běh zpracuje cíle a pak deep dive RHM. Ceny TKMS a TUI1 26. 11. nejisté, TKCC close 25. 11. byl 22,08 (ne 21,24). 28. 11.: watchlist beze změny (20 firem). Alert RHM (CMD) + INTR (+16 %), deep dive RHM odložen na příští běh bez alertu. Fronta přeřazena podle vah k 27. 11.: SMSH (2,2 %) předběhl VTS (2,1 %) a NOVO (2,0 %). Pomocný agent upozornil, že část předchozích close v prices.json byla zastaralá (GUTS 0,82 → skutečně ~0,69 k 25. 11., LIME 19,69 = close 23. 11., 25. 11. 18,56; AQST 25. 11. 3,80; VST 25. 11. 121,32) – přepsáno close 27. 11. WebSearch standard měl index jen do ~19. 11., ceny dohledány v režimu extended. 29. 11.: watchlist beze změny (20 firem). Bez alertu (víkend) → deep dive RHM v1. MS vyřadila BABA z China/HK Focus List (rating nezměněn) – v dossieru, ne alert. JPM 2027 FI Outlook čeká na PDF (needs_pdf). 30. 11.: watchlist beze změny (20 firem). Bez alertu → deep dive IOVA v1 z fronty. Inbox jen Hawkeye Week ahead + newslettery. Deep dive IOVA v1 hotov 30. 11. (⚡ ke zvážení redukovat u Tomáše), další ve frontě BABA. 30. 11. (Market Brief): watchlist beze změny (20 firem), brief bez nových signálů; ceny v prices.json beze změny (close 27. 11.). 30. 11. (Weekly): watchlist beze změny (20 firem). TKA ⚡ ke zvážení redukovat (část před 8. 12.) – cena zpět nad spouštěčem ~10,4 EUR; SOFI 🟡 beze změny (redukce se vrací nad ~13,9 USD). Doc https://claude.ai/artifact/2mshXxU9EucBttBt317M9U. 1. 12.: watchlist beze změny (20 firem). Inbox 17 plných extraktů (4 pomocní agenti). Bez alertu (RHM škrty cílů po CMD bez změny ratingů – precedent MC 30. 11.) → deep dive BABA v1 z fronty (⚡ přikoupit jen podmíněně pod ~80 USD), další ve frontě TKMS. Ceny close 30. 11. u 13 titulů (US small caps a MC nedohledány). Opravy close 27. 11.: BABA 89,84, TKCC Xetra 22,46. 2. 12.: watchlist beze změny (20 firem). Alert NOVO (BofA Underperform), deep dive odložen; další TKMS (výsledky 7. 12. – zvážit deep dive až po nich). Ceny 1. 12. jen částečně potvrzené (MU, LIME, INTR, AQST, TKA, TKCC, TUI1, SPYY, CSPX vnitrodenní kotace). 3. 12.: watchlist beze změny (20 firem). Inbox jen Hawkeye 1. 12. (+ Substack řádek). Alert NOVO (FDA Ozempic pill 25 mg) + PFE (LITFULO sNDA), deep dive odložen; TKMS až po výsledcích 7. 12. Ceny close 2. 12. jen u 9 titulů (US kotace nedostupné), MU close 1. 12. opraven na 731,58. 4. 12.: watchlist beze změny (20 firem). Inbox 15 plných extraktů (4 pomocní agenti, všechna PDF OK). Alert MU (GS Buy, +17,6 % od weekly) + COIN (🔴) + VST (🟢, JV 486 MW) + TKA (JPM OW, ⚡ beze změny) + INTR (emise dluhu), deep dive odložen; TKMS až po výsledcích 7. 12. Ceny close 3. 12. jen u 7 titulů (US small caps a část EU nedohledány). 5. 12.: watchlist beze změny (20 firem). Inbox 22 extraktů (4 pomocní agenti; GS vlákno s 5 Kickstarty). Alert GUTS (Nasdaq panel do 9. 3. 2027) + COIN (BTC pod 45 tis.), deep dive odložen. Alpine BoP Monitor do needs_pdf. 6. 12.: watchlist beze změny (20 firem). Inbox 16 extraktů (3 pomocní agenti + slučovací agent). Bez alertu (víkend) → deep dive MC v1 z fronty (TKMS až po výsledcích 7. 12.). 7. 12.: watchlist beze změny (20 firem). Inbox jen 2 newslettery (řádky v logu). Alert TKMS + TKCC (výsledky FY 25/26), deep dive odložen; TKMS první ve frontě, výsledky už venku. CSG vyřazení ze STOXX 600 k 21. 12. dohledáno pozdě (oznámeno 2. 12.). 7. 12. (Weekly): watchlist beze změny (20 firem). Týdenní souhrn bez nových ⚡; BABA 85,38 těsně pod hranicí Buy z deep dive (≤85,9 USD), ale ⚡ přikoupit zůstává podmíněné pod ~80 USD. Fronta deep dive beze změny (další TKMS).",
+  "notes": "Deep dive fronta podle velikosti pozice od největší po nejmenší (pokyn Tomáše 18. 11. 2026): nejdřív Tomášovy pozice podle váhy z tools/portfolio.py, pak pozice jen u Michala (TUI1, VST, COIN), nakonec nedržené firmy (TNEK). Nové firmy z watchlistu se řadí podle váhy, ne na začátek. Onboarding fronta stejně. Pořadí deep dive po přecenění k 18. 11. beze změny. 19. 11.: Tomáš potvrdil Hawkeye Terminal jako terminál; GS/JPM PDF obsahují doložky o zákazu vkládání do AI bez souhlasu – Tomáš upozorněn (zpracování GS/JPM je jeho rozhodnutí z 18. 11.). 20. 11.: ceny 19. 11. dohledávány přes web s různou kvalitou zdrojů (viz prices.json notes); Research Inbox i onboarding paralelně přes pomocné agenty, výstupy zkontrolovány a sloučeny. 20. 11.: Tomáš nahrál PDF k BCA HTE, BCA G10 FX, MS Oil Manual a SG (Curve & Carry Monitors) – extrakty nahrazeny plnými verzemi vč. grafů. Nové pokyny: řádek „Z grafů“ v extraktech, krok 9b deep dive (co píšou analytici), dotaz na téma v tasks/on-demand.md, seznam needs_pdf. 21. 11.: přecenění k 20. 11. – MC (3,7 %) předběhla TKMS (3,6 %) ve frontě deep dive. Onboarding fronta prázdná. 24. 11.: Tomáš rozhodl – RHM deep dive až po CMD 27. 11. (zůstává první ve frontě, spustit od 28. 11.), mezitím LIME v1 na povel. Lock-up LIME opraven na 7.–9. 12. 2026. 25. 11.: watchlist beze změny (20 firem). Ceny 24. 11. dohledány přes pomocného agenta (web), MU downgrade ověřen ve 4 zdrojích. VST close 23. 11. podle trefis 123,87 (v prices zůstává 124,80, ověřit). TKCC close 23. 11. zřejmě 23,06, ne 22,26. 26. 11.: bez alertu → deep dive NU v1 (RHM čeká na CMD 27. 11. podle pokynu 24. 11.); fronta přeřazena podle vah 25. 11. (NU 5,7 % > IOVA 5,6 %, TKMS 3,6 % > MC 3,6 %). 27. 11.: alert SMSH (Q3, +25 %), signál 🟡 → 🟢; v alertu návrh předřadit SMSH v deep dive frontě – rozhodnutí na Tomášovi (fronta zatím beze změny). RHM CMD 27. 11. proběhne po běhu – zítřejší běh zpracuje cíle a pak deep dive RHM. Ceny TKMS a TUI1 26. 11. nejisté, TKCC close 25. 11. byl 22,08 (ne 21,24). 28. 11.: watchlist beze změny (20 firem). Alert RHM (CMD) + INTR (+16 %), deep dive RHM odložen na příští běh bez alertu. Fronta přeřazena podle vah k 27. 11.: SMSH (2,2 %) předběhl VTS (2,1 %) a NOVO (2,0 %). Pomocný agent upozornil, že část předchozích close v prices.json byla zastaralá (GUTS 0,82 → skutečně ~0,69 k 25. 11., LIME 19,69 = close 23. 11., 25. 11. 18,56; AQST 25. 11. 3,80; VST 25. 11. 121,32) – přepsáno close 27. 11. WebSearch standard měl index jen do ~19. 11., ceny dohledány v režimu extended. 29. 11.: watchlist beze změny (20 firem). Bez alertu (víkend) → deep dive RHM v1. MS vyřadila BABA z China/HK Focus List (rating nezměněn) – v dossieru, ne alert. JPM 2027 FI Outlook čeká na PDF (needs_pdf). 30. 11.: watchlist beze změny (20 firem). Bez alertu → deep dive IOVA v1 z fronty. Inbox jen Hawkeye Week ahead + newslettery. Deep dive IOVA v1 hotov 30. 11. (⚡ ke zvážení redukovat u Tomáše), další ve frontě BABA. 30. 11. (Market Brief): watchlist beze změny (20 firem), brief bez nových signálů; ceny v prices.json beze změny (close 27. 11.). 30. 11. (Weekly): watchlist beze změny (20 firem). TKA ⚡ ke zvážení redukovat (část před 8. 12.) – cena zpět nad spouštěčem ~10,4 EUR; SOFI 🟡 beze změny (redukce se vrací nad ~13,9 USD). Doc https://claude.ai/artifact/2mshXxU9EucBttBt317M9U. 1. 12.: watchlist beze změny (20 firem). Inbox 17 plných extraktů (4 pomocní agenti). Bez alertu (RHM škrty cílů po CMD bez změny ratingů – precedent MC 30. 11.) → deep dive BABA v1 z fronty (⚡ přikoupit jen podmíněně pod ~80 USD), další ve frontě TKMS. Ceny close 30. 11. u 13 titulů (US small caps a MC nedohledány). Opravy close 27. 11.: BABA 89,84, TKCC Xetra 22,46. 2. 12.: watchlist beze změny (20 firem). Alert NOVO (BofA Underperform), deep dive odložen; další TKMS (výsledky 7. 12. – zvážit deep dive až po nich). Ceny 1. 12. jen částečně potvrzené (MU, LIME, INTR, AQST, TKA, TKCC, TUI1, SPYY, CSPX vnitrodenní kotace). 3. 12.: watchlist beze změny (20 firem). Inbox jen Hawkeye 1. 12. (+ Substack řádek). Alert NOVO (FDA Ozempic pill 25 mg) + PFE (LITFULO sNDA), deep dive odložen; TKMS až po výsledcích 7. 12. Ceny close 2. 12. jen u 9 titulů (US kotace nedostupné), MU close 1. 12. opraven na 731,58. 4. 12.: watchlist beze změny (20 firem). Inbox 15 plných extraktů (4 pomocní agenti, všechna PDF OK). Alert MU (GS Buy, +17,6 % od weekly) + COIN (🔴) + VST (🟢, JV 486 MW) + TKA (JPM OW, ⚡ beze změny) + INTR (emise dluhu), deep dive odložen; TKMS až po výsledcích 7. 12. Ceny close 3. 12. jen u 7 titulů (US small caps a část EU nedohledány). 5. 12.: watchlist beze změny (20 firem). Inbox 22 extraktů (4 pomocní agenti; GS vlákno s 5 Kickstarty). Alert GUTS (Nasdaq panel do 9. 3. 2027) + COIN (BTC pod 45 tis.), deep dive odložen. Alpine BoP Monitor do needs_pdf. 6. 12.: watchlist beze změny (20 firem). Inbox 16 extraktů (3 pomocní agenti + slučovací agent). Bez alertu (víkend) → deep dive MC v1 z fronty (TKMS až po výsledcích 7. 12.). 7. 12.: watchlist beze změny (20 firem). Inbox jen 2 newslettery (řádky v logu). Alert TKMS + TKCC (výsledky FY 25/26), deep dive odložen; TKMS první ve frontě, výsledky už venku. CSG vyřazení ze STOXX 600 k 21. 12. dohledáno pozdě (oznámeno 2. 12.). 7. 12. (Weekly): watchlist beze změny (20 firem). Týdenní souhrn bez nových ⚡; BABA 85,38 těsně pod hranicí Buy z deep dive (≤85,9 USD), ale ⚡ přikoupit zůstává podmíněné pod ~80 USD. Fronta deep dive beze změny (další TKMS). 8. 12.: watchlist beze změny (20 firem). Inbox 10 plných extraktů (3 pomocní agenti, všechna PDF OK). Alert MU (Bernstein) + MC (DB) + SMSH (−9,6 %) + TKCC (JV) + LIME (buyback), deep dive odložen. TKA výsledky vyšly v 6:30 SEČ, ale v době běhu nebyly dostupné – zpracovat jako první v příštím běhu (alert + refresh deep dive TKA). Možná změna pozic v t212_tomas 7. 12. (vklad + výpis) – čeká na Tomáše.",
   "refresh_queue": [
     {
       "ticker": "CSG",

@@ -120,6 +120,7 @@ FY2026 tržby z produktů **410–420 mil. USD (potvrzeno)**, tedy implikovaný 
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 8. 12. 2026 | První pacient s DDLPS (dediferencovaný liposarkom) v registrační studii SARATOGA (MSKCC): Fast Track, ~40 pacientů na indikaci, s FDA domluvená možná cesta k zrychlenému schválení; pilot ORR 55,6 % (5/9) [Fakt]. Pipeline, bez vlivu na krátkodobou tezi; signál beze změny | [GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/07/3416199/0/en/first-patient-with-dedifferentiated-liposarcoma-ddlps-treated-in-saratoga-registrational-trial-of-lifileucel.html) |
 | 19. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 24. 11. 2026 | Mizuho snížila na Neutral (z Outperform), cíl 11 → 7 USD; podle MarketBeat akcie 23. 11. −4,4 % (close nedohledán, nepotvrzeno druhým zdrojem). Signál 🟡 beze změny | briefs/alerts/2026-11-24.md, [rallies.ai](https://rallies.ai/news/iovance-biotherapeutics-cut-to-neutral-from-outperform-at-mizuho-target-price-lowered-to-7-from-11-6c54a466bec5c15a) |
 | 25. 11. 2026 | 24. 11. Pomerantz ohlásil prošetřování možných nároků investorů kvůli update z 29. 10. (akcie tehdy −35 %). Rutinní krok advokátních kanceláří, bez nových dat. [Fakt/Názor] | [GlobeNewswire](https://www.globenewswire.com/news-release/2026/11/24/3409792/1087/en/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-iovance-biotherapeutics-inc-iova.html) |

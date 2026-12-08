@@ -130,6 +130,7 @@ Novo je vedle Eli Lilly jedním ze dvou globálních lídrů GLP-1 léčby diabe
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 8. 12. 2026 | Wegovy v tabletě se uvede v Dánsku 21. 12. a ve Švédsku 24. 12. [Fakt]. Drobnost, signál beze změny | [fxmag](https://fxmag.com/stocks/novo-nordisk-shares-fall-an-important-test-is-coming-breakthrough-announcement-of-the-giant-ozempic-and-wegovy) |
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 20. 11. 2026 | Novinky od 18. 11.: close 19. 11. 265,15 DKK (−2,32 %). Dánsko odškodnilo 31 pacientů s podezřením na poškození zraku (19. 11.), AI partnerství s nference (18. 11.). Bez dopadu na tezi | [MarketScreener](https://www.marketscreener.com/quote/stock/NOVO-NORDISK-A-S-1412980/) |
 | 2. 12. 2026 | **BofA Underperform, cíl 350 → 285 DKK** (1. 12.) a Scotiabank Sector Outperform na ADR (30. 11.) – rozpor bank. Close 1. 12. 284,40 DKK (+1,48 %), od onboardingu (265,15) +7 %. 1. 12. propouštění v produktové strategii v Dánsku (Bloomberg) a partnerství s Noom pro Wegovy. FDA k CagriSema ani Ozempic pill 25 mg zatím nerozhodla. Signál 🟡 beze změny, **alert 2. 12.** (změna doporučení velké banky u držené firmy) | [Investing.com](https://ca.investing.com/news/stock-market-news/bofa-cuts-novo-nordisk-stock-on-low-visibility-4988402), [NPinvestor](https://npinvestor.dk/nyheder/vestas-og-gn-store-nord-trak-c25-op-tirsdag/), [finanznachrichten](https://www.finanznachrichten.de/nachrichten-aktien/novo-nordisk-a-s.htm) |
