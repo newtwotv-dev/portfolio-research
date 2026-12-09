@@ -1,6 +1,6 @@
 # tk accelis (TKCC) – dossier
 
-_Poslední aktualizace: 7. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [tk accelis (id 25241)](https://web.quartr.com/m/companies/25241) · IR: [investors.tkaccelis.com](https://www.investors.tkaccelis.com/)_
+_Poslední aktualizace: 9. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [tk accelis (id 25241)](https://web.quartr.com/m/companies/25241) · IR: [investors.tkaccelis.com](https://www.investors.tkaccelis.com/)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -121,6 +121,7 @@ Samostatné výsledky zatím nejsou, první vyjdou 7. 12. 2026 (předběžné FY
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 9. 12. 2026 | 8. 12. cca **23,38 EUR (−5,3 %**, L&S/onvista, Xetra close nedohledán) spolu s mateřskou TKA (−10,9 % po výhledu 26/27). TKA výhled pro Materials Services (= tk accelis) na 26/27: tržby +6–9 %, adj. EBIT 180–280 mil. EUR (FY 25/26: 230 mil.) [Fakt]. Deutsche Bank 8. 12. potvrdila Buy, cíl 39 EUR. Signál beze změny | [Quartr TKA](https://web.quartr.com/m/sources/s325611266297532749463), prices.json |
 | 8. 12. 2026 | **JV s thyssenkrupp Steel Europe:** evropská divize service center (zpracování oceli a hliníku) přejde do JV, kde TKCC drží 60 % a Steel Europe 40 %; uzavření během FY 26/27, ve společném prohlášení zazněla 1H (CEO Henne na tiskovce k výsledkům) [Fakt]. Akcie 7. 12. Tradegate 24,75 EUR (+1,0 %, 5 dní +9 %). Podrobnosti (ocenění, vklad, dopad na EBITDA) zatím nejsou. Signál 🟡 s pozitivním sklonem beze změny; sledovat, co k tomu řekne TKA 8. 12. [Názor] | [MarketScreener/Reuters](https://de.marketscreener.com/boerse-nachrichten/thyssenkrupp-werkstofftochter-accelis-legt-zu-ce7851d3d889f122) |
 | 21. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 7. 12. 2026 | **Předběžné výsledky FY 25/26 (ráno 7. 12.):** tržby 12,3 mld. (+7,8 %), adj. EBITDA 341 mil. (2,8 %), FCF 182 mil., páka 0,4×, čistý výsledek −2 mil. **Výhled 26/27: tržby +6–9 %, EBITDA 330–430 mil.**; střednědobé cíle potvrzeny. Signál 🟡 s pozitivním sklonem (2 ze 3 bodů Potvrdí). Reakce akcie v době běhu neznámá. Alert 7. 12. | [Quartr release](https://web.quartr.com/m/documents/4968671), [Quartr slides](https://web.quartr.com/m/documents/4968674) |

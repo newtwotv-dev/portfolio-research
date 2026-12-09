@@ -11,6 +11,7 @@ _Žhavá témata týdne do 6. 12. 2026: #ai-capex, #semis-cycle, #fed/#us-rates,
 ### 🔥 #fed / #us-rates: Fed a americké sazby
 Dotčené: SOFI, IBKR, VTS a nepřímo všechny růstové tituly.
 - **Výhled (Market Brief 7. 12. 2026):** NFP listopad −6 tis. (revize −78 tis.), nezaměstnanost 4,0 %, ISM nad odhady; hike 9. 12. v cenách na 93–97 %, swapy po NFP min. 2 další hiky v 2027 (předtím ~4). Rozpor v cestě: SG + JPM leden, MS/GS březen, Gavekal/Alpine 0–1. 10Y krátce nad 5,05 % (5,08 % 2. 12.), close 4. 12. 5,01 %. Rozhodne dot plot 9. 12. (≤2 tečky = úleva pro SOFI, NU, biotech; 3+ = 10Y nad 5,1 %) a CPI 10. 12. (konsenzus 3,7 % r/r, jádro 0,2 % m/m / 2,9 %). Očekávání: dot plot nejvýš 2 hiky v 2027, 10Y 4,85–5,15 %.
+- 9. 12. 2026 (Inbox, reporty 7.–8. 12.): Před FOMC se rozchází i uvnitř domů. Alpine Zhao (7. 12.): ještě 2 hiky, pak pauza a škrty (analogie 2018). JPM GEO (24. 11., call poprvé 23. 11.): 3 hiky na 4,50–4,75 %, 30% riziko stresové události. Kaletsky (8. 12.): spořádaná rotace 60 % / bear 40 %, po holubičím FOMC 80/20, po jestřábím 20/80. Hawkeye: konsenzus FOMC 4,25 %. (Alpine, JPM, Gavekal) (**SOFI**, **IBKR**, **VTS**, **NU**)
 - 8. 12. 2026 (Inbox, report 7. 12.): SG Kabra: house view +50 bp na 4,5 %, poslední hike březen 2027, 10Y 4,25 % konec 2027. Semafor 10Y: 4 % zelená, 5 % oranžová, 6 % červená (kreditní události). Načasování se liší od SG Groen (prosinec + leden) (SG)
 - 8. 12. 2026 (Inbox, report 7. 12.): SG TA: 10Y UST v pásmu 4,81–5,18 % bez směru, prolomení 5,18 % otevře 5,25 / 5,36 %. Bund u 200-DMA 3,16 % (SG)
 - 8. 12. 2026 (Inbox, report 7. 12.): Wilson: finanční podmínky (sazby, dolar, spready) udělaly práci za Fed, forwardová inflační očekávání klesají. Čeká umírněný FOMC a vrchol jestřábosti, na poklesu kolem tiskovky by nakupoval. (MS)
@@ -78,6 +79,7 @@ Dotčené: SOFI, IBKR, VTS a nepřímo všechny růstové tituly.
 - 18. 11. 2026: GS (13. a 16. 11.): poslední hike v prosinci 2026, škrty koncem 2027 (2,50 % vs. trh 3,20 %), Bund 3,1 %. Eurozóna HDP 2027 snížen na 0,9 % (GS 10. 11.).
 
 ### 🔥 #inflation: Inflace (US/EU)
+- 9. 12. 2026 (Inbox, reporty 7.–8. 12.): **Rozpor uvnitř Gavekalu:** C. Gave (8. 12.) podle monetárního modelu čeká 2 roky zrychlující US inflaci a pozdní Fed (jako 1978), Kaletsky připisuje inflaci nabídkovým šokům. MS Anzoategui (7. 12.): dlouhodobá očekávání ukotvená, roční se normalizují (NY Fed 1R 3,49 % z 3,91 %). JPM GEO: AI zatím inflaci zvyšuje (tech CPI cca 5 %), Alpine Zhao naopak čeká dezinflaci z produktivity. CPI listopad 10. 12. (konsenzus jádro 0,2 % m/m). (Gavekal, MS, JPM, Alpine)
 - 8. 12. 2026 (Inbox, report 7. 12.): SG: HICP eurozóny listopad 3,7 %, jádro 2,4 % (konsenzus 2,6 %), služby 3,1 %. Vrchol 4,3 % v lednu 2027, konec 2027 cca 2,5 %, jádro 2,7–2,8 % (SG)
 - 8. 12. 2026 (Inbox, report 7. 12.): 10Y breakeven (upravený o spread CPI–PCE) cca 1,85–1,9 %, pod 2% hranicí „looser Fed“. Táhne ho hlavně pokles ropy (WTI r/r z cca +70 % na cca +35–40 %). Švédský CPIF 1,9 % (z 1,1 %), bez energií 0,2 %. (Gavekal)
 - 6. 12. 2026 (Inbox): GS Rates (4. 12.): US breakeveny spadly kvůli energiím a AI výprodeji, GS je považuje za levné (hlavně 2Y). Jádrová inflace eurozóny za listopad překvapila dolů
@@ -133,6 +135,7 @@ Dotčené: SOFI, IBKR, VTS a nepřímo všechny růstové tituly.
 ### 🔥 #france-fiscal: Francouzský dluh a volby 2027
 Dotčené: celé EU akcie, EUR/CZK, MC (francouzský titul).
 - **Výhled (Market Brief 7. 12. 2026):** HICP 3,7 % / jádro 2,4 % pod konsenzem → hike 17. 12. na 2,75 % zůstává favoritem, roste šance, že je poslední (Gavekal, MS rizika) vs. březen (GS, JPM). Holubičí prognózy oslabí EUR (MS). BoE 17. 12., BoJ 18. 12.
+- 9. 12. 2026 (Inbox, JPM GEO 24. 11.): ke stabilizaci dluhu potřebuje Francie konsolidaci 5,4 p. b. HDP (po US cca 7 p. b. nejvíc v DM), deficit DM nejvyšší mimo recesi od 2. sv. války, úroky cca 2,5 % HDP. (JPM) (**MC**)
 - 8. 12. 2026 (Inbox, report 7. 12.): SG: vláda pravděpodobně použije čl. 49.3 (první hlasování o nedůvěře možné 11. 12.), RN naznačuje zdržení. SG opouští centrální scénář ordonancí (čl. 47.3, deficit > 5,3 %). Ifop: Le Penová 34 %, Lisnard 22 %, Mélenchon 20 %, 2. kolo 47:53 (jiný průzkum 50:50). Prognóza deficitu 2027 −5,5 %, dluh 122,3 % HDP. SG TA: OAT–Bund na 124 bp, pod tím 120 / 113 bp (**MC**) (SG)
 - 6. 12. 2026 (Inbox): GS Rates (4. 12.): 10Y OAT 4,86 → 4,57 % za 2 týdny (spread cca 153 → cca 132 bp). Zhruba třetinu zúžení vysvětluje celoevropský risk, zbytek je podle GS zranitelný: změny RN jsou malé, Lisnard roste, ale střed zaostává za Mélenchonem a ve 2. kole prohrává s Le Penovou. Cíl 100 bp do konce 2027, takticky oboustranně. Španělsko (PP + Vox): Bonos–Bund 45 bp (**MC**)
 - 6. 12. 2026 (Inbox): MS G10 FX (4. 12.): riziková prémie EUR poroste před prezidentskými volbami, EUR hlavní funding měna 2027
@@ -240,6 +243,7 @@ Dotčené: NU, INTR (BRL), SMSH (ILS), TNEK (KRW), celé portfolio přes USD/CZK
 ### 🔥 #ai-capex: AI investiční cyklus
 Dotčené: MU, VST, BABA.
 - **Výhled (Market Brief 7. 12. 2026):** obavy se přesunuly od capexu k důvěře: OpenAI ~20 % pod cílem tržeb (WSJ), Nvidia NT 10-Q (slabiny kontrol, vyšetřování CEO, nová lhůta 9. 12.), SOX 4. 12. −6,4 %. DOJ o víkendu: bez důkazů trestného činu. Debata o 2028 (GS EPS +11 %, JPM plató capexu). Testy: 10-Q Nvidie a Broadcom 9. 12., Oracle ~14. 12., Anthropic do NDX 21. 12. Další odklad = z AI se stane kreditní téma (Oracle, CoreWeave) (**MU**, **VST**, **BABA**, **TNEK**).
+- 9. 12. 2026 (Inbox, reporty 7.–8. 12.): JPM GEO: capex hyperscalerů 2027 +87 % na cca 1,7 bil. USD, 2028 jen +19 % (zpomalení dopadne hlavně na Asii). Alpine Zhao: AI capex je přes polovinu přírůstku HDP US. Hawkeye (7. 12.): BI snížil capex neocloudů do 2030 z 1,27 bil. na 755 mld. USD, SNDK −11,3 %, NVDA −5,7 %. MS: GovCon jako beneficient odprodeje AI. (JPM, Alpine, Hawkeye, MS) (**MU**, **VST**, **TNEK**)
 - 8. 12. 2026 (Inbox, report 7. 12.): SG: AI capex 2027 +66 % na 1,5 bil. USD, 20–30 % růstu capexu nutno financovat dluhem nebo akciemi, inflexe FCF hyperscalerů ve 2H27. Cloud backlog AMZN, MSFT, GOOGL, ORCL 2,5 bil. USD, z toho cca 40 % na dvou frontier AI laboratořích = hlavní systémové riziko. Midterms posunuly cca 27 GW pipeline DC (14 %) do restriktivních států (SG, podle Bernsteinu)
 - 8. 12. 2026 (Inbox, report 7. 12.): MS capex hyperscalerů + neocloudů 2027 1,64 bil. USD (+73 %, 8 % nad konsenzem), 2028 +7 %. Riziko „kdo zaplatí 2028“: 43 % CIO posouvá nákupy serverů do 2026, přes 70 % čeká do konce 2028 stagnaci nebo pokles rozpočtů na hardware. (MS)
 - 8. 12. 2026 (Inbox, report 7. 12.): GS: AI optimismus slábne od léta. Nejvyšší beta k AI mají Kospi, SMH a US Tech. Cally na ně jsou nápad na AI rebound. (GS)
@@ -360,6 +364,7 @@ Dotčené: VST, TNEK (elektrifikace, výroba a přenos).
 ### 🔥 #eu-defense / #nato-spending / #ukraine: Evropská obrana
 Dotčené: CSG, RHM, TKMS, SMSH, TKA.
 - **Výhled (Market Brief 7. 12. 2026):** evropská obrana za týden ~+7 % (MS), RHM 4. 12. +4,6 % (zakázka Bundeswehru na 30mm munici), MS RHM OW PT 1 100 EUR, GS Defence OW (Growth > Value). Obrana 26 % Tomáše nad limitem 25 %. Testy: TKMS výsledky 7. 12., EU summit 17.–18. 12. (úvěr Ukrajině 45 mld. EUR) (**RHM**, **CSG**, **TKMS**, **SMSH**).
+- 9. 12. 2026 (Inbox, report 8. 12.): MS Parrish (US): obranný rozpočet FY27 spíš 1,0–1,1 bil. USD místo navržených 1,5 bil.; z rekonciliace 350 mld. nejvíc drony/autonomie a C-UAS (103 mld.) a munice (47 mld.). Priorita C-UAS a munice sedí na SMSH a CSG. (MS) (**SMSH**, **CSG**, **RHM**)
 - 6. 12. 2026 (Inbox): MS Riggio (citováno v MS sales 4. 12.): **RHM OW, PT 1 100 EUR**, de-rating −40 % YTD vs. EPS −18 %, milníky CMD, Arminius, plnění. Evropská obrana za týden cca +7 %, HF v Evropě přidávaly longy v A&D (**RHM**, **CSG**, **TKMS**, **SMSH**).
 - 6. 12. 2026 (Inbox): MS Data Pack (4. 12.): slabost obranných a DC titulů v US podle MS zlepšila vstupní body v Industrials (OW) (**RHM**, **CSG**).
 - 6. 12. 2026 (Inbox): Alpine Macro Alamariu (4. 12.): Turecko hostilo červencový summit NATO a souhlasilo, že povede černomořskou námořní misi v případných poválečných zárukách pro Ukrajinu. Zároveň kupuje ruskou energii (výjimka z Grahamova zákona v říjnu). Ocasní riziko střetu Turecko–Řecko uvnitř NATO (**RHM**, **CSG**, **TKMS**, **SMSH** okrajově).
@@ -386,6 +391,7 @@ Dotčené: CSG, RHM, TKMS, SMSH, TKA.
 
 ### 🔥 #israel: Izrael
 Dotčené: SMSH.
+- 9. 12. 2026 (Inbox): JPM GEO: Izrael HDP 6,0 % v 2026 i 2027, CPI cca 1,9 %, BoI 3,25 % hold. Hawkeye (7. 12.): guvernér Yaron varuje kvůli sankcím, rýsuje se vláda bez Netanjahua. (JPM, Hawkeye) (**SMSH**)
 - 6. 12. 2026 (Inbox): GS FX (4. 12.): USD/ILS 3,26 (20. 11.: 3,33), 12M cíl 3,35 a výnos ILS vůči USD −5,4 %. Short ILS v tomto čísle nezopakován (**SMSH**)
 - 6. 12. 2026 (Inbox): Alpine Macro Alamariu (4. 12.): Izrael a SAE tvoří volný blok (s Řeckem a Kyprem) proti Mekkskému paktu Turecko–Saúdská Arábie–Pákistán. Netanjahu tlačí na nové údery na Írán, Trump chce počkat na vládu s jasným mandátem. Další izraelská vláda bude podle Alpine vůči Teheránu jestřábí, ať ji povede kdokoli. Roste riziko incidentu Izrael–Turecko v Sýrii. Obnova a zbrojení v Zálivu (škody cca 200 mld. USD) znamenají roky zakázek pro protivzdušnou obranu (**SMSH**).
 - 5. 12. 2026 (Inbox): MS Liwag (4. 12.): Elbit Systems (nejbližší kotovaný izraelský obranný peer) EW, 734,52 → PT 840 USD (+14 %), YTD +27,1 %, P/E CY26/27 42,5 / 35,8×, EV/EBITDA CY27 24,5×. Izraelská obrana je oceněná výrazně nad US primes (P/E CY27 21,5×) [Odhad]. Užitečné jako valuační kotva pro SMSH. (**SMSH**)
@@ -402,6 +408,7 @@ Dotčené: SMSH.
 
 ### 🔥 #korea: Korea
 Dotčené: TNEK.
+- 9. 12. 2026 (Inbox, reporty 8. 12.): MS: USTR navrhuje clo pro Koreu do 15 % (záložně 25 %), slyšení v lednu. JPM GEO: fiskální impulz Koreje 2027 +1,7 p. b. HDP, BoK na 3,75 %. (MS, JPM) (**TNEK**)
 - 8. 12. 2026 (Inbox, report 7. 12.): GS OW Korea, KOSPI cally jako nápad na AI rebound (nejvyšší beta k AI). (GS)
 - 6. 12. 2026 (Inbox): GS EM (4. 12.): Korea +8 % za týden, zahraniční nákupy +3,9 mld. USD, KOSPI 5 242 → 7 500, EPS 2027 +38 %. MS sales: KOSPI 200 v pátek −5,3 % (AI výprodej) (**TNEK**).
 - 6. 12. 2026 (Inbox): GS FX (4. 12.): USD/KRW 1 321, 12M cíl 1 280 beze změny, 12M výnos KRW +1,7 % (z +3,2) (**TNEK**)
@@ -478,6 +485,7 @@ Dotčené: nepřímo všechny (financování, spready); IBKR, SOFI.
 
 ### 🔥 #latam: Latinská Amerika (Brazílie, Mexiko)
 Dotčené: NU, INTR.
+- 9. 12. 2026 (Inbox, JPM GEO 24. 11.): Brazílie HDP 2027 0,6 %, CPI 5,5 %, **Selic 13,75 % až do června 2028** (nejjestřábější spolu s MS). Proti tomu Nu na Investor Day (8. 12.) cílí ROE > 40 % přes cyklus (2031). (JPM) (**NU**, **INTR**)
 - 8. 12. 2026 (Inbox, report 7. 12.): Bovespa / MSCI Brazil s nejvyšším bullish positioningem v opcích (82–83. percentil), riziko přeplněnosti. (GS)
 - 6. 12. 2026 (Inbox): GS EM (4. 12.): **Brazílie −6 % za týden**, revize EPS 2027 cca +4 % vs. Mexiko cca +10 %, GS preferuje Mexiko. IBOV 170 703 → 180 000 (+5 %), MW. EM fondy jsou v Brazílii nejvíc nadvážené (**NU**, **INTR**).
 - 6. 12. 2026 (Inbox): MS Data Pack (4. 12.): USD/BRL 5,55 → 5,25 ve 4Q27 (výnos BRL +13,7 %). **Rozpor** s GS (MW) a JPM (Brazílie ↓ N) (**NU**, **INTR**).
@@ -502,6 +510,7 @@ Dotčené: NU, INTR.
 ### 🔥 #btc / #crypto-regulation: Bitcoin a regulace krypta
 Dotčené: COIN.
 - **Výhled (Market Brief 7. 12. 2026):** šok z postkvantové kryptografie (NSA 2. 12., 9 tech CEO 3. 12.): BTC týden −19 % pod realized price (pátek ~48,5 tis., víkend ~42 tis., 7. 12. ráno ~46,6 tis.), COIN −15 %. Rozpor Gavekal Gave (institucionální zájem mrtvý) vs. JPM (krytí shortů CTA) a MS Stratmann (riziko nahoru). Očekávání: BTC pod 60 tis. USD, COIN 🔴 trvá; COIN CFO na GS 7. 12. a Nasdaq 9. 12. (**COIN**).
+- 9. 12. 2026 (Inbox): Hawkeye (7. 12.): **COIN +7,9 %** (nejlepší v S&P 500) po prodloužení licence v Lucembursku a podpoře iniciativy za bezpečnost bitcoinu. BTC 8. 12. cca 47,5 tis. USD. (Hawkeye) (**COIN**)
 - 8. 12. 2026 (Inbox, report 7. 12.): krypto a banky padají jako aktiva vnímaná jako zranitelná vůči kyberútokům schopné AI (lámání šifrování). (Gavekal) (**COIN**)
 - 6. 12. 2026 (Inbox): GS (4. 12.): Bitcoin −39 % YTD, nejhorší aktivum. **COIN** −15 % za týden (3M −49 %), fwd P/E 67× (**COIN**).
 - 6. 12. 2026 (Inbox): MS sales (4. 12.): Bitcoin −10 % za týden. Stratmann (známé z 30. 11.): cca −50 % od vrcholu, riziko vychýlené nahoru, bez vyhlášení dna (**COIN**).
@@ -548,6 +557,8 @@ Dotčené: IOVA, AQST, GUTS.
 ### 🔥 #china / #us-china: Čína a vztahy US–Čína
 Dotčené: BABA, MC.
 - **Výhled (Market Brief 7. 12. 2026):** HS Tech −4,6 % za týden, CEWC podle GS/MS bez velkého stimulu (HDP ~4,5 %), BCA A-shares OW → N, MS L. Wang „trh na dně, odraz do ledna“. Southbound dál kupuje BABA (+92 mil. USD), Qwen4 vydán. Testy: obchodní bilance 8. 12., CPI/PPI 9. 12., CEWC, Lutnick 17. 12., konec příměří 10. 1. (**BABA**, **MC**).
+- 9. 12. 2026 (Inbox, report 8. 12.): MS L. Wang: G20 jen stabilizátor sentimentu, EW Čína, A-shares > offshore, **Internet UW, u Alibaby opatrnost** (přístup ke computu, monetizace), odraz možná od 2Q27. (MS) (**BABA**)
+- 9. 12. 2026 (Inbox, report 8. 12.): MS G20 preview: Trump–Si 14.–15. 12. (Florida), základ prodloužení příměří z Busanu (platí do 10. 1.), Section 301 do 20 % = rovnováha, 40 % = odveta. Hlavní riziko NDAA (MATCH Act) a pravidlo BIS s licenčním termínem 17. 2. 2027; při omezení všech DUV výrazný škrt čínských WFE 2027 a odveta vzácnými zeminami. Hawkeye (7. 12.): vyšetřování vývozu AI serverů do Číny (SMCI −5,9 %). (MS, Hawkeye) (**BABA**, **MU**, **TNEK**)
 - 8. 12. 2026 (Inbox, report 7. 12.): SG: EK 9. 12. představí DiversifyEU (diverzifikace od Číny, ReadyEU), čeká měkčí verzi s pobídkami. Peking hrozí odvetou, plná obchodní válka EU–Čína je chvost (**MC**, **BABA**, **TKA**). US pravidlo Commerce od 19. 11. zavírá offshore přístup Číny k US computu (Oracle zrušil cca 7mld. kontrakt s Tencentem) (SG)
 - 8. 12. 2026 (Inbox, report 7. 12.): GS: zrychlení zisků 2027 jen v China H a Indii, implikovaná vola HSCEI a China large-cap historicky nízká (cca 15.–20. percentil). HSCEI cally vůči Taiwanu levné. (GS)
 - 8. 12. 2026 (Inbox, report 7. 12.): Zhang: PBoC v 2027 sníží sazby zhruba o 10 bp. NIM bank je od pol. 2025 stabilní na cca 1,4 %, LPR stojí přes 18 měsíců (1Y 3,0 %, 5Y 3,5 %), úvěry rostou < 5 %. Škrt bude signál, ne game-changer. (Gavekal Dragonomics) (**BABA**)
@@ -614,6 +625,7 @@ Dotčené: LIME, TUI1, MC.
 ### 🔥 #oil / #natgas: Ropa a plyn
 Dotčené: VTS, VST, TUI1 (náklady na palivo).
 - **Výhled (Market Brief 7. 12. 2026):** Brent −4 % na 91,6 USD i přes incidenty v Hormuzu (dron kladoucí miny, zásah LNG tankeru, raketa na Rijád); HF longy skoro zavřené (SG). Alpine Alamariu nově medvědí (60. léta po otevření Hormuzu), JPM 66 USD konec 2027, MS 75 ve 4Q27, GS 80; proti MS Oil Tracker (trvalá prémie, SPR na minimu od 1984). Asymetrie: útok na saúdskou infrastrukturu = Brent nad 100 (**VTS**, **TUI1**).
+- 9. 12. 2026 (Inbox): Hawkeye (7. 12.): WTI −2,3 % na 81,23 USD i přes zprávy z Hormuzu. JPM GEO (24. 11.) Brent 80 → 75 USD v 2027, novější JPM YAO 66 USD konec 2027. (Hawkeye, JPM) (**VTS**, **TUI1**)
 - 8. 12. 2026 (Inbox, report 7. 12.): SG Kabra: Brent 80 USD v 2027 (cca −15 % proti průměru 2026). SG TA: Brent v pásmu 88–98 USD pod 200-DMA, pod 88 cíle 85 / 81 (**VTS**, **TUI1**) (SG)
 - 8. 12. 2026 (Inbox, report 7. 12.): Kaletsky: naděje na levnou energii se rozplynula, Trump podle něj odstavil Vance, zastavil jednání s Íránem a provokuje ho. Bez levnější energie znamená boj Fedu s inflací recesi. (Gavekal) (**VTS**, **TUI1**)
 - 8. 12. 2026 (Inbox, report 4. 12.): Cirium: růst kapacity aerolinek 2026 cca 1,4 % (před Íránem 5–6 %), čistá marže odvětví 2,0 %. Turkish: palivo 6 → 10 mld. USD, tržbami pokryto jen cca 2,5 mld. HSBC čeká pro aerolinky ve FY27 úlevu na palivu. (HSBC) (**TUI1**)
@@ -663,6 +675,7 @@ Dotčené (nepřímo): TKA (Materials Services, ocel), TKCC. Založeno 2. 12. 20
 - 28. 11. 2026 (Inbox, zpětně): BCA Ibrahim (26. 11.): LME měď cca 15 000 → 12 000 USD/t, 0–3M neutral, do 12M výš. SG Edwards (25. 11.), Alpine Zhao (23. 11.: průmyslové kovy býčí), MS (18. 11.: washout pozic, deficit 2027 platí). Podrobnosti v #eu-industry.
 
 ### 🔥 #gold: Zlato
+- 9. 12. 2026 (Inbox, reporty 7.–8. 12.): SG Commodities (8. 12.): sezónní okno kolem Nového roku a lednový rebalancing BCOM/GSCI (čistý nákup zlata cca 3,3 mld. USD) mluví takticky pro zlato, platina má nejsilnější sezónnost. C. Gave (8. 12.): zlato > T-bills při rostoucím monetárním přebytku. **Rozpor:** Alpine Zhao (7. 12.) zlato jako hedge odmítá. (SG, Gavekal, Alpine)
 - 8. 12. 2026 (Inbox, report 7. 12.): holubičí hike by pomohl obchodům na znehodnocení dolaru včetně zlata, které se v 2026 nedařily. Totéž pro TIPS vůči nominálním dluhopisům. (Gavekal)
 - 6. 12. 2026 (Inbox): MS Data Pack (4. 12.): zlato 3 635 → **5 250 USD ve 4Q27 (+37 %)**, nejvyšší poměr výnos/riziko v tabulce MS. GS 4 610 USD (12M), zlato YTD −13 % (GS).
 - 5. 12. 2026 (Inbox): Gavekal L. Gave (4. 12.): prohlášení tech CEO proti kryptu podle něj nahrává fyzickému zlatu a drahým kovům. SG EM (4. 12.): zlepšující se výhled zlata do 2027 (poptávka CB a investorů, lepkavá inflace). HSBC (4. 12.): levnější zlato a stříbro stlačily indickou jádrovou inflaci

@@ -1,6 +1,6 @@
 # Coinbase Global (COIN) – dossier
 
-_Poslední aktualizace: 7. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [Coinbase Global (id 4189)](https://web.quartr.com/m/companies/4189) · IR: [investor.coinbase.com](https://investor.coinbase.com)_
+_Poslední aktualizace: 9. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [Coinbase Global (id 4189)](https://web.quartr.com/m/companies/4189) · IR: [investor.coinbase.com](https://investor.coinbase.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -105,6 +105,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 7. 12. 2026 | Hawkeye Terminal | **COIN +7,9 %**, nejlepší titul S&P 500 (prodloužení licence v Lucembursku, podpora iniciativy za bezpečnost bitcoinu). Close 7. 12. 98,55, 8. 12. 98,67 USD (+0,1 %) [Fakt] | log 2026-12 · Hawkeye 7. 12. |
 | 4. 12. 2026 | GS (Snider, US strategie) | Mezi 10 nejhoršími v S&P za týden: −15 % (3M −49 %, 6M −40 %, 12M −65 %), kap. 26 mld. USD, konsenzus EPS 2027 +1 917 %, fwd P/E 67× [Fakt]; Bitcoin −39 % YTD = nejhorší aktivum roku [Fakt] | log 2026-12 · GS 4. 12. (US Weekly Kickstart) |
 | 3. 12. 2026 | Hawkeye Terminal | COIN −9,9 % (3. nejhorší v S&P 500). Hawkeye kromě výprodeje BTC po varování NSA (postkvantová kryptografie) uvádí zveřejněný úvěr 250 mil. USD krytý bitcoinem pro Trump Media a obvinění podvodníka, který cílil na 50+ klientů Coinbase [Fakt]. Reputační a kreditní riziko navíc k propadu BTC [Názor] | log 2026-12 · Hawkeye 3. 12. |
 | 3. 12. 2026 | ARK Invest / Gavekal (L. Gave) | ARK přikoupila COIN za ~13,1 mil. USD v den propadu [Fakt]. Gavekal L. Gave (3. 12.): BTC a krypto mezi nejhoršími aktivy roku, obrat jen s novou likviditou [Názor] | [Wisevoter](https://wisevoter.com/world/us/2026/12/04/ark-invest-buys-coinbase-circle-shares), log 2026-12 · Gavekal 3. 12. (Inflationary Boom Trades) |

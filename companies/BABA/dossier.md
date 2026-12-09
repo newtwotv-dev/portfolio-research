@@ -1,6 +1,6 @@
 # Alibaba Group (BABA) – dossier
 
-_Poslední aktualizace: 4. 12. 2026 · Tier: A · Skupina: Čína · Quartr: [Alibaba Group (id 3609)](https://web.quartr.com/m/companies/3609) · IR: [alibabagroup.com](https://www.alibabagroup.com/en-US/ir-financial-reports-quarterly-results)_
+_Poslední aktualizace: 9. 12. 2026 · Tier: A · Skupina: Čína · Quartr: [Alibaba Group (id 3609)](https://web.quartr.com/m/companies/3609) · IR: [alibabagroup.com](https://www.alibabagroup.com/en-US/ir-financial-reports-quarterly-results)_
 _Poslední deep dive: [companies/BABA/deep-dive-v1.md](deep-dive-v1.md) (1. 12. 2026, výpočty `valuation-v1.py`) · Claude Doc: [Deep dive: Alibaba Group (BABA) – 1. 12. 2026](https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe)_
 
 ## Signál
@@ -119,6 +119,7 @@ Formální finanční guidance Alibaba nedává. Z FQ1 FY27: růst cloudu má d�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 8. 12. 2026 | MS (L. Wang, G20 Summit Preview) | Čína EW v EM, A-shares > offshore, **Internet UW, Alibaba a Tencent „opatrně, selektivně“** (přístup ke computu, monetizace); sledovat Alibaba Cloud a T-Head, milník BIS (licenční termín pro stávající vzdálený přístup ke computu) **17. 2. 2027**; základ summitu Trump–Si 14.–15. 12. = prodloužení příměří z Busanu. Nic nového k ratingu [Fakt] | log 2026-12 · MS 8. 12. (G20 Summit Preview) |
 | 4. 12. 2026 | Hawkeye Terminal | Alibaba vydala model Qwen4 35B A3B, API 0,06 / 0,36 USD za 1M tokenů (vstup / výstup) [Fakt]; potvrzuje cenovou agresivitu v AI modelech [Názor] | log 2026-12 · Hawkeye 4. 12. |
 | 4. 12. 2026 | MS (Hermann, Quelch, Gupta; Beyond Payments: The Race to Own the Customer) | Trendyol (většinově Alibaba, cca 45 % turecké e-commerce) buduje embedded finance (TrendFinans s Odeabank, partnerství s Ant International). Alibaba do něj od 2021 investovala přes 2,3 mld. USD a MS ho vidí jako konkurenta Kaspi v Turecku [Fakt]. Bez dopadu na tezi BABA [Názor]. | log 2026-12 · MS 4. 12. (Beyond Payments) |
 | 4. 12. 2026 | GS (Lau, Moe, Fu, Wang – China Weekly Kickstart) | Southbound tento týden Alibabu (9988 HK) znovu čistě nakupoval: +92 mil. USD, 4. největší nákup po Ping An, Meituanu a BYD [Fakt]. Navazuje na +399 mil. USD 28. 11. Domácí poptávka po titulu tedy drží i při korekci MXCN −2,5 % za týden [Názor]. GS zároveň čeká CEWC bez velkého stimulu [Názor autora]. | log 2026-12 · GS 4. 12. (China Weekly Kickstart) |

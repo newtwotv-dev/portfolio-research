@@ -1,6 +1,6 @@
 # Iovance Biotherapeutics (IOVA) – dossier
 
-_Poslední aktualizace: 30. 11. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Iovance (id 13633)](https://web.quartr.com/m/companies/13633) · IR: [ir.iovance.com](https://ir.iovance.com/)_
+_Poslední aktualizace: 9. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Iovance (id 13633)](https://web.quartr.com/m/companies/13633) · IR: [ir.iovance.com](https://ir.iovance.com/)_
 _Poslední deep dive: [v1 – 30. 11. 2026](deep-dive-v1.md) · [Claude Doc](https://claude.ai/artifact/5Q8Q3PcGBwqier5ZAv2JWP) · výpočty `valuation-v1.py`_
 
 ## Signál
@@ -120,6 +120,7 @@ FY2026 tržby z produktů **410–420 mil. USD (potvrzeno)**, tedy implikovaný 
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 9. 12. 2026 | Close 8. 12. 6,68 USD (−6,2 %), od weekly −8,1 %; konkrétní zpráva nenalezena (ten den HC Wainwright Buy a start sarkomové studie). Pod hranicí alertu 8 %/den i 15 % od weekly. Signál beze změny | prices.json (FinancialContent) |
 | 8. 12. 2026 | První pacient s DDLPS (dediferencovaný liposarkom) v registrační studii SARATOGA (MSKCC): Fast Track, ~40 pacientů na indikaci, s FDA domluvená možná cesta k zrychlenému schválení; pilot ORR 55,6 % (5/9) [Fakt]. Pipeline, bez vlivu na krátkodobou tezi; signál beze změny | [GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/07/3416199/0/en/first-patient-with-dedifferentiated-liposarcoma-ddlps-treated-in-saratoga-registrational-trial-of-lifileucel.html) |
 | 19. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 24. 11. 2026 | Mizuho snížila na Neutral (z Outperform), cíl 11 → 7 USD; podle MarketBeat akcie 23. 11. −4,4 % (close nedohledán, nepotvrzeno druhým zdrojem). Signál 🟡 beze změny | briefs/alerts/2026-11-24.md, [rallies.ai](https://rallies.ai/news/iovance-biotherapeutics-cut-to-neutral-from-outperform-at-mizuho-target-price-lowered-to-7-from-11-6c54a466bec5c15a) |
