@@ -1,16 +1,17 @@
 # TUI AG (TUI1) – dossier
 
-_Poslední aktualizace: 30. 11. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
+_Poslední aktualizace: 10. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
 
-**Aktuální:** 🟡 **Sledovat:** Rok FY 26 poznamenaly Írán, hurikán na Jamajce, drahé palivo a pozdní rezervace. Guidance underlying EBIT byla v září zúžena na 1,2–1,3 mld. EUR, tedy pod 1,413 mld. z FY 25. Akcie stojí ~6,86 EUR, kousek nad 52W minimem 6,09 EUR, při P/E ~5,5× TTM a s konsenzem 9,85 EUR (+44 %). Holiday Experiences (hotely, lodě) roste, Markets + Airline slábne (rezervace na zimu −7 %). Do výsledků 9. 12. a do deep dive bez akčního signálu. [Názor] · _od 21. 11. 2026_
-**Co by ho zvrátilo:** 🟢 FY 26 v horní polovině 1,2–1,3 mld., výhled FY 27 s růstem EBIT, snížení čistého dluhu ke konci FY, zlepšení zimních rezervací. Pomoct může i levnější ropa (SG, GS: Brent ~80 USD koncem 2027). 🔴 EBIT pod 1,2 mld., výhled FY 27 bez růstu, další propad Markets + Airline, eskalace na Blízkém východě nebo drahé letecké palivo v létě 2027 (MS), konflikt s Check24 dopadne na prodeje v DE.
+**Aktuální:** 🟢 **Teze posílena (držet, nepřikupovat):** FY 2026 skončil na horním konci zúžené guidance (upr. EBIT **1 279 mil. EUR** vs. 1,2–1,3 mld.; jednorázovky ~70 mil.) a výhled **FY 2027 1,3–1,5 mld. EUR** vrací EBIT k rekordu FY 25. Dividenda 0,18 EUR (+80 %), úspory nákladů 300 mil. EUR do FY 29. Holiday Experiences rostou (lodě rekord 521 mil.), Global Distribution & Airline jen 40 mil. EBIT a zima 26/27 −6 % v rezervacích. Čistý dluh 1,57 mld. (z 1,31), páka 0,7×, s Boeingy dočasně až 1,0×. Akcie 9. 12. +9,3 % na 7,44 EUR, P/E ~6,3× upr. EPS FY 26 [Odhad]. Přikupovat bez deep dive nenavrhuji, hlavní riziko je palivo v létě 2027 (zajištěno 51 %). [Fakt/Názor] [Quartr FY 2026](https://web.quartr.com/m/events/691155)
+**Co by ho zvrátilo:** 🟡/🔴: Q1 (9. 2. 2027) nebo Q2 (12. 5.) s EBIT FY 27 mířícím pod 1,3 mld., propad letních rezervací 2027, Brent nebo letecké palivo trvale nad předpoklady (MS 8. 12.: Brent 95 USD v 1Q27), páka nad 1,0×, nová eskalace na Blízkém východě. ⚡ přikoupit jen po deep dive a s rezervacemi na léto 2027 s rostoucími cenami.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
 | 21. 11. 2026 | 🟡 Sledovat | Onboarding. Nízká valuace a konsenzus Buy proti slabšímu FY 26 (guidance 1,2–1,3 mld. vs. 1,413 mld.), rostoucímu čistému dluhu a slabé zimě v Markets + Airline. Výchozí stav do deep dive | [Quartr Q3 FY26](https://web.quartr.com/m/events/556974), [Quartr TU 9/2026](https://web.quartr.com/m/events/621523), [investing.com](https://de.investing.com/equities/tui-n-consensus-estimates) |
+| 10. 12. 2026 | 🟡 → 🟢 Teze posílena (držet, nepřikupovat) | FY 26 upr. EBIT 1 279 mil. (horní konec 1,2–1,3 mld.), výhled FY 27 1,3–1,5 mld. = oba hlavní body Potvrdí; dividenda +80 %. Nesplněno: pokles čistého dluhu (1,57 mld. z 1,31), zima M&A −6 %. Akcie +9,3 % na 7,44 EUR | [Quartr FY 2026](https://web.quartr.com/m/events/691155), [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-mdax-gewinner-des-tages-2026-12-09) |
 
 ## Pozice
 
@@ -70,12 +71,15 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 ## Poslední výsledky
 
+**FY 2026 (do 30. 9. 2026, zveřejněno 9. 12. 2026):** tržby 23,43 mld. EUR (24,18; −3 % při konst. kurzech), upr. EBITDA 2,20 mld., **upr. EBIT 1 279 mil.** (1 413), reportovaný EBIT 1 226 mil., čistý zisk akcionářů 548 mil. (636), upr. EPS 1,19 EUR (1,34). Segmenty upr. EBIT: Hotels & Resorts 714 mil. (735; obsazenost 83 %, ADR 96 EUR), **Cruises 521 mil. (+39, rekord)**, TUI Musement 76 mil. (+13 %), Global Distribution & Airline 40 mil. (200). FCF před pracovním kapitálem 185 mil. (89), odliv pracovního kapitálu −293 mil., čistý dluh IFRS 16 **1 569 mil.** (1 305), páka 0,7×, čisté investice 736 mil. (pod plánem 810–830). Úspory overheadu 80 mil. ve FY 26. Dividenda **0,18 EUR** (0,10). [Fakt, [Quartr FY 2026](https://web.quartr.com/m/events/691155), [EQS](https://www.ad-hoc-news.de/boerse/news/corporate-news/eqs-news-tui-group-ergebnisse-fuer-das-geschaeftsjahr-2026-zum-30-september-2026-deutsch/70659132)]
+
 **Q3 FY 26 (duben–červen 2026, zveřejněno 12. 8. 2026):** tržby 5,82 mld. EUR (−6 % r/r), underlying EBIT 233,8 mil. EUR (−86 mil.), z toho ztráta 20 mil. EUR kvůli válce s Íránem. Čistý zisk 82,5 mil. EUR, EPS 0,16 EUR (vs. 0,36). [Fakt, [Quartr Q3](https://web.quartr.com/m/events/556974), [report](https://web.quartr.com/m/documents/3669249)] Za 9M underlying EBIT 118 mil. EUR (−28 %), bez 81 mil. jednorázových dopadů by byl o 35 mil. lepší než loni. Počet zákazníků v Q3 9,9 mil. (−3 %). Čistý dluh vzrostl na 2,35 mld. EUR, protože zákazníci rezervují později a zálohy jsou nižší. [Fakt, [Quartr Q3](https://web.quartr.com/m/sources/s47202002141), [Quartr Q3](https://web.quartr.com/m/sources/s62056792533)] Přechodné: Írán (lodě −40 mil. za FY), hurikán na Jamajce (−15 mil. hotely, −26 mil. s M+A), náklady na palivo. Strukturální: slabší tour operating při vyšší kapacitě na trhu a tlaku na ceny, trvale pozdější rezervace, růst lodí a Musementu. [Fakt/Názor, [Quartr TU](https://web.quartr.com/m/sources/s56828273551)]
 
 **Trading update 22. 9. 2026:** guidance underlying EBIT FY 26 zúžena na 1,2–1,3 mld. EUR (z 1,1–1,4 mld.), protože Q4 poptávka byla silná a rezervace nabraly tempo. [Fakt, [Quartr TU](https://web.quartr.com/m/events/621523)]
 
 ## Guidance a management
 
+- **FY 2027 (výhled 9. 12. 2026):** upr. EBIT **1,3–1,5 mld. EUR** při konst. kurzech (střed = rekord FY 25), mírný růst tržeb; segmenty: hotely a lodě mírný růst, Musement nízký dvouciferný, GD&A výrazný růst. Čisté investice 780–830 mil., cash úroky 220–235 mil., čisté úrokové náklady 300–320 mil.; Boeingy přidají 0,4–0,45 mld. leasingů, páka dočasně až 1,0× (cíl 0,5×). Úspory nákladů navýšeny na **300 mil. EUR do FY 29** (55 % efektu ve FY 27). Předpoklad: dražší palivo, SAF a ETS, bez další eskalace geopolitiky. Rezervace: zima 26/27 GD&A −6 % (k 6. 12., ceny drží), hotely H1 noci +8 % / ceny +4 %, lodě kapacita +15 % / obsazenost −3 p. b., léto 2027 velmi brzy. Zajištění paliva: zima 84 %, léto 2027 51 %, zima 27/28 16 %. Dividendová politika 10–20 % upr. EPS, valná hromada 9. 2. 2027. [Fakt, [výhled](https://web.quartr.com/m/sources/s43529423710), [rezervace](https://web.quartr.com/m/sources/s71024235551), [zajištění](https://web.quartr.com/m/sources/s210955415407937332701)]
 - FY 26 (do 30. 9. 2026): underlying EBIT **1,2–1,3 mld. EUR** při konstantních kurzech (FY 25: 1,413 mld.). Guidance tržeb je pozastavená. Úpravy (vč. PPA) −70 až −90 mil. EUR, čisté investice 810–830 mil. a čisté úroky −240 až −255 mil. vyjdou spíš u spodní hranice. Předpoklad: žádná další geopolitická eskalace a stabilní dodávky paliva. [Fakt, [Quartr TU](https://web.quartr.com/m/sources/s48332250092), [Quartr TU](https://web.quartr.com/m/sources/s51154963503)]
 - Zajištění na léto 2026: 98 % leteckého paliva, 93 % EUR, 89 % USD. Zajištění na léto 2027 doplnit 9. 12. [Fakt, [Quartr TU](https://web.quartr.com/m/sources/s82589450035)]
 - Tón: management zdůrazňuje odolnost integrovaného modelu, silný start Holiday Experiences do H1 FY 27 (Kanáry, Egypt, Kapverdy, Karibik) a flexibilní řízení kapacity v aerolinkách. U zimy přiznává omezenou viditelnost. [Fakt, [Quartr TU](https://web.quartr.com/m/sources/s47133764939), [Quartr Q3](https://web.quartr.com/m/sources/s44656552857)]
@@ -102,6 +106,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 8.–9. 12. 2026 | UBS / konsenzus | UBS Neutral, cíl 9,60 → 8,50 EUR (8. 12., před výsledky). Konsenzus FY 26 upr. EBIT ~1,28 mld. (Visible Alpha) = splněno. **Rozpor** s JPM OW 12,60 EUR | web: [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-gewinn-runter-dividende-rauf-reicht-der-ausblick-2027-fuer-die-wende) |
 | 2. 12. 2026 | JPMorgan | Overweight, cíl 12,20 → 12,60 EUR (před výsledky 9. 12.) | web: [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-mdax-verlierer-des-tages-2026-12-02) |
 | 30. 11. 2026 | MS (kredit) / SG | MS: CDS 248 bp (BB3, z 252), akcie −24 % YTD, v EU screenu „nejdražší CDS vůči akciím“; Zavolock preferuje tituly citlivé na otevření Hormuzu. SG: přes Hormuz teče jen ~17 % normálu produktů, jet fuel cca 40 % nad Brentem, letenky dál zdraží (negativní) | log 2026-11 · MS 30. 11. (Global Credit), SG 30. 11. (Commodity Compass, European Economic Outlook) |
 | 23. 11. 2026 | MS (Global Credit) | Screen akcie vs. kredit: CDS 252 bp (+17 bp YTD), akcie −24 % YTD – akcie slabší než kredit | log 2026-11 · MS 23. 11. (Global Credit) |
@@ -123,6 +128,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 10. 12. 2026 | **Výsledky FY 26 + výhled FY 27** (9. 12.): upr. EBIT 1 279 mil., výhled FY 27 1,3–1,5 mld., dividenda 0,18 EUR, čistý dluh 1,57 mld.; akcie +9,3 % na 7,44 EUR. Signál 🟡 → 🟢. Aktualizovány sekce Signál, Poslední výsledky, Guidance, Broker views. Alert 10. 12. | [Quartr FY 2026](https://web.quartr.com/m/events/691155), [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-mdax-gewinner-des-tages-2026-12-09) |
 | 5. 12. 2026 | JPM cíl 12,20 → 12,60 EUR (Overweight). Akcie 4. 12. ~6,76 EUR (vnitrodenní). Mein Schiff 3 zpět v provozu od 28. 11. Výsledky FY 9. 12. Signál beze změny | [boerse-express](https://www.boerse-express.com/news/articles/tui-aktie-mein-schiff-3-nimmt-wieder-fahrt-auf-969242) |
 | 21. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 30. 11. 2026 | Handelsblatt (29. 11.): CEO Ebel chce TUI víc profilovat jako hotely, výletní lodě a volný čas (strategie, ne guidance) – detail čekat 9. 12. s výsledky FY26. OPEC+ 29. 11. kvóty 2027 odložil na červen, ropa beze změny trendu (listopad ~−20 %, pro TUI příznivé). Signál beze změny | [Börse Express, 29. 11.](https://www.boerse-express.com/news/articles/tui-aktie-ebel-will-den-konzern-neu-aufstellen-967951), [digg/OPEC](https://digg.com/world-business/lh71mxdw) |
