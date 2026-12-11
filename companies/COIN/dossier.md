@@ -105,6 +105,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 9. 12. 2026 | Hawkeye | +8,84 % (nejlepší v S&P 500): karetní odměny rozšířené o akcie a ETF, připojení k závazku k postkvantové bezpečnosti; Cboe zkoumá tokenizované cenné papíry s Ondo (konkurence) | log 2026-12 · Hawkeye 9. 12. |
 | 7. 12. 2026 | Hawkeye Terminal | **COIN +7,9 %**, nejlepší titul S&P 500 (prodloužení licence v Lucembursku, podpora iniciativy za bezpečnost bitcoinu). Close 7. 12. 98,55, 8. 12. 98,67 USD (+0,1 %) [Fakt] | log 2026-12 · Hawkeye 7. 12. |
 | 4. 12. 2026 | GS (Snider, US strategie) | Mezi 10 nejhoršími v S&P za týden: −15 % (3M −49 %, 6M −40 %, 12M −65 %), kap. 26 mld. USD, konsenzus EPS 2027 +1 917 %, fwd P/E 67× [Fakt]; Bitcoin −39 % YTD = nejhorší aktivum roku [Fakt] | log 2026-12 · GS 4. 12. (US Weekly Kickstart) |
 | 3. 12. 2026 | Hawkeye Terminal | COIN −9,9 % (3. nejhorší v S&P 500). Hawkeye kromě výprodeje BTC po varování NSA (postkvantová kryptografie) uvádí zveřejněný úvěr 250 mil. USD krytý bitcoinem pro Trump Media a obvinění podvodníka, který cílil na 50+ klientů Coinbase [Fakt]. Reputační a kreditní riziko navíc k propadu BTC [Názor] | log 2026-12 · Hawkeye 3. 12. |

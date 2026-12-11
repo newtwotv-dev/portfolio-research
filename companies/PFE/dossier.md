@@ -107,6 +107,8 @@ Pfizer je jedna z největších farmaceutických firem světa s tržbami ~63 mld
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 10. 12. 2026 | HSBC (Kumar) | **Upgrade Hold → Buy, cíl 30 → 35 USD** (+21 % z 28,92). Trh podle HSBC nedává nic za návrat k růstu, konsenzus podceňuje onkologii (atirmociclib, VEGF bispecifikum) a tilrekimig, obezita (VESPER-4/5, 4Q27) jen opce; EPS 2028e +9 % nad konsenzem, div. výnos 6,1 %, LOE 30 % tržeb 2028. **Rozpor** s GS 13F/HFTM (podvážení, shorty) a MS EW | log 2026-12 · HSBC 10. 12. (Healthcare in 2027); [Investing.com](https://www.investing.com/news/stock-market-news/hsbc-upgrades-astrazeneca-pfizer-gsk-and-novartis-to-buy-5079939) |
+| 9. 12. 2026 | GS (Top of Mind) | Změny cen léků (Medicare vyjednávání, uzákonění MFN) téměř jistě součástí zdravotní dohody demokratů s Trumpem v 2027 | log 2026-12 · GS 9. 12. (Top of Mind) |
 | 30. 11. 2026 | Jefferies | Cíl 36 → 37 USD | web: [MarketScreener](https://www.marketscreener.com/news/jefferies-adjusts-pfizer-price-target-to-37-from-36-ce7851ded18ef220) |
 | 27. 11. 2026 | MS (Quant, Ho) | Č. 11 v US kvantovém screenu 2027 (celkové skóre 0,94: Low PEG 0,96, R&D/MCap 0,96, ale EPS revize jen 0,37); rating MS EW. **Rozpor** s GS 13F (19. 11.: PFE mezi největšími podváženími fondů) a GS HFTM (20. 11.: v koši největších shortů) | log 2026-11 · MS 27. 11. (Quant Outlook 2027) |
 | 20. 11. 2026 | GS (HFTM) | V koši 50 největších shortů v USD (short 4,1 mld. USD, 2 % floatu), YTD +18 % | log 2026-11 · GS 20. 11. (HFTM) |
@@ -131,6 +133,7 @@ Pfizer je jedna z největších farmaceutických firem světa s tržbami ~63 mld
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 11. 12. 2026 | HSBC upgrade Hold → Buy, cíl 30 → 35 USD (10. 12.) [Fakt]; akcie v řádném obchodu ~0 %, after-hours +3,9 % (~29,50) [Fakt]. Upside 21 % je pod naší laťkou Buy (+50 %) [Názor]. Signál 🟡 beze změny, rozhodne guidance 2027 (15. 12.). Alert 11. 12. | [Investing.com](https://www.investing.com/news/stock-market-news/hsbc-upgrades-astrazeneca-pfizer-gsk-and-novartis-to-buy-5079939), [Benzinga](https://www.benzinga.com/trading-ideas/movers/26/12/64050085/pfizer-stock-in-focus-after-analyst-upgrade-whats-happening), log 2026-12 · HSBC 10. 12. |
 | 3. 12. 2026 | FDA přijala sNDA k rozšíření LITFULO (ritlecitinib) na nesegmentální vitiligo, PDUFA ve 2H 2027 (oznámeno 2. 12.) [Fakt]. Malá opce v imunologii, guidance 2027 kolem 15. 12. rozhoduje víc [Názor]. Signál beze změny | [Investing.com](https://www.investing.com/news/company-news/fda-accepts-pfizers-litfulo-application-for-vitiligo-treatment-93CH-5061142), [GSM](https://gsmglobalnews.com/article/d20261202-mail-pfizerlitfulo1.html) |
 | 1. 12. 2026 | Jefferies cíl 36 → 37 USD; FDA formálně stáhla registraci Oxbryta (mimo trh od 9/2024, bez finančního dopadu). Signál beze změny | [MarketScreener](https://www.marketscreener.com/news/jefferies-adjusts-pfizer-price-target-to-37-from-36-ce7851ded18ef220), [Federal Register](https://www.federalregister.gov/documents/2026/11/30/2026-24166/global-blood-therapeutics-withdrawal-of-approval-of-new-drug-application-for-oxbryta-voxelotor) |
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Tracker |

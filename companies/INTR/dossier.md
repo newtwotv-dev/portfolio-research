@@ -101,6 +101,7 @@ Inter je brazilská digitální banka se super appkou: běžné účty, Pix a ka
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 9. 12. 2026 | GS (Top of Mind) | Brazilský 10Y na cyklických maximech, úleva až s fiskálním pokrokem; BRL s rizikovou prémií | log 2026-12 · GS 9. 12. (Top of Mind) |
 | 13. 11. 2026 | GS | Makro kontext, ne jmenovitá zmínka: EM Kickstart snížil Brazílii OW → MW; HDP 2027 0,6 % (konsenzus 1,5 %), Selic 12,5 % koncem 2027 (konsenzus 11,9 %), tedy pomalejší uvolňování | research/log/2026-11.md · GS 13. 11. |
 | 16. 11. 2026 | SG | Makro kontext: Selic 13,75 %, snižování od 3Q27 (na 12,75 %), USD/BRL 5,25 koncem 2027, BRL mírně konstruktivní | research/log/2026-11.md · SG 16. 11. |
 | 18. 5. 2026 | Citi | Downgrade Buy → Neutral, cíl 12 → 6,50 USD (zhoršení kvality aktiv, růst nákladů) | web: [StreetInsider](https://www.streetinsider.com/rating_history.php?q=intr), [EuQueroInvestir](https://euqueroinvestir.com/acoes/inter-citi-derruba-preco-alvo-e-acoes-voltam-a-cair) |

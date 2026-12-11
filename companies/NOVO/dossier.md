@@ -108,6 +108,8 @@ Novo je vedle Eli Lilly jedním ze dvou globálních lídrů GLP-1 léčby diabe
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 10. 12. 2026 | HSBC (Kumar) | Hold beze změny, **cíl 280 → 300 DKK**; EPS 2027/28e −7/−10 % pod konsenzem (Ozempic, generika, orforglipron), LOE 80 % tržeb 2032; CagriSema US konec 2026 (bull/bear +3,2/−13,6 %), REDEFINE 3 4Q27 s vysokým rizikem replikace. BNP Neutral cíl 295 → 308 DKK (Börse Express 10. 12.). **Rozpor:** BofA Underperform 285, MS UW | log 2026-12 · HSBC 10. 12. (Healthcare in 2027) |
+| 9. 12. 2026 | GS (Top of Mind) | Změny cen léků (Medicare, MFN) téměř jistě součástí zdravotní dohody 2027 | log 2026-12 · GS 9. 12. (Top of Mind) |
 | 1. 12. 2026 | BofA (Sachin Jain) | **Downgrade na Underperform** (předchozí rating článek neuvádí; podle starších zpráv BofA šla Buy → Neutral), **cíl 350 → 285 DKK** (≈ cena 1. 12.). Nízká viditelnost růstu (US objemy, tempo launchů mimo US), střednědobá nejistota cen GLP-1, konkurence AZ a Roche, LOE semaglutidu 2031 (dvouciferný dopad na tržby), nejasná M&A strategie; CagriSema slabší než tirzepatid 15 mg (váha i HbA1c), tržby CagriSema 2027E 3,6 mld. DKK. Tržby a EBIT 2027 −3 až +5 % CER ≈ konsenzus; P/E ~11x vs. sektor ~13x [Fakt] | web: [Investing.com](https://ca.investing.com/news/stock-market-news/bofa-cuts-novo-nordisk-stock-on-low-visibility-4988402), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-aktie-b-of-a-stuft-titel-auf-underperform-herab/70572770) |
 | 30. 11. 2026 | Scotiabank | Zahájení pokrytí ADR (NVO): Sector Outperform, cíl 50 USD [Fakt] | web: [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-stock-scotiabank-starts-coverage-at-sector-outperform/70571567) |
 | 30. 11. 2026 | MS (Zavolock) | V Bottom 50 screenu pro „rotační býčí trh“ (č. 34, analyst UW, cena 277,25 DKK); defenzivní farma má v odrazu zaostávat. UW známý od 15. 11. | log 2026-11 · MS 30. 11. (Rotational Bear to Rotational Bull) |
@@ -130,6 +132,7 @@ Novo je vedle Eli Lilly jedním ze dvou globálních lídrů GLP-1 léčby diabe
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 11. 12. 2026 | HSBC cíl 280 → 300 DKK (Hold), BNP 295 → 308 DKK (Neutral); FDA k CagriSema zatím nerozhodla (spekulace 18. 12.). Close 10. 12. 286,20 DKK (+0,4 %). Signál beze změny | log 2026-12 · HSBC 10. 12.; [Börse Express](https://boerse-express.com/news/articles/novo-nordisk-aktie-fda-hat-cagrisema-zulassung-auf-dem-tisch-970787) |
 | 8. 12. 2026 | Wegovy v tabletě se uvede v Dánsku 21. 12. a ve Švédsku 24. 12. [Fakt]. Drobnost, signál beze změny | [fxmag](https://fxmag.com/stocks/novo-nordisk-shares-fall-an-important-test-is-coming-breakthrough-announcement-of-the-giant-ozempic-and-wegovy) |
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 20. 11. 2026 | Novinky od 18. 11.: close 19. 11. 265,15 DKK (−2,32 %). Dánsko odškodnilo 31 pacientů s podezřením na poškození zraku (19. 11.), AI partnerství s nference (18. 11.). Bez dopadu na tezi | [MarketScreener](https://www.marketscreener.com/quote/stock/NOVO-NORDISK-A-S-1412980/) |

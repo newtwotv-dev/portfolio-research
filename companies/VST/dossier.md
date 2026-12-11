@@ -111,6 +111,7 @@ Vistra je největší konkurenční výrobce elektřiny v US. Po převzetí Coge
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 9. 12. 2026 | GS (Top of Mind) / Alpine | GS: hlavní federální riziko pro DC je vyřazení z bonusových odpisů, daň na energii DC méně pravděpodobná. Alpine: capex hyperscalerů v 2027 další velký skok | log 2026-12 · GS 9. 12. (Top of Mind), Alpine 9. 12. |
 | 4. 12. 2026 | GS (Mehta, Davenport; EUM Pulse) | Investory povzbudila dohoda s Helix a Diamondback, je ale v počáteční fázi a pro EBITDA zatím nevýznamná; býci čekají rozšíření [Fakt / Názor autora]. GS v reportech týdne **Buy VST** (samostatný report: BTM 486 MW, síť možná od 2029; PT v tomto PDF neuveden, poslední známý PT GS 200 USD z 6. 11.). Akcie za 3M cca −5 % (průměr NRG/CEG/VST) vs. TLN +31 %, TLN má největší long zájem. Na EEI obavy z pauz a limitů pro DC v Texasu | log 2026-12 · GS 4. 12. (EUM Pulse) |
 | 4. 12. 2026 | Hawkeye Terminal | Nepřímo: PJM monitor čeká +5–10 mld. USD kapacitních nákladů z DC v aukci 2029/30 a eviduje cca 4 GW zpožděných nebo zrušených DC projektů [Fakt] | log 2026-12 · Hawkeye 4. 12. |
 | 3. 12. 2026 | GS (Davenport, US Power Pipeline) | VST jen v seznamu pokrytí, bez komentáře. Nepřímo: plynový baseload na 2026–27 chybí (pipeline cca 16 % a 89 % odhadu GS), nový plyn až 2028–30 a hlavně v povolování, pipeline plynu +29 GW r/r [Fakt]. Podporuje hodnotu stávající flotily do 2028 [Názor] | log 2026-12 · GS 3. 12. (US Power Pipeline) |
