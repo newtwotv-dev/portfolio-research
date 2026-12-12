@@ -1,6 +1,6 @@
 # Vistra (VST) – dossier
 
-_Poslední aktualizace: 4. 12. 2026 · Tier: A · Skupina: Energie · Quartr: [Vistra (id 3840)](https://web.quartr.com/m/companies/3840) · IR: [investor.vistracorp.com](https://investor.vistracorp.com)_
+_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Energie · Quartr: [Vistra (id 3840)](https://web.quartr.com/m/companies/3840) · IR: [investor.vistracorp.com](https://investor.vistracorp.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -137,6 +137,7 @@ Vistra je největší konkurenční výrobce elektřiny v US. Po převzetí Coge
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 12. 12. 2026 | Akcie 11. 12. **−4,7 % na 125,45 USD** (close 10. 12. podle trefis 131,62 USD, v prices.json chybně 137,04 – opraveno; od weekly −2,8 %). Tlak: regulatorní nejistota FERC/PJM, ochlazení obchodu „AI power“, průraz 50denního průměru [Fakt, web]. Bez firemní zprávy, signál beze změny | [gurufocus](https://www.gurufocus.com/news/9253484), web (trefis) |
 | 5. 12. 2026 | Akcie 4. 12. ~129,05 USD (~−3,5 %, vnitrodenní) s AI výprodejem (OpenAI); BMO cíl 190 už v alertu 4. 12. JPM 2027 Outlook čeká přesun nových DC z Texasu (rozpor s GS). Signál 🟢 beze změny | [marketbeat](https://www.marketbeat.com/instant-alerts/price-vistra-nyse-vst-stock-falls-35-following-analyst-downgrade-2026-12-04/), log 2026-12 · JPM 2. 12. |
 | 4. 12. 2026 | **JV Bryant Ranch (oznámeno 2. 12., v běhu 3. 12. nezachyceno):** s Diamondback (pozemek, plyn) a Helix: 1. fáze 486 MW (modulární plyn + baterie), 15letá smlouva s „předním AI labem“, ~2,3 mld. USD, COD 4Q27, náběh do 2Q28, připojení k síti až 800 MW od 2029 (podle ERCOT Batch Zero). Vistra projekt vyvine, provozuje a dodává energetické služby. Akcie 1. 12. +3,26 %, 2. 12. premarket 130,55 USD. BMO cíl 196 → 190. **Signál 🟡 → 🟢.** Alert 4. 12. | [RTTNews](https://www.rttnews.com/3719856/vistra-diamondback-helix-form-joint-venture-for-texas-ai-data-center-project.aspx), [World Oil](https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/), [MarketScreener](https://www.marketscreener.com/news/bmo-capital-adjusts-vistra-price-target-to-190-from-196-ce7851dddc81f623) |
 | 21. 11. 2026 | Onboarding (rychlý dossier) | Tracker |

@@ -1,6 +1,6 @@
 # SoFi Technologies (SOFI) – dossier
 
-_Poslední aktualizace: 21. 11. 2026 · Tier: A · Skupina: Fintech · Quartr: [SoFi Technologies (5065)](https://web.quartr.com/m/companies/5065) · IR: [investors.sofi.com](https://investors.sofi.com)_
+_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [SoFi Technologies (5065)](https://web.quartr.com/m/companies/5065) · IR: [investors.sofi.com](https://investors.sofi.com)_
 _Poslední deep dive: companies/SOFI/deep-dive-v1.md (18. 11. 2026)_
 
 ## Signál
@@ -139,6 +139,7 @@ _Rozpor [Fakt]: sell-side je rozdělený zhruba na třetiny (Buy 24–30 USD vs.
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 12. 12. 2026 | Quartr: DEFA14A (11. 12.) – nový **Retail Voting Program** (akcionář může dát stálý pokyn hlasovat podle doporučení boardu); administrativní, bez dopadu na tezi [Fakt]. Close 11. 12. 12,74 USD (+0,7 %) | [Quartr](https://web.quartr.com/m/documents/5278275), web (longbridge) |
 | 11. 12. 2026 | BofA upgrade Underperform → Neutral, cíl 16,50 → 15,50 USD [Fakt]; close 10. 12. 12,65 USD (−5 až −6 % ve výprodeji po CPI/FOMC) [Fakt]. Cena pod spouštěčem ~13 USD, Buy až pod ~11,5 USD → signál 🟡 (redukce pozastavena) beze změny [Názor]. Alert 11. 12. | [GuruFocus](https://www.gurufocus.com/news/9249929/bofa-upgrades-sofi-sofi-to-neutral-after-selloff-trims-valuation), [Yahoo](https://finance.yahoo.com/markets/stocks/articles/sofi-stock-track-post-2nd-034945018.html) |
 | 18. 11. 2026 | Založen dossier (onboarding): snapshot, KPI, Q3 2026, guidance FY26/FY27, katalyzátory, broker views. Signál 🟡 Sledovat do deep dive | Quartr, web, research/log |
 | 18. 11. 2026 | Novinky 11.–18. 11.: bez firemních zpráv a bez nových dokumentů na Quartru. Akcie 12.–17. 11. čtyřikrát v řadě dolů (−3,9 / −1,3 / −3,7 / −3,8 %), z 16,27 na ~14,28 USD | StockAnalysis, Simply Wall St/Yahoo, TokenPost |

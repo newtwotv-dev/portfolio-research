@@ -1,6 +1,6 @@
 # Coinbase Global (COIN) – dossier
 
-_Poslední aktualizace: 9. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [Coinbase Global (id 4189)](https://web.quartr.com/m/companies/4189) · IR: [investor.coinbase.com](https://investor.coinbase.com)_
+_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [Coinbase Global (id 4189)](https://web.quartr.com/m/companies/4189) · IR: [investor.coinbase.com](https://investor.coinbase.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -130,6 +130,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 12. 12. 2026 | Akcie 11. 12. **−3,0 % na 97,53 USD** (od weekly +6,8 %), BTC ~46,6 tis. USD (−1,5 %). Coinbase 11. 12. potvrdila problémy s bankovními převody (wire vklady a výběry) a zpoždění direct deposit, vyšetřuje je. Provozní incident bez vyčíslení dopadu [Fakt]; signál 🔴 beze změny | [gurufocus 11. 12.](https://www.gurufocus.com/news/9252964) |
 | 10. 12. 2026 | Akcie 9. 12. **+8,8 % na 107,39 USD** (od weekly +17,6 %) s BTC +5–6 % k ~50 tis. USD. Nasdaq London (9. 12.): „code red“ na postkvantovou bezpečnost, >50 % BTC na platformě už odolné, nové klíče během dnů a týdnů, návrh migrace Bitcoinu v lednu; **výhled Q4 beze změny**; volatilita 4Q +30 % vs. 3Q; licence DCO/DCM od 9. 12.; predikční trhy >200 mil. run-rate. Spouštěč zvratu „plán postkvantového zabezpečení“ se plní, BTC ale pod 55–60 tis. → 🔴 beze změny. Alert 10. 12. | [Quartr](https://web.quartr.com/m/events/825775), [GuruFocus](https://www.gurufocus.com/news/9248795/is-it-too-late-to-buy-coinbase-global-inc-coin-after-88-rally-gf-value-says-undervalued) |
 | 8. 12. 2026 | GS konference (CFO, 7. 12.): volatilita ve 4Q zatím ~+30 % proti 3Q, on-chain objemy nad průměrem 3Q; deriváty a predikční trhy = 25 % transakčních tržeb 3Q, predikční trhy run-rate ~200 mil. USD (cca polovina přes Kalshi, míří na licenci DCO); tokenizované akcie 9 mld. USD objemu (listopad 2× říjen); prime financing >2 mld. bez ztrát; kvantové riziko zatím nevidí, BTC roadmapa v lednu [Fakt]. Akcie +3,1 % na 94,15, BTC ~47,4 tis. USD. 🔴 beze změny (BTC pod 60 tis.) | [Quartr transcript](https://web.quartr.com/m/documents/5079816) |
 | 7. 12. 2026 | BTC se v pondělí ráno (Asie) odrazil o >7 % na ~47,25 tis. USD poté, co v pátek 4. 12. spadl až o 11 % na nejnižší úroveň od začátku 2024 (likvidační dno kolem ~40,8 tis.) [Fakt]. Pořád pod realized price (~52,25 tis.) a pod 🟢/🟡 spouštěčem 60 tis. Analytici: **Needham cíl 197 → 143 USD (Buy)**, **Monness Crespi 100 → 90 USD (Sell)** [Fakt]. Tradegate 4. 12. 84,38 EUR (−6,3 %). Dnes 17:20 UTC CFO na GS Financial Services konferenci, 9. 12. Nasdaq konference. Signál 🔴 beze změny | [investingLive](https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/coinbase-stock-slips-as-analysts-trim-targets-and-quantum-fears-rattle-crypto/70650926) |

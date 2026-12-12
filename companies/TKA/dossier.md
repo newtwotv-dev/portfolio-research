@@ -1,6 +1,6 @@
 # thyssenkrupp (TKA) – dossier
 
-_Poslední aktualizace: 9. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [thyssenkrupp (id 5770)](https://web.quartr.com/m/companies/5770) · IR: [thyssenkrupp.com/en/investors](https://www.thyssenkrupp.com/en/investors/calendar)_
+_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [thyssenkrupp (id 5770)](https://web.quartr.com/m/companies/5770) · IR: [thyssenkrupp.com/en/investors](https://www.thyssenkrupp.com/en/investors/calendar)_
 _Poslední deep dive: companies/TKA/deep-dive-v1.md (18. 11. 2026)_
 
 ## Signál
@@ -124,6 +124,7 @@ Steel CMD (28. 9. 2026): střednědobě 1,2 mld.+ EUR adj. EBITDA, většinou ze
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 10. 12. 2026 | DZ Bank | Buy potvrzen, fair value 15 → **13,50 EUR** po výhledu 26/27 (Tracker 12. 12., web; nižší cíl bez změny ratingu) | web (finanznachrichten.de, 10. 12.) |
 | 9. 12. 2026 | DZ Bank (D. Schlamp) | Po výhledu čeká spíš negativní revize odhadů zisku a krátkodobý tlak na cenu. Konsenzus adj. EBIT 26/27 byl ~1,1 mld. EUR vs. guidance 0,6–1,0 mld. Analytik na callu (Jason): po očištění o vyšší odpisy z reverzu impairmentu guidance konsenzus „obepíná“ (~1,15 mld.) [Fakt] | web: [ad-hoc-news 9. 12.](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/thyssenkrupp-aktie-ausblick-enttaeuscht-den-markt/70658600), [Quartr call](https://web.quartr.com/m/sources/s85856574417024685793708) |
 | 3. 12. 2026 | JPM (D. O'Kane) | **Neutral → Overweight, cíl 15,50 → 18,00 EUR** (studie 2. 12., důvod: vyšší ceny oceli v Evropě). V dossieru byl naposled Neutral 12,80 (13. 7.), mezikrok na 15,50 nemáme. Akcie ráno až +4 % (11,57–11,63), zavřela jen ~+1 % (~11,2) [Fakt] | web: [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/thyssenkrupp-aktie-jpmorgan-stuft-auf-overweight-hoch/70608927) |
 | 23. 11. 2026 | Kepler Cheuvreux | Cíl 17 → 14 EUR, Buy (doplněno 1. 12., dosud v dossieru chybělo) | web: [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/thyssenkrupp-aktie-kepler-cheuvreux-senkt-kursziel-auf-14-euro/70569822) |

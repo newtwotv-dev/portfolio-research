@@ -1,6 +1,6 @@
 # TKMS (ThyssenKrupp Marine Systems) (TKMS) – dossier
 
-_Poslední aktualizace: 7. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [TKMS (id 21594)](https://web.quartr.com/m/companies/21594) · IR: [tkms.com/investor-relations](https://www.tkms.com/en/investor-relations)_
+_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [TKMS (id 21594)](https://web.quartr.com/m/companies/21594) · IR: [tkms.com/investor-relations](https://www.tkms.com/en/investor-relations)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -107,6 +107,7 @@ TKMS staví konvenční (nejaderné) ponorky, fregaty a korvety a přes Atlas El
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | GS (Europe Weekly Kickstart) | Defense OW potvrzen v tabulce sektorových doporučení | log 2026-12 · GS 11. 12. (Europe Weekly Kickstart) |
 | 10. 12. 2026 | Gavekal (Gemehl) | Riziko blokační menšiny FR+IT+ES proti financování Ukrajiny z EU po volbách 2027 (nepřímo) | log 2026-12 · Gavekal 10. 12. (Video) |
 | 18. 11. 2026 | mwb research | Buy potvrzeno, cíl 140 EUR. Čeká backlog téměř 30 mld. EUR | web: [Börse Express](https://www.boerse-express.com/news/articles/tkms-aktie-mwb-research-bestaetigt-kaufempfehlung-964436) |
 | 18. 11. 2026 | Tracker | 2. tranše MEKO A-200 DEU, 4 fregaty ~5,3 mld. EUR (16.–17. 11.). Indie P75(I) interní schválení. Bernstein OP 115 EUR. FY výsledky 7. 12. | briefs/alerts/2026-11-18.md |

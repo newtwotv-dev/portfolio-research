@@ -1,6 +1,6 @@
 # CSG (Czechoslovak Group) (CSG) – dossier
 
-_Poslední aktualizace: 7. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [CSG (id 21954)](https://web.quartr.com/m/companies/21954) · IR: [investors.csg.com](https://investors.csg.com/case)_
+_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [CSG (id 21954)](https://web.quartr.com/m/companies/21954) · IR: [investors.csg.com](https://investors.csg.com/case)_
 _Poslední deep dive: [companies/CSG/deep-dive-v1.md](deep-dive-v1.md), 20. 11. 2026 ([Claude Doc](https://claude.ai/artifact/BKYryLXPMitFSxrbgMBk3K))_
 
 ## Signál
@@ -108,6 +108,7 @@ FY 2026: tržby 7,4–7,6 mld. EUR potvrzeny. Adj. operating EBIT marže **cca 2
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | GS (Europe Weekly Kickstart) | Defense OW potvrzen v tabulce sektorových doporučení | log 2026-12 · GS 11. 12. (Europe Weekly Kickstart) |
 | 10. 12. 2026 | Gavekal (Gemehl) | Po francouzských volbách 2027 možná blokační menšina FR+IT+ES proti financování Ukrajiny z EU (reálné, ne základní scénář) – střednědobé riziko poptávky placené z EU | log 2026-12 · Gavekal 10. 12. (Video) |
 | 9. 12. 2026 | GS (Top of Mind, Brands) | Rychlý mír na Ukrajině není základní scénář; zmírnění sankcí by Kongres blokoval | log 2026-12 · GS 9. 12. (Top of Mind) |
 | 24.–25. 11. 2026 (dohledáno 3. 12.) | RBC (Colin Moody) / Barclays (Afonso Osorio) | RBC: Sector Perform, **cíl 18 → 10 EUR**; Barclays: Underweight, **cíl 19 → 8 EUR** (24. 11., teď ověřeno). Důvody článek neuvádí, kontext je snížený výhled EBIT marže 2026 na ~21 % kvůli tlaku na ceny standardní munice. Akcie 1. 12. 9,09 EUR, 52W minimum 8,37 EUR [Fakt] | web: [ad-hoc-news 1. 12.](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/csg-shares-hover-near-52-week-low-as-two-brokers-slash-targets-within-a-week/70572284) |

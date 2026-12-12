@@ -1,6 +1,6 @@
 # Alibaba Group (BABA) – dossier
 
-_Poslední aktualizace: 9. 12. 2026 · Tier: A · Skupina: Čína · Quartr: [Alibaba Group (id 3609)](https://web.quartr.com/m/companies/3609) · IR: [alibabagroup.com](https://www.alibabagroup.com/en-US/ir-financial-reports-quarterly-results)_
+_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Čína · Quartr: [Alibaba Group (id 3609)](https://web.quartr.com/m/companies/3609) · IR: [alibabagroup.com](https://www.alibabagroup.com/en-US/ir-financial-reports-quarterly-results)_
 _Poslední deep dive: [companies/BABA/deep-dive-v1.md](deep-dive-v1.md) (1. 12. 2026, výpočty `valuation-v1.py`) · Claude Doc: [Deep dive: Alibaba Group (BABA) – 1. 12. 2026](https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe)_
 
 ## Signál
@@ -119,6 +119,7 @@ Formální finanční guidance Alibaba nedává. Z FQ1 FY27: růst cloudu má d�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | Gavekal (Miller, Geoeconomic Monitor) | Na G20 v Miami čeká další krátké prodloužení příměří (vyprší 10. 1.), ale NDAA se zákazem Blackwell do Číny ≥18 M a přísnějšími pravidly pro DUV může vyvolat čínskou odvetu; kolaps příměří v 2027 by nepřekvapil | log 2026-12 · Gavekal 11. 12. (Geoeconomic Monitor: Cutting Deals) |
 | 9. 12. 2026 | GS (Top of Mind) / Hawkeye | Dvoustranná většina v Kongresu pro přísnější exportní kontroly čipů do Číny (GS varuje před odvetou); návrh zákazu Blackwellu pro Čínu, ASML varuje před širšími kontrolami | log 2026-12 · GS 9. 12. (Top of Mind), Hawkeye 9. 12. |
 | 9. 12. 2026 | Gavekal (L. Gave, China's Mixed Messages) / Gavekal Dragonomics (Wei He) | L. Gave: Alibaba patří k firmám, které Peking „moc nemá rád“, National Team jí nepomáhal (kupoval hlavně banky); banky jsou rekordně nad trhem a při věrohodné podpoře trhu čeká návrat k průměru = rotaci z bank do tech včetně BABA (podmíněně pozitivní). Wei He: RMB posiluje dál (pomáhá přepočtu tržeb do USD – náš názor). MS Xing 9. 12. jen přeposlal G20 Preview, nic nového | log 2026-12 · Gavekal 9. 12. (China's Mixed Messages), Gavekal Dragonomics 9. 12. |
 | 8. 12. 2026 | MS (L. Wang, G20 Summit Preview) | Čína EW v EM, A-shares > offshore, **Internet UW, Alibaba a Tencent „opatrně, selektivně“** (přístup ke computu, monetizace); sledovat Alibaba Cloud a T-Head, milník BIS (licenční termín pro stávající vzdálený přístup ke computu) **17. 2. 2027**; základ summitu Trump–Si 14.–15. 12. = prodloužení příměří z Busanu. Nic nového k ratingu [Fakt] | log 2026-12 · MS 8. 12. (G20 Summit Preview) |
@@ -168,6 +169,7 @@ Formální finanční guidance Alibaba nedává. Z FQ1 FY27: růst cloudu má d�
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 12. 12. 2026 | **Emise dluhu (program):** 11. 12. Alibaba zřídila program Euro-commercial paper až **2 mld. USD** (krátkodobé směnky do 364 dní, 10 měn vč. CNY a HKD, arranger Barclays, rating S&P, neobchodované, anglické právo; čerpání podle budoucích rozhodnutí) [Fakt]. Rozšiřuje krátkodobé financování capexu (riziko 2 „Capex a FCF“), velikostí ale malé proti hotovosti a bez ředění akcií [Názor]. Akcie 11. 12. **+3,1 % na ~87,8 USD** s čínskými ADR, od weekly +2,9 %; Citi Buy, cíl 160 USD [Fakt]. Gavekal Miller čeká na G20 krátké prodloužení příměří, riziko NDAA [Názor autora]. Signál beze změny 🟡 (⚡ přikoupit platí dál jen pod ~80 USD) | [ad-hoc-news 11. 12.](https://www.ad-hoc-news.de/boerse/news/corporate-news/alibaba-stock-group-establishes-usd-2-billion-funding-program/70665914), log 2026-12 · Gavekal 11. 12. |
 | 7. 12. 2026 | Týdenní souhrn: close 4. 12. 85,38 USD (−5,0 % za týden) je poprvé těsně pod hranicí Buy z deep dive (≤ 85,9 USD, vážený cíl 128,9 = +51 %). Signál beze změny: kvůli rozptylu (−49 % až +170 %), Megaspeed a konci příměří 10.–11. 1. platí ⚡ přikoupit k ~6 % až pod ~80 USD nebo po 🟢 spouštěčích [Názor] | `state/prices.json`, [deep-dive-v1.md](deep-dive-v1.md) |
 | 4. 12. 2026 | Close 3. 12. 87,26 USD (−1,1 %, close 2. 12. 88,24), HK 4. 12. otevření −1 % (85,3 HKD). Inbox: **BCA Sima** (A-shares OW → N, offshore N, Alibaba jménem s AI/cloud potenciálem bez upgradu, pivot až koncem 2027), MS Cross-Asset (MSCI China −19 % YTD), Gavekal C. Gave (bankovní index jako předstihový indikátor obratu úvěru), Hawkeye 2. 12. (MATCH Act, výslech právníka Nvidie). Huang v Senátu 3. 12. bez nového opatření. Signál beze změny, 🔴 spouštěče z deep dive nenastaly | log 2026-12 · BCA 2. 12., MS 1. 12., Gavekal 2. 12.; [gurufocus](https://www.gurufocus.com/news/9238565/chinese-adrs-mostly-fall-as-golden-dragon-index-drops-118-baba-pdd) |
 | 19. 11. 2026 | Onboarding (rychlý dossier) | Tracker |

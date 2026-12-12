@@ -1,6 +1,6 @@
 # Micron Technology (MU) – dossier
 
-_Poslední aktualizace: 9. 12. 2026 · Tier: A · Skupina: Polovodiče · Quartr: [Micron Technology (id 5199)](https://web.quartr.com/m/companies/5199) · IR: [investors.micron.com](https://investors.micron.com)_
+_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Polovodiče · Quartr: [Micron Technology (id 5199)](https://web.quartr.com/m/companies/5199) · IR: [investors.micron.com](https://investors.micron.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -162,6 +162,7 @@ Micron je jeden ze tří globálních výrobců DRAM (z 10–15 hráčů kolem r
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 12. 12. 2026 | Akcie 11. 12. **+6,6 % na 756,75 USD** (od weekly +5,7 %; SOX +4,2 %). Důvody podle webu: konec omezení z CHIPS Act uvolnil buyback z autorizace ~35 mld. USD a první vzorky automotive LPDDR6. Citi Buy potvrzena (cíl neuveden). Gavekal: NDAA zpřísní vývoz Blackwell a DUV do Číny (nepřímé riziko odvety). Signál beze změny, rozhodne FQ1 17. 12. [Fakt/Názor] | [gurufocus 11. 12.](https://www.gurufocus.com/news/9252867), web (Motley Fool, alphastreet 11. 12.), log 2026-12 · Gavekal 11. 12. |
 | 10. 12. 2026 | Akcie 9. 12. **+11,1 % na 739,08 USD** (objem ~48,7 mil.): skončilo dvouleté omezení buybacků z CHIPS Act, firma může čerpat autorizaci >35 mld. USD (tempo neoznámeno). Spouštěč 🟢 „výrazný buyback“ zatím jen jako možnost → signál 🟡 beze změny. Zmínky BCA a Alpine (paměti zranitelné) v Broker views. Alert 10. 12. | [Fool](https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/) |
 | 9. 12. 2026 | Close 8. 12. 665,15 USD (−1,9 %) po snížení cíle Stifelem na 1 000 USD (rating neověřen). Od 9. 12. může začít buyback (autorizace 35,16 mld. USD). Výsledky FQ1 FY27 17. 12. Signál beze změny | prices.json (marketminute, Yahoo Finance live blog) |
 | 8. 12. 2026 | Bernstein snížil na Market Perform (cíl 760 USD), akcie 7. 12. −6,7 % na 678,12 USD (od weekly −5,3 % proti 716,05) [Fakt]. Autorizace buybacku je podle 10-K **35,16 mld. USD** (navýšena 8. 10.), ne 2,2 mld., jak uváděl dossier; nákupy možné od 9. 12., objem a tempo neuvedeny [Fakt, 24/7 Wall St, ověřit v 10-K]. Inbox: SG (marže ~80 % = rekord), MS (DRAM drží, NAND slábne). Signál 🟡 beze změny, rozhodne FQ1 17. 12. | [Fool](https://www.fool.com/investing/2026/12/07/here-is-why-micron-stock-fell-today/), [24/7 Wall St](https://247wallst.com/investing/2026/12/07/micron-can-start-buying-back-up-to-35-billion-of-stock-on-wednesday/), log 2026-12 |

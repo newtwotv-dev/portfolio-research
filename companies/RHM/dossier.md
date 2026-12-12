@@ -1,6 +1,6 @@
 # Rheinmetall (RHM) – dossier
 
-_Poslední aktualizace: 9. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
+_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
 _Poslední deep dive: companies/RHM/deep-dive-v1.md (29. 11. 2026, [Claude Doc](https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx))_
 
 ## Signál
@@ -111,6 +111,7 @@ FY2026: tržby **~13,2 mld. EUR (dřív 13,7–14,2 mld.)**, operating marže **
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | GS (Europe Weekly Kickstart) | Defense OW potvrzen v tabulce sektorových doporučení | log 2026-12 · GS 11. 12. (Europe Weekly Kickstart) |
 | 10. 12. 2026 | Gavekal (Gemehl) / MS (Space) | Gemehl: riziko blokační menšiny FR+IT+ES proti financování Ukrajiny po volbách 2027. MS: suverénní vesmírný program Německa, obrana 2. největší zdroj poptávky po konstelacích (RHM nejmenován) | log 2026-12 · Gavekal 10. 12. (Video), MS 10. 12. (Space) |
 | 4. 12. 2026 | MS (Riggio; citováno v sales) | **OW, PT 1 100 EUR.** De-rating cca −40 % YTD vs. downgrade EPS −18 %, trh ztratil důvěru v cíle [Fakt]; milníky CMD reset, Arminius (>12 mld. EUR), několik kvartálů plnění, obnova potrvá [Názor autora]. Evropská obrana za týden cca +7 %, HF v Evropě přidávají A&D [Fakt] | log 2026-12 · MS (sales) 4. 12. (Global Reflections) |
 | 30. 11. 2026 (doplněno 2. 12.) | UBS / Kepler / Mediobanca | Po CMD: UBS Buy, cíl 1 100 → 1 050 EUR; Kepler 1 453 → 1 074 EUR; Mediobanca Outperform 1 520 EUR [Fakt] | web: [Börse Global](https://www.boerse-global.de/rheinmetall-aktie-ubs-kappt-das-ziel-und-bleibt-bei-buy/847882), [Goldesel](https://goldesel.de/aktien/news/rheinmetall-aktie-analysten-senken-kursziele-nach-gekapptem-2030-umsatzziel) |

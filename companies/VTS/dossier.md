@@ -1,6 +1,6 @@
 # Vitesse Energy (VTS) – dossier
 
-_Poslední aktualizace: 30. 11. 2026 · Tier: A · Skupina: Energie · Quartr: [Vitesse (id 14225)](https://web.quartr.com/m/companies/14225) · IR: [vitesse-energy.com](https://www.vitesse-energy.com)_
+_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Energie · Quartr: [Vitesse (id 14225)](https://web.quartr.com/m/companies/14225) · IR: [vitesse-energy.com](https://www.vitesse-energy.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -106,6 +106,7 @@ VTS jmenovitě v research logu nefiguruje. Níže jen makro kontext ropy a plynu
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | Gavekal (Holland) / GS (Europe Kickstart) | Gavekal: OPEC nemusí 2027 přežít jako významná síla (SAE venku, Irák chce vyšší kvótu) → víc nabídky a dlouhodobě nižší ceny. GS: valuace evropských majors implikují dlouhodobý Brent 76 USD (konsenzus 81–83). Pro VTS negativní [Názor] | log 2026-12 · Gavekal 11. 12., GS 11. 12. |
 | 19. 11. 2026 | Tracker | Southwest IDEAS 18. 11.: produkce ~17 MBOE/d, dividenda 1,75 USD, capex 80–90 mil., hedging ropy ~70 % 2026, >50 % 2027, >40 % 2028 | state.json → pending_mentions · [Quartr](https://web.quartr.com/m/events/789981) |
 | 19. 11. 2026 | GS | GOAL 2027: Brent ⌀ 2027 88 USD (12M cíl 80), komodity N, normalizace energie (nepřímo VTS) | log 2026-11 · GS 19. 11. |
 | 18. 11. 2026 | Hawkeye | WTI −4,8 % na 81,89 USD po nečekaném růstu US zásob, energie nejslabší sektor | log 2026-11 · Hawkeye 18. 11. |

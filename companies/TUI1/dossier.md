@@ -1,6 +1,6 @@
 # TUI AG (TUI1) – dossier
 
-_Poslední aktualizace: 10. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
+_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -106,6 +106,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | GS (Europe Weekly Kickstart) | Travel & Leisure Neutral beze změny; revize EPS sektoru od začátku íránského konfliktu (27. 2.) −21 %, valuace ropných majors implikují Brent 76 USD dlouhodobě (levnější palivo = plus pro TUI) | log 2026-12 · GS 11. 12. (Europe Weekly Kickstart) |
 | 8.–9. 12. 2026 | UBS / konsenzus | UBS Neutral, cíl 9,60 → 8,50 EUR (8. 12., před výsledky). Konsenzus FY 26 upr. EBIT ~1,28 mld. (Visible Alpha) = splněno. **Rozpor** s JPM OW 12,60 EUR | web: [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-gewinn-runter-dividende-rauf-reicht-der-ausblick-2027-fuer-die-wende) |
 | 2. 12. 2026 | JPMorgan | Overweight, cíl 12,20 → 12,60 EUR (před výsledky 9. 12.) | web: [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-mdax-verlierer-des-tages-2026-12-02) |
 | 30. 11. 2026 | MS (kredit) / SG | MS: CDS 248 bp (BB3, z 252), akcie −24 % YTD, v EU screenu „nejdražší CDS vůči akciím“; Zavolock preferuje tituly citlivé na otevření Hormuzu. SG: přes Hormuz teče jen ~17 % normálu produktů, jet fuel cca 40 % nad Brentem, letenky dál zdraží (negativní) | log 2026-11 · MS 30. 11. (Global Credit), SG 30. 11. (Commodity Compass, European Economic Outlook) |
@@ -128,6 +129,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 12. 12. 2026 | Akcie 11. 12. **+2,7 % na 7,442 EUR** (Xetra) s pádem ropy (WTI cca −6 % na ~77 USD, Brent pod 85 USD), od weekly +9,3 %. Jefferies Hold, cíl 7 EUR. Signál beze změny [Fakt] | web (aktiencheck MDAX 11. 12.) |
 | 10. 12. 2026 | **Výsledky FY 26 + výhled FY 27** (9. 12.): upr. EBIT 1 279 mil., výhled FY 27 1,3–1,5 mld., dividenda 0,18 EUR, čistý dluh 1,57 mld.; akcie +9,3 % na 7,44 EUR. Signál 🟡 → 🟢. Aktualizovány sekce Signál, Poslední výsledky, Guidance, Broker views. Alert 10. 12. | [Quartr FY 2026](https://web.quartr.com/m/events/691155), [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-mdax-gewinner-des-tages-2026-12-09) |
 | 5. 12. 2026 | JPM cíl 12,20 → 12,60 EUR (Overweight). Akcie 4. 12. ~6,76 EUR (vnitrodenní). Mein Schiff 3 zpět v provozu od 28. 11. Výsledky FY 9. 12. Signál beze změny | [boerse-express](https://www.boerse-express.com/news/articles/tui-aktie-mein-schiff-3-nimmt-wieder-fahrt-auf-969242) |
 | 21. 11. 2026 | Onboarding (rychlý dossier) | Tracker |

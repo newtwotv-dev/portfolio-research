@@ -1,6 +1,6 @@
 # LVMH (MC) – dossier
 
-_Poslední aktualizace: 6. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
+_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
 _Poslední deep dive: [v1 – 6. 12. 2026](deep-dive-v1.md) (výpočty [valuation-v1.py](valuation-v1.py), Claude Doc: https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs)_
 
 ## Signál
@@ -119,6 +119,7 @@ Kontext H1 2026: tržby 38,6 mld. EUR (+2 % org.), provozní zisk 8,7 mld. (mar�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | GS (Europe Weekly Kickstart) | Luxus: v 2027 jen postupné zotavení tažené exekucí značek, růst sektoru 2027 snížen na 6,3 % (z 7,0 %), nejistota Čína/Korea/Francie; rotace vedení od Richemontu a Cucinelli, Burberry ↑ Buy; sektor Neutral. Sedí na náš 🟡 (pomalé zotavení) | log 2026-12 · GS 11. 12. (Europe Weekly Kickstart) |
 | 7. 12. 2026 | SG (Economics, TA) | Francouzský rozpočet spíš přes čl. 49.3 (menší politické riziko, první hlasování o nedůvěře možné 11. 12.); OAT–Bund 124 bp s technickým prostorem k 113–120 bp; DiversifyEU (EK 9. 12.) zvyšuje riziko čínské odvety (nepřímo, ne jménem) | log 2026-12 · SG 7. 12. (Europe Macro Radar, Technical Analysis) |
 | 7. 12. 2026 | Deutsche Bank / Citi | **DB: Buy → Hold, cíl 590 → 435 EUR** (slabší spotřebitel, ropa, nejasné oživení luxusu; zároveň snížila i Hermès). **Citi: Buy, cíl 530 → 514 EUR** (Čína, Francie, škrt tržeb Q4 26 až 2028). Medián cílů ~472,5 EUR [Fakt] | web: [abcbourse](https://www.abcbourse.com/marches/hermes-et-lvmh-declasses-a-conserver-par-deutsche-bank-qui-reduit-ses-objecti_707207), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/deutsche-bank-steps-back-from-lvmh-as-citi-keeps-the-faith/70655175) |
 | 4. 12. 2026 | Berenberg / konsenzus / GS | **Berenberg Hold, 420 → 350 EUR** ⬇️: Q4 org. −2 p. b., nižší marže, 50% šance na trvalou daňovou přirážku [Fakt]. Konsenzus Zonebourse 491 → **483,47 EUR** (27 analytiků, Accumuler). GS: Consumer P&S YTD ~−7 %, Neutral | web: [Börse Global](https://www.boerse-global.de/lvmh-aktie-berenberg-traut-ihr-nur-noch-350-euro-zu/848454), [Finimize](https://finimize.com/content/berenberg-cut-lvmh-targets-as-luxury-headwinds-pile-up), [Zonebourse](https://www.zonebourse.com/cours/action/LVMH-4669/); log 2026-12 · GS 4. 12. |
