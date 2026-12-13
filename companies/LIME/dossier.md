@@ -105,6 +105,7 @@ FY2026: tržby 1,04–1,10 mld. USD potvrzeny. Adj. EBITDA **253–255 mil. USD 
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | MS (sales) / TD Cowen | MS: retail tax-loss selling v posledních 2 týdnech prosince ohrožuje letošní ztrátové tituly (LIME od IPO ve ztrátě) [Fakt / Názor]. TD Cowen: K-shaped spotřebitel, domácnosti pod 50 tis. USD reálně −4,7 % [Fakt] | log 2026-12 · MS (sales) 11. 12., TD Cowen 10. 12. |
 | 9. 11. 2026 | Jefferies | Buy, 35 USD (potvrzeno) | web: [TipRanks](https://www.tipranks.com/stocks/lime/forecast) |
 | 4. 11. 2026 | Goldman Sachs | Buy, 40 → 37 USD (tlak na marže) | web: [Investing](https://www.investing.com/news/analyst-ratings/goldman-sachs-cuts-neutron-holdings-stock-price-target-on-margin-pressure-93CH-4997876) |
 | 4. 11. 2026 | Needham | Buy, 36 → 29 USD (promo akce Voi) | web: [Investing](https://www.investing.com/news/analyst-ratings/needham-cuts-neutron-holdings-stock-price-target-on-competition-93CH-4998406) |

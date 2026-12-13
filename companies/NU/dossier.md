@@ -114,6 +114,7 @@ Vážený cíl **17,10 USD → ~17,6 % p. a.** vs. požadovaný výnos **14–18
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | GS (EM Kickstart) / Hawkeye | Brazílie −3 % za týden, sazbově citlivé tituly cca −4,3 %, fiskální obavy trvají; IPCA listopad 4,82 % r/r (nad odhady). Mexiko OW, komerční úvěry se otáčejí k růstu [Fakt] | log 2026-12 · GS 11. 12. (EM Weekly Kickstart), Hawkeye 11. 12. |
 | 9. 12. 2026 | GS (Top of Mind) | Skepse k brazilskému fiskálu (dluh cca 84 % HDP), toky z akciových fondů do Brazílie do minusu, BRL s rizikovou prémií | log 2026-12 · GS 9. 12. (Top of Mind) |
 | 4. 12. 2026 | MS (Hermann, Quelch, Gupta; Beyond Payments: The Race to Own the Customer) | Nubank je mezi blue-chip klienty Wise Platform (spolu s Itaú, Monzo, N26), přeshraniční převody tedy outsourcuje [Fakt]. V peer srovnání neobank má nejvíc aktivních klientů na zaměstnance (cca 10–11 tis. FY23–25 vs. Revolut a Chime cca 5–6 tis.) a na zaměstnance podpory (cca 32 tis. FY25 vs. Revolut cca 15 tis.) [Fakt, odečteno z grafu s. 41]. Rating ani cíl k NU report nedává. Pro tezi nízkonákladového modelu je to nezávislé potvrzení [Názor]. | log 2026-12 · MS 4. 12. (Beyond Payments) |
 | 30. 11. 2026 | BofA | Cíl 12 → 11 USD, **Underperform** potvrzen | web: [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-nu-nyse-nu-stock-price-target-cut-by-bank-of-america-2026-11-30/) |

@@ -105,6 +105,7 @@ FY2026 tržby z produktů **410–420 mil. USD (potvrzeno)**, tedy implikovaný 
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | MS (sales) / TD Cowen | MS: retail tax-loss selling sílí v posledních 2 týdnech prosince (tlak na letošní ztrátové tituly), HF zároveň nakupovaly biotech. TD Cowen: autorizace PDUFA vyprší 30. 9. 2027, průzkum stability FDA 44 % vs. 34 % [Fakt] | log 2026-12 · MS (sales) 11. 12., TD Cowen 10. 12. |
 | 23. 11. 2026 | Mizuho | Downgrade Outperform → **Neutral**, cíl 11 → 7 USD; plíce menší, škrt i melanomu kvůli amsoki-cel (potvrzeno [Investing.com](https://www.investing.com/news/analyst-ratings/mizuho-cuts-iovance-biotherapeutics-stock-rating-on-lung-data-concerns-93CH-5044559)) | web, Tracker 24. 11. |
 | 17. 11. 2026 | GS (US Equity Outlook) | Biopharma pozitivně (rotace z AI infrastruktury). Nepřímo | log 2026-11 · GS 17. 11. |
 | 17. 11. 2026 | JPM (Economic Research) | Vyšší diskontní sazby obecně tlačí růstové tituly (IOVA, GUTS, AQST). Nepřímo | log 2026-11 · JPM 17. 11. |

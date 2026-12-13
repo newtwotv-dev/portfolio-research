@@ -106,6 +106,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | MS (sales) / GS / Hawkeye | MS sales: rekordní výsledky lodí podpořily střed guidance FY27 underlying EBIT 1,4 mld. EUR (nové jen potvrzení), evropský cestovní ruch +3 % za týden [Fakt]. GS Oil Analyst: drahé frachty drží dražší produkty a jet fuel se normalizuje až v pol. 2027 → úleva na palivu se zpožděním [Odhad autora]. WTI za týden −7,5 %, aerolinky 11. 12. nahoru [Fakt] | log 2026-12 · MS (sales) 11. 12., GS 11. 12. (Oil Analyst), Hawkeye 11. 12. |
 | 11. 12. 2026 | GS (Europe Weekly Kickstart) | Travel & Leisure Neutral beze změny; revize EPS sektoru od začátku íránského konfliktu (27. 2.) −21 %, valuace ropných majors implikují Brent 76 USD dlouhodobě (levnější palivo = plus pro TUI) | log 2026-12 · GS 11. 12. (Europe Weekly Kickstart) |
 | 8.–9. 12. 2026 | UBS / konsenzus | UBS Neutral, cíl 9,60 → 8,50 EUR (8. 12., před výsledky). Konsenzus FY 26 upr. EBIT ~1,28 mld. (Visible Alpha) = splněno. **Rozpor** s JPM OW 12,60 EUR | web: [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-gewinn-runter-dividende-rauf-reicht-der-ausblick-2027-fuer-die-wende) |
 | 2. 12. 2026 | JPMorgan | Overweight, cíl 12,20 → 12,60 EUR (před výsledky 9. 12.) | web: [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-mdax-verlierer-des-tages-2026-12-02) |

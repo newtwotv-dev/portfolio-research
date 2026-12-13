@@ -105,6 +105,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | TD / GS / Hawkeye | TD resetovala prognózy BTC/ETH a snížila PT u 5 DAT firem kvůli kvantovým rizikům, obnova podmíněná kvantově odolným zabezpečením; TD Cowen: stablecoiny v reálné ekonomice +48 % r/r, CLARITY Act katalyzátor 2027 [Fakt / Názor autora]. GS: BTC YTD −46 % (nejhorší aktivum). BTC za týden +3,7 % na ~46,9 tis. USD, dál pod hranicí 55–60 tis. [Fakt] | log 2026-12 · TD (sales) 11. 12., TD Cowen 10. 12., GS 11. 12. (US Weekly Kickstart), Hawkeye Recap 12. 12. |
 | 9. 12. 2026 | Hawkeye | +8,84 % (nejlepší v S&P 500): karetní odměny rozšířené o akcie a ETF, připojení k závazku k postkvantové bezpečnosti; Cboe zkoumá tokenizované cenné papíry s Ondo (konkurence) | log 2026-12 · Hawkeye 9. 12. |
 | 7. 12. 2026 | Hawkeye Terminal | **COIN +7,9 %**, nejlepší titul S&P 500 (prodloužení licence v Lucembursku, podpora iniciativy za bezpečnost bitcoinu). Close 7. 12. 98,55, 8. 12. 98,67 USD (+0,1 %) [Fakt] | log 2026-12 · Hawkeye 7. 12. |
 | 4. 12. 2026 | GS (Snider, US strategie) | Mezi 10 nejhoršími v S&P za týden: −15 % (3M −49 %, 6M −40 %, 12M −65 %), kap. 26 mld. USD, konsenzus EPS 2027 +1 917 %, fwd P/E 67× [Fakt]; Bitcoin −39 % YTD = nejhorší aktivum roku [Fakt] | log 2026-12 · GS 4. 12. (US Weekly Kickstart) |

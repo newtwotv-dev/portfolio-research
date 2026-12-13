@@ -107,6 +107,7 @@ Pfizer je jedna z největších farmaceutických firem světa s tržbami ~63 mld
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | HSBC (client feedback) | Klienti rozděleni před guidance 2028 (15. 12.): EU LO vidí „kitchen-sink“ dno (trough EPS cca 2,25 USD ve 2H28/1H29, 13–14×) a podceněný pipeline (VEGF bispecifika, atirmocyclib, MEVPRO1 v 1Q); US L/S nevěří v páky obratu a vadí jim změna ve vedení financí [Názor klientů]. Nejde o změnu ratingu HSBC (Buy, TP 35) | log 2026-12 · HSBC 11. 12. (Around the clients) |
 | 10. 12. 2026 | HSBC (Kumar) | **Upgrade Hold → Buy, cíl 30 → 35 USD** (+21 % z 28,92). Trh podle HSBC nedává nic za návrat k růstu, konsenzus podceňuje onkologii (atirmociclib, VEGF bispecifikum) a tilrekimig, obezita (VESPER-4/5, 4Q27) jen opce; EPS 2028e +9 % nad konsenzem, div. výnos 6,1 %, LOE 30 % tržeb 2028. **Rozpor** s GS 13F/HFTM (podvážení, shorty) a MS EW | log 2026-12 · HSBC 10. 12. (Healthcare in 2027); [Investing.com](https://www.investing.com/news/stock-market-news/hsbc-upgrades-astrazeneca-pfizer-gsk-and-novartis-to-buy-5079939) |
 | 9. 12. 2026 | GS (Top of Mind) | Změny cen léků (Medicare vyjednávání, uzákonění MFN) téměř jistě součástí zdravotní dohody demokratů s Trumpem v 2027 | log 2026-12 · GS 9. 12. (Top of Mind) |
 | 30. 11. 2026 | Jefferies | Cíl 36 → 37 USD | web: [MarketScreener](https://www.marketscreener.com/news/jefferies-adjusts-pfizer-price-target-to-37-from-36-ce7851ded18ef220) |

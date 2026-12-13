@@ -106,6 +106,7 @@ VTS jmenovitě v research logu nefiguruje. Níže jen makro kontext ropy a plynu
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | GS / MS (sales) / TD / Hawkeye | GS Oil Analyst: frachty cca 15 USD/bbl drží širší Brent–WTI (horší relativní realizace WTI); GS ToM: Brent 1Q27 96 beze změny, NYMEX plyn 3,97 → 2,95 v 1Q27. MS McDermott: US Energy Majors & E&Ps → In-Line (šok nabídky odeznívá) vs. TD Parham: ropa před plynem v 2027, soukromé firmy +94 ropných souprav. WTI 11. 12. −6,05 % na 76,95, za týden −7,5 % [Fakt / Názor autora] | log 2026-12 · GS 11. 12. (Oil Analyst, ToM), MS (sales) 11. 12., TD (sales) 11. 12., Hawkeye 11. 12. |
 | 11. 12. 2026 | Gavekal (Holland) / GS (Europe Kickstart) | Gavekal: OPEC nemusí 2027 přežít jako významná síla (SAE venku, Irák chce vyšší kvótu) → víc nabídky a dlouhodobě nižší ceny. GS: valuace evropských majors implikují dlouhodobý Brent 76 USD (konsenzus 81–83). Pro VTS negativní [Názor] | log 2026-12 · Gavekal 11. 12., GS 11. 12. |
 | 19. 11. 2026 | Tracker | Southwest IDEAS 18. 11.: produkce ~17 MBOE/d, dividenda 1,75 USD, capex 80–90 mil., hedging ropy ~70 % 2026, >50 % 2027, >40 % 2028 | state.json → pending_mentions · [Quartr](https://web.quartr.com/m/events/789981) |
 | 19. 11. 2026 | GS | GOAL 2027: Brent ⌀ 2027 88 USD (12M cíl 80), komodity N, normalizace energie (nepřímo VTS) | log 2026-11 · GS 19. 11. |

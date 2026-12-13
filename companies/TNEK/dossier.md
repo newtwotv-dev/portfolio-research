@@ -101,6 +101,7 @@ Q3 2026 (první čtvrtletka po IPO) zatím nedohledána. DART nebyl z tohoto bě
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | GS (EM Kickstart) / MS (sales) | Korea −5 % za týden, zahraniční odliv −4,8 mld. USD (za rok −153,9 mld.), KOSPI v pátek −5,4 %; GS dál OW s cílem 7 500 [Fakt]. Slábnoucí retail a páka je nepříznivá hlavně pro KOSDAQ small caps [Názor] | log 2026-12 · GS 11. 12. (EM Weekly Kickstart), MS (sales) 11. 12. |
 | 11. 12. 2026 | GS (Korea Weekly Kickstart) | KOSPI −3,4 % za týden s odlivem zahraničních investorů; korejský retail slábne (maržové úvěry na úrovni 10/2025, peníze odcházejí do US akcií), trh drží buybacky a penzijní fondy – nepříznivé pro retailem tažené KOSDAQ small caps | log 2026-12 · GS 11. 12. (Korea Weekly Kickstart) |
 | 10. 12. 2026 | Robeco | Pozitivní na Koreu (Value-up, nízké valuace), ale v bear case imploze AI capexu nese největší ránu Korea a Tchaj-wan | log 2026-12 · Robeco 10. 12. |
 | 1.–2. 12. 2026 | Korea Investment & Securities (přes tisk) | TNEK „druhá volba“ v korejském dodavatelském řetězci Bloom Energy; tržby 2027E 108 mld. KRW (+130,6 %), EBIT 21,4 mld. KRW [Fakt]. Přímá role TNEK u SpaceX/Bloom nepotvrzena | web: [WideDaily](https://www.widedaily.com/news/articleView.html?idxno=305250), [JobPost](https://www.job-post.co.kr/news/articleView.html?idxno=242261) |

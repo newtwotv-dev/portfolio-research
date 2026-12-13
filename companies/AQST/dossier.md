@@ -111,6 +111,7 @@ Guidance 2026 beze změny: tržby 46–50 mil. USD, adj. EBITDA −30 až −35 
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 11. 12. 2026 | MS (sales) / TD Cowen | MS: retail tax-loss selling v posledních 2 týdnech prosince. TD Cowen: autorizace PDUFA vyprší 30. 9. 2027 (po PDUFA Anaphylm 16. 3. 2027, takže bez přímého dopadu) [Fakt / Názor] | log 2026-12 · MS (sales) 11. 12., TD Cowen 10. 12. |
 | 10/2026 | Konsenzus 9 analytiků | Strong Buy, průměrný cíl 9,33 USD | [StockAnalysis](https://stockanalysis.com/stocks/aqst/statistics/) |
 | 2/2026 | William Blair | CRL odsouvá konkurenci neffy o rok i víc a prodlužuje náskok ARS | [Benzinga](https://www.benzinga.com/news/fda/26/02/50309975/whats-going-on-with-aquestive-therapeutics-stock-after-fda-update-for-lead-allergic-treatment) |
 | 6/2025 | Oppenheimer | Outperform, cíl snížen z 15 na 7 USD | [TipRanks/The Fly](https://www.tipranks.com/news/the-fly/aquestive-therapeutics-price-target-lowered-to-7-from-15-at-oppenheimer-thefly) |
