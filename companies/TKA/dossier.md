@@ -1,7 +1,7 @@
 # thyssenkrupp (TKA) – dossier
 
 _Poslední aktualizace: 13. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [thyssenkrupp (id 5770)](https://web.quartr.com/m/companies/5770) · IR: [thyssenkrupp.com/en/investors](https://www.thyssenkrupp.com/en/investors/calendar)_
-_Poslední deep dive: companies/TKA/deep-dive-v2.md (13. 12. 2026; předchozí v1 18. 11. 2026)_
+_Poslední deep dive: companies/TKA/deep-dive-v2.md ([Claude Doc](https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS), 13. 12. 2026; předchozí v1 18. 11. 2026)_
 
 ## Signál
 
@@ -16,7 +16,7 @@ _Poslední deep dive: companies/TKA/deep-dive-v2.md (13. 12. 2026; předchozí v
 | 30. 11. 2026 | ⚡ Ke zvážení: redukovat (teze 🟡), část před 8. 12. | Cena 11,065 EUR (close 27. 11.) zpět nad spouštěčem ~10,4 EUR při stejných fundamentech → vážený výnos ~8 % p. a. < laťka 12–15 %; pozice 12,9 % vs. rámec 5–8 %. Pauza z 21. 11. tím končí [Odhad/Názor] | briefs/portfolio/2026-11-30.md, deep-dive-v1 |
 | 4. 12. 2026 | ⚡ Ke zvážení: redukovat (teze 🟡), beze změny (přehodnoceno) | JPM (O'Kane) Neutral → **Overweight, cíl 18 EUR** (vyšší ceny oceli v EU). Je to názor brokera, ne data. Cíl 18 EUR leží mezi naším base (12,00) a bull (20,40) scénářem, scénáře se nemění, dokud nevyjde FY 8. 12. Cena ~11,2 EUR (+~1 % od weekly) je nad spouštěčem ~10,4, pozice 12,8 % nad rámcem 5–8 %. Logika „menší část před 8. 12.“ (snížit riziko eventu) platí. Upgrade ale zvyšuje šanci, že výsledky překvapí nahoru. [Názor] | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/thyssenkrupp-aktie-jpmorgan-stuft-auf-overweight-hoch/70608927), deep-dive-v1 |
 | 9. 12. 2026 | 🔴 Teze oslabena + ⚡ Ke zvážení: redukovat (k ~7–8 %, ne do výprodeje) | FY 2025/26 OK, ale výhled 26/27: FCF před M&A −0,7 až −0,4 mld. (střed pod Vyvrátí −0,5), EBITDA oceli 0,5–0,7 mld. (střed na laťce 0,6, Q4 jen 12 mil.), oddělení oceli bez termínu; adj. EBIT 0,6–1,0 mld. vs. konsenzus ~1,1 mld. (část optická: vyšší odpisy po reverzu impairmentu). Akcie −10,9 % na 9,95 EUR, pod spouštěčem ~10,4, ale fundamenty horší → redukce při odrazu, velikost po deep dive v2 [Názor] | [Quartr FY 25/26](https://web.quartr.com/m/events/722119), briefs/alerts/2026-12-09.md |
-| 13. 12. 2026 | 🔴 Teze oslabena + ⚡ Ke zvážení: redukovat k ~8 % (postupně, při odrazu nad ~10,8–11 EUR) | Deep dive v2: scénáře 5,45 / 11,82 / 19,35 EUR (30/50/20, z 25/50/25), vážená cena 11,41 EUR → ~7 % p. a. vs. 12–15 % při 10,31 EUR. FCF 26/27 pod Vyvrátí, holdingová net cash ~1,96 mld. (v1 2,7–2,9), cost base holdingu ~0,22 mld.; plus: spin-off oceli s menšinovým podílem TKA zahájen, penze 4,70 mld. Laťka 9,3–9,6 EUR, pod ~9,5 redukci pozastavit. Pozice 12,3 %, rodina 17,1 % [Názor] | companies/TKA/deep-dive-v2.md |
+| 13. 12. 2026 | 🔴 Teze oslabena + ⚡ Ke zvážení: redukovat k ~8 % (postupně, při odrazu nad ~10,8–11 EUR) | Deep dive v2: scénáře 5,45 / 11,82 / 19,35 EUR (30/50/20, z 25/50/25), vážená cena 11,41 EUR → ~7 % p. a. vs. 12–15 % při 10,31 EUR. FCF 26/27 pod Vyvrátí, holdingová net cash ~1,96 mld. (v1 2,7–2,9), cost base holdingu ~0,22 mld.; plus: spin-off oceli s menšinovým podílem TKA zahájen, penze 4,70 mld. Laťka 9,3–9,6 EUR, pod ~9,5 redukci pozastavit. Pozice 12,3 %, rodina 17,1 % [Názor] | companies/TKA/deep-dive-v2.md, [Claude Doc](https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS) |
 
 ## Pozice
 

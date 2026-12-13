@@ -353,6 +353,6 @@ Beze změny od v1, s jedním doplněním: **TKA sama za 14 měsíců provedla dv
 ## Uložení (krok 15)
 
 - Uloženo: `companies/TKA/deep-dive-v2.md`.
-- Zbývá (hlavní běh): Claude Doc „Deep dive: thyssenkrupp (TKA) – 13. 12. 2026“, aktualizace dossieru (signál, historie signálu, scénáře, Potvrdí/Vyvrátí, KPI, katalyzátory, Deník změn, odkaz na v2), `universe.yaml → last_deep_dive: 2026-12-13`, odebrat TKA ze `refresh_queue` a přidat nový záznam (since: deep-dive-v2).
+- Claude Doc: [Deep dive thyssenkrupp (TKA) v2 – 13. 12. 2026](https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS). Dossier (signál, historie, Potvrdí/Vyvrátí, Deník změn), universe.yaml (last_deep_dive 2026-12-13) a refresh_queue (v3 po Q1 26/27, 11. 2. 2027) aktualizovány.
 
 [Analýza uložena: companies/TKA/deep-dive-v2.md]
