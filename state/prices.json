@@ -11,7 +11,7 @@
     "BABA": 87.85,
     "SOFI": 12.74,
     "PFE": 27.82,
-    "VTS": 13.69,
+    "VTS": 12.7,
     "MC": 388.0,
     "TKA": 10.31,
     "RHM": 811.0,
@@ -60,6 +60,7 @@
     "close_9_12": "Tracker 10. 12. (pomocný agent): S&P 500 7 258,07 (+0,01 %), Nasdaq 24 063,38 (+0,16 %), DAX 25 975,26 (+0,84 %), MDAX +1,63 %, STOXX 600 656,02 (+0,43 %), US 10Y ~4,94 %, BTC ~50,3 tis. USD (+6 %), WTI 82,18. Pohyby přes 8 %: MU +11,1 % (konec omezení buybacku z CHIPS Act), TUI1 +9,3 % (FY26 + výhled FY27, dividenda +80 %), COIN +8,8 % (BTC +6 %), NU +8,5 % (buyback po Investor Day). CSG Praha 207 CZK (+0,5 %) vs. Amsterdam 8,346 EUR (−2,4 %).",
     "close_10_12": "Pomocný agent 11. 12.: historie cen (stooq, Yahoo API) blokována, ceny ze zpráv; zdroje v briefs/alerts/2026-12-11.md a v Tracker poznámce state.json.",
     "close_11_12": "Tracker 12. 12.: opravy předchozích close podle zdrojů – VST 10. 12. 131,62 (trefis; v prices bylo 137,04), PFE 10. 12. ~28,05, NU 12,23, COIN 100,59, TKA 10. 12. 10,42, TNEK 10. 12. 21 350 (22 000 byl close 2. 12.). KOSPI 11. 12. 5 064,32 (−5,36 % podle seoul.co.kr; GS: −3,4 % za týden), KOSDAQ 707,88. WTI cca −6 % na ~77 USD, Brent pod 85 USD. STOXX 600 ~643 (−0,7 %). Zdroje: ceoeconomy.com, marketbeat, gurufocus, robinhood, heygotrade, aktiencheck, finanznachrichten, abcbourse, npinvestor, patria, themarker, biggo, kurzy.cz (ČNB).",
-    "weekly_14_12": "Týdenní souhrn 14. 12.: ceny k close 11. 12. (pátek), kurzy ČNB 11. 12. (fixing 14. 12. až 14:30). Doplněno pomocným agentem: IBKR, RHM, TKCC, LIME, SPYY (NAV), CSPX (NAV). SPYY dřív 285,08 bylo zastaralé (NAV 11. 12. 278,72 EUR)."
+    "weekly_14_12": "Týdenní souhrn 14. 12.: ceny k close 11. 12. (pátek), kurzy ČNB 11. 12. (fixing 14. 12. až 14:30). Doplněno pomocným agentem: IBKR, RHM, TKCC, LIME, SPYY (NAV), CSPX (NAV). SPYY dřív 285,08 bylo zastaralé (NAV 11. 12. 278,72 EUR).",
+    "oprava_vts_14_12": "VTS 12,70 USD = close 11. 12. (IR Vitesse, −7,2 %); dřívější 13,69 bylo zastaralé. Deep dive VTS v1."
   }
 }

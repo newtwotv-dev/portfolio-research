@@ -1,15 +1,16 @@
 # Vitesse Energy (VTS) – dossier
 
-_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Energie · Quartr: [Vitesse (id 14225)](https://web.quartr.com/m/companies/14225) · IR: [vitesse-energy.com](https://www.vitesse-energy.com)_
-_Poslední deep dive: zatím ne_
+_Poslední aktualizace: 14. 12. 2026 · Tier: A · Skupina: Energie · Quartr: [Vitesse (id 14225)](https://web.quartr.com/m/companies/14225) · IR: [vitesse-energy.com](https://www.vitesse-energy.com)_
+_Poslední deep dive: [v1 – 14. 12. 2026](deep-dive-v1.md) · [Claude Doc](https://claude.ai/artifact/9BuFddieGTfVpvEYRcSDBw)_
 
 ## Signál
 
-**Aktuální:** 🟡 **Sledovat:** Q3 2026 bylo provozně slabší (produkce −7 % r/r, ropa −14 %, FCF 9,4 mil. USD nepokryl dividendu ~18,7 mil.) a páka 1,3x je nad cílem 1x. Proti tomu stojí hedging ropy do 2030 (swapy ~68 USD), akvizice v DJ Basin pod 3x EBITDA a dividendový výnos ~12 % při 14,55 USD, tedy těsně nad 52W minimem. Banky přitom čekají normalizaci ropy v 2027. Do deep dive bez akčního signálu. [Názor] · _od 20. 11. 2026_
-**Co by ho zvrátilo:** 🟢 Q4 s plným kvartálem DJ Basin a zrychlením vrtů: FCF po capexu pokryje dividendu, páka klesne k 1x nebo níž, guidance 2027 aspoň drží produkci při capexu ~80–90 mil. USD a WTI drží nad ~75 USD. 🔴 Další snížení dividendy, FCF pod dividendou i v Q4/Q1, páka nad ~1,5x, pokles produkce pod ~16 MBOE/d nebo WTI trvale kolem 65–70 USD (GS cíl konce 2027) při odbíhajících hedgích.
+**Aktuální:** 🔴 **Teze oslabena** + ⚡ **ke zvážení vystoupit nebo redukovat na polovinu** (deep dive v1). FCF po capexu kryje dividendu 1,75 USD trvale pod 100 % (2025 ~54 %, 9M 2026 ~68 %). Hedge zamyká ~57 % ropy 2027 za 68,42 USD a ~47 % 2028 za 71,63 USD. Break-even WTI pro krytí dividendy je ~89 USD (2027) a ~81 USD (2028). Dividenda se platí z revolveru a páka roste (base: 1,4× koncem 2028). Scénáře 7,20 / 14,04 / 19,39 USD (30/50/20), vážený 13,06 USD vč. dividend = ~1,4 % p. a. proti požadovaným 12–14 %. Laťka pod ~10,0–10,4 USD, Buy pod ~8,7 USD. Rámec pozice 0–1 % (dnes ~2,0 %). [Názor/Odhad, `deep-dive-v1.md`, `valuation-v1.py`] · _od 14. 12. 2026_
+**Co by ho zvrátilo:** 🟢 guidance 2027 (1. 3. 2027) s FCF krytím dividendy při stripu a pákou ≤ 1,1×, nabídka na převzetí, WTI trvale nad ~85 USD, cena pod ~10 USD. 🔴 dál: škrt dividendy, páka ≥ 1,4–1,5×, snížení borrowing base, akvizice v akciích, produkce pod 16 MBoe/d.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
+| 14. 12. 2026 | 🔴 Teze oslabena + ⚡ vystoupit/redukovat ke zvážení (deep dive v1) | Dividenda nekrytá FCF ani při WTI ~77, hedge pod break-even, páka roste; vážený výnos ~1,4 % p. a. vs. 12–14 % | [deep-dive-v1.md](deep-dive-v1.md) |
 | 20. 11. 2026 | 🟡 Sledovat | Onboarding. Dividenda 1,75 USD drží, hedging do 2030, ale FCF Q3 pod dividendou, páka 1,3x a medvědí konsenzus bank na ropu 2027. Výchozí stav do deep dive | [Quartr Q3 2026](https://web.quartr.com/m/events/723851) |
 
 ## Pozice
@@ -52,9 +53,11 @@ Vitesse kupuje menšinové pracovní podíly ve vrtech, které vrtají a provozu
 
 | Scénář | Pravděpodobnost | Cílová cena | Klíčový předpoklad |
 |---|---|---|---|
-| Bear | – | – | doplní deep dive |
-| Base | – | – | doplní deep dive |
-| Bull | – | – | doplní deep dive |
+| Bear | 30 % | 7,20 USD | WTI 60/58, dividenda od 2028 1,00, čistý dluh 237 mil. (1,7×), 3,5× EBITDA 2029 |
+| Base | 50 % | 14,04 USD | WTI 76/70 (GS cesta), dividenda držena na dluh, čistý dluh 226 mil. (1,4×), 4,5× EBITDA |
+| Bull | 20 % | 19,39 USD | WTI 88/82, dividenda téměř krytá, čistý dluh 189 mil., 5,0× EBITDA |
+
+Cíl k 12/2028 vč. vyplacených dividend. Vážený 13,06 USD (+3 % za 2 roky, ~1,4 % p. a.). Laťka 12–14 % p. a. pod ~10,0–10,4 USD, Buy pod ~8,7 USD. [Odhad, `valuation-v1.py`]
 
 **Potvrdí:** Q4 2026 (1. 3. 2027) s FCF nad dividendou a pákou ≤1x, guidance 2027 „flat to modestly higher“ při podobném capexu, LOE zpět pod ~11 USD/Boe, další akretivní akvizice bez emise akcií. · **Vyvrátí:** další škrt dividendy, páka nad ~1,5x, produkce pod 16 MBOE/d, akvizice placené akciemi pod NAV, WTI trvale pod ~70 USD. [Názor]
 
@@ -129,6 +132,7 @@ VTS jmenovitě v research logu nefiguruje. Níže jen makro kontext ropy a plynu
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 14. 12. 2026 | **Deep dive v1** (na povel z chatu): 🔴 + ⚡ vystoupit/redukovat ke zvážení; scénáře 7,20/14,04/19,39 USD (30/50/20), vážený 13,06 USD ~1,4 % p. a.; break-even WTI pro dividendu ~89 (2027) / ~81 (2028); close 11. 12. **12,70 USD (−7,2 %, nové 52W minimum)**, prices.json opraven z 13,69; insideři za 12M čistě prodávají (9,4 vs. 2,0 mil. USD); do refresh_queue (2. 3. 2027) | [deep-dive-v1.md](deep-dive-v1.md), [IR](https://ir.vitesse-vts.com/stock-data/quote), [Massive](https://massive.com/quote/vts) |
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Deep dive – onboarding |
 | 20. 11. 2026 | Novinky od 18. 11.: bez firemních zpráv. Close 19. 11. 14,55 USD (−0,4 %), 18. 11. 14,61 USD. Těsně nad 52W minimem 14,40 | [Yahoo](https://finance.yahoo.com/quote/VTS?p=VTS) |
 | 30. 11. 2026 | OPEC+ 29. 11.: kvóty na 2027 nestanovil (rozhodnutí do 6. 6. 2027), dobrovolné škrty 7 zemí podle neověřených zpráv beze změny; ropa v pondělí v Asii jen mírně (WTI ~83 USD, listopad ~−20 %). Nejistota nabídky 2027 trvá, signál beze změny | [digg/OPEC](https://digg.com/world-business/lh71mxdw), [tradersagency](https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets), [Business Recorder](https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports) |
