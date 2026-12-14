@@ -1,16 +1,17 @@
 # TKMS (ThyssenKrupp Marine Systems) (TKMS) – dossier
 
-_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [TKMS (id 21594)](https://web.quartr.com/m/companies/21594) · IR: [tkms.com/investor-relations](https://www.tkms.com/en/investor-relations)_
-_Poslední deep dive: zatím ne_
+_Poslední aktualizace: 14. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [TKMS (id 21594)](https://web.quartr.com/m/companies/21594) · IR: [tkms.com/investor-relations](https://www.tkms.com/en/investor-relations)_
+_Poslední deep dive: [v1 – 14. 12. 2026](deep-dive-v1.md) · [Claude Doc](https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm)_
 
 ## Signál
 
-**Aktuální:** 🟡 **Sledovat (s pozitivním sklonem, potvrzeno po výsledcích FY 25/26):** Rok splnil horní konec zvýšené guidance: tržby **2,697 mld. EUR (+24 %)**, adj. EBIT **176 mil. (+35 %), marže 6,5 %**, ve 4Q dokonce 8,2 %. Ponorky se otočily (marže 1,4 → 5,1 %), FCF **304 mil. EUR** a první dividenda **0,70 EUR** (výplatní poměr 42 %). Backlog k 30. 9. **24,6 mld. EUR (+35 %)**, k tomu 2. tranše F128 (~4 mld.) v 1Q 26/27. [Fakt, [Quartr](https://web.quartr.com/m/documents/4277587)] Výhled **FY 26/27 je smíšený**: marže **>7 %** znamená střednědobý cíl o rok dřív (bod „Potvrdí“), tržby ale jen **+2 až +5 %** proti dosavadnímu tempu a střednědobému ~10 % (bod 🟢 „růst tržeb nad 10 %“ nesplněn). Capex vyskočí na ~300 mil. EUR (Wismar). Nové střednědobé cíle až na CMD 9.–10. 6. 2027. Kanada, Indie ani F127 zatím podepsané nejsou. Do deep dive (první ve frontě) bez akčního signálu. [Názor] · _od 7. 12. 2026_
-**Co by ho zvrátilo:** 🟢 podpis Kanady (až 12 ponorek) nebo Indie P75(I), marže FY 26/27 viditelně nad 7 % v 1H a důkaz, že zpomalení tržeb je jen timing (F128, 212CD náběh). 🔴 marže zpět pod 6 %, pomalejší konverze backlogu na tržby (FY 26/27 pod +2 %), ztráta Kanady, odklad nebo zmenšení F127, problémy s náběhem Wismaru, prodej podílu thyssenkruppu (51 %) do trhu.
+**Aktuální:** 🟡 **Sledovat: držet, nepřikupovat** (deep dive v1). Vážený cíl **98,1 EUR** k 12/2028 (bear 56,6 / base 99,2 / bull 137,2 EUR, 25/50/25) = **~6,8 % p. a.** proti požadovaným **11–13 %**. Laťku splňuje cena pod ~77–80 EUR, hranice Buy ~65 EUR. Cena 86 EUR už počítá s Kanadou i Indií (reverse DCF: ~14 % růst tržeb ročně do FY 32/33 při 9% marži). Edge je v marži, ne v růstu tržeb, který brzdí kapacita. Přímá váha 4,1 % je v rámci 3–5 %, **efektivní expozice přes TKA ~9,4 %** je nad rámcem ~8 %. Řešit přes redukci TKA (TKA v2), ne přes TKMS. ⚡ přikoupit ke zvážení až pod ~77 EUR nebo po podpisu Kanady/Indie s marží Q1 ≥ 7 %. [Názor/Odhad, `deep-dive-v1.md`, `valuation-v1.py`] · _od 14. 12. 2026_
+**Co by ho zvrátilo:** 🟢 podpis Kanady i Indie před CMD, Q1 26/27 s marží ≥ 7 % a CMD (9.–10. 6. 2027) s cíli ~10 % růstu a marže ≥ 9 %; cena pod ~77 EUR. 🔴 marže pod 6,5 %, Kanada otevře jednání s Hanwhou, odklad Indie za CMD, overrun na legacy ponorkách nebo ve Wismaru, prodej balíku thyssenkruppu do trhu.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
 | 19. 11. 2026 | 🟡 Sledovat | Onboarding. Rekordní zakázky (fregaty ~5,3 mld. EUR), backlog nad 25 mld. EUR, zvýšená guidance, ale nízká marže a FCF −204 mil. EUR za 9M. Výchozí stav do deep dive | [Quartr Q3 25/26](https://web.quartr.com/m/events/401350), briefs/alerts/2026-11-18.md |
+| 14. 12. 2026 | 🟡 Sledovat: držet, nepřikupovat (deep dive v1) | Vážený výnos ~6,8 % p. a. vs. 11–13 %; cena už počítá s Kanadou i Indií; edge jen v marži. Efektivní expozice přes TKA ~9,4 % | [deep-dive-v1.md](deep-dive-v1.md) |
 | 7. 12. 2026 | 🟡 Sledovat (potvrzeno) | FY 25/26 na horním konci guidance (tržby +24 %, marže 6,5 %, FCF 304 mil., dividenda 0,70 EUR), backlog 24,6 mld. Výhled 26/27: marže >7 % (cíl o rok dřív), ale tržby jen +2–5 % | [Quartr slides](https://web.quartr.com/m/documents/4277587) |
 
 ## Pozice
@@ -46,17 +47,19 @@ TKMS staví konvenční (nejaderné) ponorky, fregaty a korvety a přes Atlas El
 
 **Tomášova teze:** (doplnit)
 
-**Pracovní teze / variant perception:** Trh oceňuje TKMS na ~4,7 mld. EUR (EV ~3,8 mld. EUR [Odhad]) při backlogu, který po fregatách míří k ~30 mld. EUR (odhad mwb), tedy zhruba 12 let tržeb. Konsenzus cílí na 115 EUR. Variant perception: trh hodnotí TKMS podle dnešní marže kolem 6 %, ale nové kontrakty jsou ziskovější a staré dobíhají. Pokud se marže dostane nad střednědobých 7 % a tržby porostou o 10 %+ ročně (backlog to umožňuje), zisk se do 3 let může zhruba zdvojnásobit a akcie má prostor k cílům 115–140 EUR (+55–90 %). Protiargument: loďařství má historii překročených rozpočtů a zpoždění, kapacita je úzké hrdlo, FCF kolísá podle milníků a za akcií visí 51% podíl thyssenkruppu, který může jednou přijít na trh. [Názor]
+**Teze z deep dive v1 (14. 12. 2026):** Sell-side (cíle 115–140 EUR) čte TKMS jako stroj na backlog s 9 lety tržeb. Tempo konverze ale určuje kapacita loděnic (Wismar naplno 2028, kanadská ponorka č. 12 až 2043), ne poptávka. Konsenzus tržeb FY 26/27 (2,90 mld.) je nad guidance (max. 2,83 mld.). Cena 86 EUR už počítá s Kanadou i Indií. Edge je v marži (dobíhají legacy ponorky, ATLAS zbraně, materiálové balíčky), ne v růstu. Pozor: adj. EBIT FY 25/26 obsahuje ~21 mil. nákladů spin-offu, takže guidance „>7 %“ znamená skoro nulové podkladové zlepšení. Conviction nízká až střední. [Názor]
 
 **Scénáře** (z posledního deep dive):
 
 | Scénář | Pravděpodobnost | Cílová cena | Klíčový předpoklad |
 |---|---|---|---|
-| Bear | – | – | doplní deep dive |
-| Base | – | – | doplní deep dive |
-| Bull | – | – | doplní deep dive |
+| Bear | 25 % | 56,6 EUR | Kanada/Indie odklad či ztráta, overrun legacy, de-rating na HII/Fincantieri (EV/EBIT 11×), tržby FY 28/29 3,15 mld., marže 6,5 % |
+| Base | 50 % | 99,2 EUR | guidance splněna, F128 a Wismar → růst ~11 % od FY 27/28, tržby FY 28/29 3,50 mld., marže 8,3 %, EV/EBIT 16× |
+| Bull | 25 % | 137,2 EUR | Kanada + Indie + F127 do CMD, marže 9,3 %, tržby FY 28/29 3,85 mld., EV/EBIT 19× |
 
-**Potvrdí:** FY 25/26 s adj. EBIT marží ~6,5 % a růstem tržeb 10–12 %, výhled FY 26/27 s dalším zlepšením marže, podpis Kanady (až 12 ponorek) nebo Indie P75(I), pozitivní FCF ve 4Q. · **Vyvrátí:** marže pod 6 %, cost overruny na starých projektech, ztráta Kanady, odklad F127, nové zpoždění ve Wismaru. [Názor]
+Cíl k 12/2028 = EV/EBIT × adj. EBIT FY 28/29 + čistá finanční pozice + dividendy. Vážený 98,1 EUR (+14 % za 2 roky, ~6,8 % p. a.). Požadovaný výnos 11–13 % p. a. Hranice: 11/12/13 % p. a. pod 79,6/78,2/76,8 EUR, Buy (+50 %) pod ~65 EUR. [Odhad, `valuation-v1.py`]
+
+**Potvrdí (v1):** Q1 26/27 marže ≥ 7 % a tržby na cestě k +5 %; podpis Kanady i Indie před CMD; CMD s cíli ~10 % růstu a marže ≥ 9 % do FY 29/30; Wismar bez zpoždění. · **Vyvrátí (v1):** marže < 6,5 %; Kanada jedná s Hanwhou; Indie odložena za CMD; CMD jen „>7 %“ a růst pod 8 %; overrun legacy/Wismar; balík thyssenkruppu do trhu. [Názor]
 
 ## KPI ke sledování
 
@@ -123,6 +126,7 @@ TKMS staví konvenční (nejaderné) ponorky, fregaty a korvety a přes Atlas El
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 14. 12. 2026 | **Deep dive v1** (na povel z chatu): signál 🟡 držet, nepřikupovat; scénáře 56,6/99,2/137,2 EUR (25/50/25), vážený 98,1 EUR ~6,8 % p. a. vs. 11–13 %; efektivní expozice přes TKA ~9,4 %; do refresh_queue k 11. 2. 2027 | [deep-dive-v1.md](deep-dive-v1.md), [Claude Doc](https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm) |
 | 8. 12. 2026 | Reakce na výsledky: 7. 12. **−4,45 % na 81,50 EUR** (Xetra, ráno až −6 %), trh zklamal výhled tržeb 26/27 jen +2–5 %; Citi (Armitage) i Bernstein (Rabier) považují výhled za konzervativní, nové cíle zatím nejsou [Fakt]. Od weekly −4,5 %. CMD 9. 6. 2027 (Quartr). Signál 🟡 beze změny | [aktiencheck](https://aktiencheck.de/artikel/tkms-aktie-mdax-verlierer-des-tages-2026-12-07), [finanznachrichten/dpa](https://www.finanznachrichten.de/nachrichten-2026-12/70318344-aktien-im-fokus-ruestungswerte-kontern-erholung-mit-verlusten-vor-allem-tkms-016.htm), [Quartr](https://web.quartr.com/m/events/827328) |
 | 19. 11. 2026 | Onboarding (rychlý dossier) | Tracker |
 | 7. 12. 2026 | **Výsledky FY 25/26 (ráno 7. 12.):** tržby 2,697 mld. (+24 %), adj. EBIT 176 mil. / 6,5 % (4Q 8,2 %), ponorky 5,1 %, FCF 304 mil., dividenda 0,70 EUR, backlog 24,6 mld. **Výhled 26/27: tržby +2–5 %, marže >7 %**, capex ~300 mil.; CMD 9.–10. 6. 2027. Signál 🟡 potvrzen (marže = Potvrdí, tržby pod 🟢 laťkou 10 %). Reakce akcie v době běhu neznámá (Xetra otvírá 8:00 CET). Alert 7. 12. Close 4. 12. 85,30 EUR | [Quartr slides](https://web.quartr.com/m/documents/4277587), [Quartr výroční zpráva](https://web.quartr.com/m/documents/3685647) |
