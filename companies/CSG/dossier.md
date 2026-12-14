@@ -130,6 +130,7 @@ FY 2026: tržby 7,4–7,6 mld. EUR potvrzeny. Adj. operating EBIT marže **cca 2
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 14. 12. 2026 | Týdenní souhrn: 8. 12. Praha poprvé pod 200 Kč (minimum 198,90 Kč, Amsterdam ~8,13 EUR); důvody podle Peníze247 čistý dluh 4,3 mld. EUR, FCF 9M −780 mil. EUR, daňové prodeje ke konci roku [Fakt]. 11. 12. Praha 207 Kč, za týden −3,7 % v CZK. Prodeje pasivních fondů na close 18. 12. (STOXX 600). Signál beze změny | [Peníze247](https://penize247.cz/clanky/csg-akcie-pod-200-korun-investori-kapituluji) |
 | 8. 12. 2026 | 7. 12. Praha **208 CZK (−3,9 %), nové minimum**, bez firemní zprávy, obrana slabá (≈ 8,53 EUR [Odhad při EUR/CZK 24,38]). Od weekly −3,9 %. Blíží se vyřazení ze STOXX 600 (21. 12.). Signál beze změny | [ČTK](https://www.ceskenoviny.cz/zpravy/prazska-burza-znovu-oslabila-px-klesa-od-zacatku-prosince/2912191) |
 | 18. 11. 2026 | Založen dossier (onboarding). Signál 🟡 s negativním sklonem | Quartr, web |
 | 18. 11. 2026 | Novinky 11.–18. 11.: 9M výsledky a snížení výhledu marže a NWC (11. 11., −20,6 %). Downgrady JPM (12. 11.) a DB (13. 11.). Kontrakt Speer pro kanadské DND (12. 11.). Nové minimum 8,92, close 9,18 (−8,66 %, 17. 11.) | Quartr, Euronext, investing.com, echo24 |
