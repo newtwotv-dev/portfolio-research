@@ -1,15 +1,16 @@
 # Smart Shooter (SMSH) – dossier
 
-_Poslední aktualizace: 29. 11. 2026 · Tier: A · Skupina: Obrana · Quartr: mimo Quartr · IR: [smart-shooter.com](https://www.smart-shooter.com/press/) · oznámení: [MAYA (TASE)](https://maya.tase.co.il), cenný papír TASE 1237742_
-_Poslední deep dive: zatím ne_
+_Poslední aktualizace: 14. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: mimo Quartr · IR: [smart-shooter.com](https://www.smart-shooter.com/press/) · oznámení: [MAYA (TASE)](https://maya.tase.co.il), cenný papír TASE 1237742_
+_Poslední deep dive: [v1 – 14. 12. 2026](deep-dive-v1.md) · [Claude Doc](https://claude.ai/artifact/8i4tQQ21eNmbM2YoirSpTu)_
 
 ## Signál
 
-**Aktuální:** 🟢 **Teze posílena:** Q3 2026 splnila hlavní test konverze backlogu: tržby 17,7 mil. USD (+119 % r/r, nad naší laťkou ~15 mil.), hrubá marže 59 % (z 49,7 % v Q2), čistý zisk 6,2 mil. USD (víc než celý rok 2025). Firma poprvé dala číselný výhled: tržby 2026 52–54 mil. USD (dřív „aspoň 50“) a přijala první závaznou objednávku z US IDIQ (až 150 mil. USD). Slabina: nové zakázky v Q3 jen 7,7 mil. USD (vs. 17,9 mil. loni), backlog klesl z 51,6 na ~41,4 mil. USD (book-to-bill Q3 cca 0,4x). Akcie 26. 11. +~25 % na ~16,33 ILS. [Fakt, [Globes 26. 11.](https://www.globes.co.il/news/article.aspx?did=1001565121)] Bez deep dive akční signál nedávám. [Názor] **8. 12.:** 7. 12. −9,6 % na 16,20 ILS bez firemní zprávy (TA-35 −1,75 %, obrana slabá) – vrací zhruba celý skok po Q3; teze beze změny. [Názor] · _od 27. 11. 2026, potvrzeno 8. 12._
-**Co by ho zvrátilo:** 🟡/🔴 Q4 tržby pod ~18 mil. USD (dolní hranice výhledu 52 mil. implikuje Q4 cca 18–20 mil. [Odhad, výpočet: H1 16,3 + Q3 17,7 = 34,0]), hrubá marže zpět pod ~50 %, další pokles backlogu bez nových zakázek (book-to-bill pod 1x i v Q4), žádné další task ordery z IDIQ do pol. 2027, prodeje insiderů. 🟢 dál: nové zakázky v Q4 nad ~15 mil. USD a zveřejněná hodnota objednávek z IDIQ.
+**Aktuální:** 🟢 **Teze posílena: držet** (deep dive v1). Vážený cíl **23,70 ILS** k 12/2028 (bear 9,51 / base 22,28 / bull 43,31 ILS, 30/45/25) = **~15,8 % p. a.** proti požadovaným **15–20 %**. Hranice Buy (+50 % váženě) ~15,8 ILS. Cena 17,67 ILS (14. 12.) potřebuje jen EBIT 2028 ~11 mil. USD, tedy skoro žádný IDIQ. Q3 ukázala provozní páku, slabinou jsou nové zakázky (Q3 7,7 mil.). Rámec pozice 1,5–3 % (dnes ~2,2–2,4 %). ⚡ přikoupit ke zvážení pod ~16 ILS, jen když obrana klesne pod limit 25 %. [Názor/Odhad, `deep-dive-v1.md`, `valuation-v1.py`] · _od 14. 12. 2026_
+**Co by ho zvrátilo:** 🟡/🔴 nové zakázky v Q4 pod ~10 mil. USD (book-to-bill pod 1×), FY 2026 pod 52 mil., hrubá marže pod 50 %, žádný další task order z IDIQ do pol. 2027, velké prodeje insiderů po lock-upu, rychlá deeskalace (Ukrajina, Írán). 🟢 dál: nové zakázky Q4 nad ~15 mil., backlog zpět nad 45 mil., zveřejněná hodnota task orderů z IDIQ.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
+| 14. 12. 2026 | 🟢 Teze posílena: držet (deep dive v1) | Vážený výnos ~15,8 % p. a. vs. 15–20 %; Buy pod ~15,8 ILS; cena počítá skoro bez IDIQ, slabé nové zakázky Q3 | [deep-dive-v1.md](deep-dive-v1.md) |
 | 27. 11. 2026 | 🟢 Teze posílena | Q3: tržby 17,7 mil. USD (+119 %), hrubá marže 59 %, čistý zisk 6,2 mil., výhled 2026 52–54 mil., první objednávka z IDIQ. Proti: nové zakázky Q3 7,7 mil., backlog 51,6 → ~41,4 mil. | [Globes 26. 11.](https://www.globes.co.il/news/article.aspx?did=1001565121) |
 | 20. 11. 2026 | 🟡 Sledovat | Onboarding. Silný růst objednávek a IDIQ do 150 mil. USD, ale propad marží v Q2 a akcie u 52W minima. Výchozí stav do deep dive, test Q3 | [Bizportal 25. 8.](https://www.bizportal.co.il/capitalmarket/news/article/20040358), [Army Technology 1. 10.](https://army-technology.com/news/smart-shooter-jiatf-401-smash-contract) |
 
@@ -53,9 +54,11 @@ Smart Shooter vyrábí zaměřovače a systémy řízení palby SMASH (2000LE, 3
 
 | Scénář | Pravděpodobnost | Cílová cena | Klíčový předpoklad |
 |---|---|---|---|
-| Bear | – | – | doplní deep dive |
-| Base | – | – | doplní deep dive |
-| Bull | – | – | doplní deep dive |
+| Bear | 30 % | 9,51 ILS | válečná prémie mizí, IDIQ symbolický, tržby 2028 ~46 mil. USD, EBIT ~0, 1,5× tržby + hotovost 80 mil. |
+| Base | 45 % | 22,28 ILS | IDIQ ~23 % stropu za 2 roky, tržby 2027/28 62/72 mil., hrubá marže 55 %, 15× EBIT 2028 + hotovost 100 mil. |
+| Bull | 25 % | 43,31 ILS | C-UAS na pušce jako standard pěchoty, tržby 2028 ~105 mil., marže 57 %, 17× EBIT + hotovost 120 mil. |
+
+Cíl k 12/2028 při USD/ILS 3,32. Vážený 23,70 ILS (+34 % za 2 roky, ~15,8 % p. a.). Laťka 15/18/20 % p. a. pod 17,9/17,0/16,5 ILS, Buy pod ~15,8 ILS. [Odhad, `valuation-v1.py`]
 
 **Potvrdí:** Q3 a Q4 tržby v tempu ~15–17 mil. USD za kvartál, hrubá marže ≥50 %, první task ordery pod JIATF-401, nové evropské zakázky (Polsko/Grot), book-to-bill nad 1x i po velkých dodávkách. · **Vyvrátí:** H2 tržby výrazně pod 34 mil. USD, marže pod ~45 %, žádné objednávky z IDIQ do pol. 2027, ztráta US zákazníka nebo exportní licence. [Názor]
 
@@ -132,6 +135,7 @@ SMSH sell-side pokrytí nemá. V logu je jen makro kontext (#israel, #eu-defense
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 14. 12. 2026 | **Deep dive v1** (na povel z chatu): 🟢 držet; scénáře 9,51/22,28/43,31 ILS (30/45/25), vážený 23,70 ILS ~15,8 % p. a. vs. 15–20 %; akcionáři podle TheMarker (Harel 15,3 %, Phoenix 13,7 %, Smart Shooter Z 14,88 %, Mor 7,2 %, Migdal 6,5 %, Ehrlich 3,6 %); cena 14. 12. 17,67 ILS (+7,9 %, zpráva nedohledána); do refresh_queue (~březen 2027) | [deep-dive-v1.md](deep-dive-v1.md), [TheMarker](https://finance.themarker.com/stock/1237742) |
 | 8. 12. 2026 | 7. 12. **−9,6 % na 1 620 ag. (16,20 ILS)** z 1 792 [Fakt, TheMarker 17:32, 1 zdroj]. Firemní zprávu ani oznámení na MAYA jsem nenašel; TA-35 týž den −1,75 %, evropská obrana slabá (RHM −2,8 %, TKMS −4,5 %). Cena je zpět zhruba na úrovni po výsledcích Q3 (26. 11. ~16,33 ILS), od weekly (17,92) −9,6 %. Bez fundamentální zprávy jde o pohyb ceny, ne změnu teze → 🟢 beze změny [Názor]; ověřit MAYA | [TheMarker](https://finance.themarker.com/stock/1237742), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/marktberichte/ta-35-closes-1-75-prozent-lower-as-tel-aviv-stocks-retreat/70655656) |
 | 5. 12. 2026 | Close 4. 12. **1 792 ag. (+5,6 %)**, zpráva nedohledána. Inbox: MS A&D – Elbit (nejbližší kotovaný izraelský peer) P/E CY27 35,8×, EW, cíl 840 USD. Signál beze změny | [Bizportal](https://www.bizportal.co.il/capitalmarket/quote/generalview/1237742), log 2026-12 · MS 4. 12. (A&D Flyby) |
 | 3. 12. 2026 | Close 2. 12. **1 650 ag. (−4,24 %)** bez dohledané zprávy (TA-35 −0,34 %), od 30. 11. (1 733) −4,8 %. Signál beze změny | [Bizportal](https://www.bizportal.co.il/capitalmarket/quote/generalview/1237742), [TheMarker](https://finance.themarker.com/stock/1237742) |

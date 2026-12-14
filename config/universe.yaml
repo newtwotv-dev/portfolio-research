@@ -41,7 +41,7 @@ instruments:
           sector: "Spin-off z thyssenkrupp", themes: [eu-industry] }
   SMSH: { name: Smart Shooter, isin: null, exchange: TASE, ccy: ILS, price_unit: ILA, quartr_id: null, tier: A, group: "Obrana", source: manual,
           sector: "Obrana – systémy řízení palby", themes: [israel, eu-defense, nato-spending],
-          data_hint: "Není v Quartru. Zdroje: TASE/MAYA oznámení, web firmy, izraelský tisk (Globes, Calcalist), Gmail." }
+          data_hint: "Není v Quartru. Zdroje: TASE/MAYA oznámení, web firmy, izraelský tisk (Globes, Calcalist), Gmail.", last_deep_dive: 2026-12-14 }
   TNEK: { name: TNE Korea, isin: null, exchange: KOSDAQ, local_code: "0053F0", ccy: KRW, quartr_id: null, tier: B, group: "Energie", source: manual,
           sector: "Energetické vybavení – vysokootáčkové turbostroje (blowery/kompresory) pro SOFC a vodík; KOSDAQ od 29. 10. 2026", themes: [korea, ai-capex, us-power-demand],
           status: planned, data_hint: "Není v Quartru. Zdroje: DART (dart.fss.or.kr), KRX/KIND, korejský tisk, Gmail." }

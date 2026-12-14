@@ -350,7 +350,7 @@
       "TKCC",
       "TUI1"
     ],
-    "deep_dive": "SOFI v1, TKA v1, AQST v1 (18. 11.), CSG v1 (20. 11.), LIME v1 (24. 11., https://claude.ai/artifact/AZNH3RisbnWTyrLQcEawUq) na povel; NU v1 (26. 11., z fronty, https://claude.ai/artifact/4bd5LE66A6hFaCHC3eRcwU); RHM v1 (29. 11., z fronty, https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx); IOVA v1 (30. 11., z fronty, https://claude.ai/artifact/5Q8Q3PcGBwqier5ZAv2JWP); BABA v1 (1. 12., z fronty, https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe); MC v1 (6. 12., z fronty, https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs); TKA v2 (13. 12., refresh z fronty, https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS); NU v2 (14. 12., refresh z fronty, https://claude.ai/artifact/NCSP1HjaqmaadXjsG72YND); TKMS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm)",
+    "deep_dive": "SOFI v1, TKA v1, AQST v1 (18. 11.), CSG v1 (20. 11.), LIME v1 (24. 11., https://claude.ai/artifact/AZNH3RisbnWTyrLQcEawUq) na povel; NU v1 (26. 11., z fronty, https://claude.ai/artifact/4bd5LE66A6hFaCHC3eRcwU); RHM v1 (29. 11., z fronty, https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx); IOVA v1 (30. 11., z fronty, https://claude.ai/artifact/5Q8Q3PcGBwqier5ZAv2JWP); BABA v1 (1. 12., z fronty, https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe); MC v1 (6. 12., z fronty, https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs); TKA v2 (13. 12., refresh z fronty, https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS); NU v2 (14. 12., refresh z fronty, https://claude.ai/artifact/NCSP1HjaqmaadXjsG72YND); TKMS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm); SMSH v1 (14. 12., na povel z chatu, https://claude.ai/artifact/8i4tQQ21eNmbM2YoirSpTu)",
     "last_run_note": "14. 12. (pondělí): watchlist beze změny (20 firem). Quartr: žádný nový dokument od 11. 12.; nadcházející PFE guidance 15. 12., MU FQ1 17. 12. (konsenzus EPS 38,29 / tržby 61,8 mld., Hawkeye), MU AGM 14. 1., MC 25. 1., SOFI 29. 1. Web: G20 Miami 14.–15. 12., večeře Trump–Si 15. 12. (Bílý dům nečeká oznámení) → kalendář; biotech, obrana (headline TKMS 12 mld. EUR byl z 8. 7. 2026, ne nový), SMSH, NOVO bez novinek; TNEK (tier B) 14. 12. vnitrodenně 20 800 KRW (+2,7 %, 14:21 KST), bez zpráv. Víkend → bez cenových pohybů US/EU, prices.json beze změny (close 11. 12.). Žádná podmínka alertu → bez alertu. Deep dive NU v2 z refresh_queue (pomocný agent, zkontrolováno): 🟢 potvrzeno, scénáře 8,17/17,70/27,32 USD 20/55/25, vážený 18,20 USD ~20,5 % p. a. vs. 14–17 %, Buy pod ~12,1 USD; Tomáš rámec 5–7 % (5,8 %), Michal 2–3 % (3,6 %, nepřikupovat). Zmínky z Inboxu do SOFI a MU (bez změny signálů). Kalendář: ORCL 14. 12., PPI, BoE/BoJ konsenzy, MU konsenzus, G20."
   },
   "market_brief": {
@@ -501,7 +501,6 @@
   "onboarding_queue": [],
   "deep_dive_queue": [
     "MU",
-    "SMSH",
     "VTS",
     "NOVO",
     "PFE",
@@ -588,6 +587,12 @@
       "ticker": "TKMS",
       "reason": "Q1 2026/27 (10. 2. 2027): adj. EBIT marže ≥ 7 % (Vyvrátí < 6,5 %), tržby na cestě k +2–5 %, FCF, 2. tranše F128 v order intake; dřív při podpisu Kanady (CPSP) nebo Indie P75(I), při rozhodnutí o F127, při prodeji podílu thyssenkruppu nebo při ceně pod ~77 EUR (⚡ přikoupit ke zvážení); CMD 9.–10. 6. 2027 = povinná aktualizace (Potvrdí/Vyvrátí v deep-dive-v1)",
       "trigger_date": "2027-02-11",
+      "since": "deep-dive-v1"
+    },
+    {
+      "ticker": "SMSH",
+      "reason": "výsledky Q4/FY 2026 (~březen 2027): tržby ≥ 52 mil. USD, hrubá marže ≥ 55 %, nové zakázky Q4 ≥ 15 mil. a backlog zpět nad 45 mil. (Vyvrátí: book-to-bill Q4 pod 1×, marže pod 50 %, nové zakázky pod ~10 mil.); dřív při task orderu z IDIQ JIATF-401 se zveřejněnou hodnotou, velké zakázce, konci lock-upů nebo ceně pod ~16 ILS (⚡ přikoupit ke zvážení, jen v rámci limitu obrany)",
+      "trigger_date": "2027-03-15",
       "since": "deep-dive-v1"
     }
   ]
