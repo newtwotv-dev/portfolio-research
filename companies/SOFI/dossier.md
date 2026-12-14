@@ -120,6 +120,7 @@ Vážená cena 18,02 USD → +26 % za 2 roky (~12,3 % p. a.) vs. požadovaný v�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 13. 12. 2026 | Fiscal.ai (newsletter) | SOFI mezi „kontroverzními“ 52W minimy: 11. 12. nové minimum, YTD −53,5 %; vklady >50 mld. USD, >1 mil. nových členů 4 kvartály po sobě, ale ROE LTM 7,3 % a short teze Muddy Waters k NCO. Když je kniha zdravá, je výprodej příležitost [Názor autora]. Pro tezi nic nového | log 2026-12 · Fiscal.ai 13. 12. |
 | 11. 12. 2026 | TD / TD Cowen / Alpine / MS (sales) | TD: finální Basel 3 Endgame pozitivní pro regionální banky, hypotéky a spotřebitelské finance (hlasování 4–3 = politické riziko). TD Cowen: federální strop úroků s pravděpodobností 25 % (APR cca 36 % – pro osobní půjčky menší problém než 10% strop na karty); spotřeba nad 100 tis. USD +10,5 % vs. pod 50 tis. −4,7 %. Alpine: delikvence hypoték na 11letém maximu, finance až po ocenění škrtů (1H27). MS: BKX >20 % pod srpnovým maximem [Fakt / Názor autora] | log 2026-12 · TD (sales) 11. 12., TD Cowen 10. 12., Alpine 10. 12. (Housing), MS (sales) 11. 12. |
 | 10. 12. 2026 | BofA | **Upgrade Underperform → Neutral**, cíl 16,50 → 15,50 USD (po výprodeji, valuace) | web: [GuruFocus](https://www.gurufocus.com/news/9249929/bofa-upgrades-sofi-sofi-to-neutral-after-selloff-trims-valuation) |
 | 10. 12. 2026 | MS (Gapen) | Fed call na 3 hiky do dubna 2027, terminál 4,75–5,00 % → vysoké sazby déle. **Rozpor** s GS (poslední hike březen, škrty od 11/2027) | log 2026-12 · MS 10. 12. (FOMC Reaction) |
