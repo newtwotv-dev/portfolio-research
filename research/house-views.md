@@ -218,6 +218,7 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 | EM Health Care / Energy | GS | HC **OW** (upgrade), Energy **UW** (downgrade); EM Banks OW, Internet MW | 13. 11. 2026 | log 2026-11 · GS 13. 11. |
 | Čína sektory | GS | Semis, Healthcare, Consumer Services ↑ **OW**; Tech HW ↓ **MW**; Energy, Utilities ↓ **UW**; Banks a online Retailing OW | 16. 11. 2026 | log 2026-11 · GS 16. 11. |
 | Čína sektory | MS (L. Wang) | Internet ↓ **UW**, Healthcare ↑ **OW**; MSCI China EW. **Rozpor** uvnitř MS s OW na BABA | 21. 11. 2026 | log 2026-11 · MS (sales) 21. 11. |
+| Luxus (sektor) | Barclays | **Negative** (z Neutral); sektor +2–3 % v 2027, ~3,5 % v 2028–30; vyhnout se kožené galanterii, pevninské Číně a aspiračním zákazníkům. Hermès EW → UW. **Rozpor:** GS (sektor +6,3 %, Neutral), JPM (OW) | 14. 12. 2026 | web, alert 15. 12. 2026 |
 | Luxus – Moncler | MS (Bonnet) | EW → **UW** (asijská expozice ~66 % tržeb, Čína ani Korea bez zlepšení) | 21. 11. 2026 | log 2026-11 · MS (sales) 21. 11. |
 | US Energy infrastructure, Health Care, Growth | GS | Pozitivní (vzácné zrychlení zisků / diverzifikace) | 17. 11. 2026 | log 2026-11 · GS 17. 11. |
 | US polovodiče – marže 2028 | GS | Hlavní riziko 2027 je výhled 2028 (nová nabídka může stlačit marže) | 17. 11. 2026 | log 2026-11 · GS 17. 11. |
@@ -283,6 +284,7 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Téma | Instituce | Pohled | Od | Zdroj (log) |
 |---|---|---|---|---|
+| Brent 1H 2027 | Gavekal (Holland) | **Podlaha 70 USD, průměr cca 80 USD v 1H27.** Pád po FOMC je snižování rizika, ne konec krize; přebytek IEA 2,5 mb/d pohltí obnova zásob (Čína, OECD, Indie). **Rozpor:** GS 1Q27 96 a MS 95 (výš), JPM vysoké 70. léta, Alpine Zhao 50 (níž) | 14. 12. 2026 | log 2026-12 · Gavekal 14. 12. (After Oil's Fall) |
 | Ropa – exporty z Perského zálivu (adaptace) | GS (Quiroga, Dart, Struyven) | Export roste díky adaptaci, útoky na tankery od MoU (17. 6.) ho průkazně nebrzdí. Podíl úrovně 2025 (listopad → prosinec): ropa 93 → 98 %, produkty 54 → 62 %, LNG 47 → 57 %. LNG strop cca 83 % do najetí katarských expanzí v 2027, produkty pod úrovní 2025 do pol. 2027. Podporuje pokles cen v 2027, riziko nahoru jsou údery na exportní zařízení. **Rozpor** se SG Haigh (ropa cca 65 %, produkty cca 17 %); shoda s Alpine Alamariu a MS Rats | 10. 12. 2026 | log 2026-12 · GS 10. 12. (Commodity Analyst: Energy Supply Adaptation Outweighs Attacks) |
 | Ropa – tankery / frachty | GS (Grigsby, Struyven) | Nedostatek tankerů nehrozí (cca 25 % ložné kapacity stojí, flotila +6–8 % ročně 2027–28). Frachty cca 15 USD/bbl (5× průměr 2025) budou klesat, ale v 2027 zůstanou víc než 2× nad normálem → širší Brent–WTI, nižší marže rafinerií, dražší produkty. Hlavní riziko dolů je mír. **Rozpor** s HSBC (tankery pozitivně), shoda s BCA Papic (short tankery) | 11. 12. 2026 | log 2026-12 · GS 11. 12. (Oil Analyst: Tankers) |
 | US IG | MS (Tang, cross-asset) | **UW → EW** (23. 11.: IG −1 %), dál UW splatnosti pod 5 let. Emise 2027: AI dluh 940 mld. USD, US IG hrubě rekordních 2,4 bil. USD | 11. 12. 2026 | log 2026-12 · MS (sales) 11. 12. (Global Reflections) |
@@ -479,6 +481,9 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Firma | Instituce | Rating / cílová cena | Od | Zdroj (log) |
 |---|---|---|---|---|
+| MC | Barclays | **Equal Weight (z Overweight), PT 410 EUR (ze 470)**: Louis Vuitton −2 % v 2027, růst až 2028, střednědobý org. růst skupiny cca 4 % | 14. 12. 2026 | web, alert 15. 12. 2026 |
+| MU | BofA / MS / Wedbush / Cantor / Susquehanna | Ratingy beze změny (Buy / OW / Outperform / OW / Positive), **PT 950 / 1 080 / 1 200 / 1 500 / 1 750 USD** (z 1 550 / 1 200 / 1 400 / 2 000 / 2 000). **Rozpor** s Bernstein (MP 760) a BNP (Neutral 775) | 14. 12. 2026 | web, alert 15. 12. 2026 |
+| COIN | Wells Fargo (Welden) | Equal Weight, **PT 106 USD (ze 174)**, slabší obchodování s kryptem v 2027 | 14. 12. 2026 | web, alert 15. 12. 2026 |
 | VST | TD Cowen (Tucker) | **Buy, Best Idea 2027** (téma Electrons To Intelligence: AI poptávka předbíhá dodávky, těží stávající a plynová výroba, přístup k síti 2,5–7 let); cena v reportu 131,05 USD (8. 12.), PT neuveden. Shoda s MS OW 211 a GS Buy 200 | 10. 12. 2026 | log 2026-12 · TD Cowen 10. 12. (Themes 2027 Summary) |
 | PFE | HSBC (Kumar) | **Buy (z Hold), TP 30 → 35 USD** (+21 % z 28,92): recovery násobek na dno EPS 2028e, podceněná onkologie (atirmociclib, VEGF bispecifikum) a tilrekimig; obezita (VESPER-4/5, 4Q27) jen opce; div. výnos 6,1 %, fwd P/E 10×; EPS 2028e o 9 % nad konsenzem; koš „Self Help“. **Rozpor** s GS 13F (koš podvážení) a MS (EW) | 10. 12. 2026 | log 2026-12 · HSBC 10. 12. (Healthcare in 2027) |
 | NOVO | HSBC (Kumar) | **Hold, TP 280 → 300 DKK** (+6 % z 282,75; ADR 44 USD): odhady tržeb +4–5 % po 3Q26, ale EPS 2027/28e −7/−10 % pod konsenzem; protivětry Ozempic, generika, orforglipron; LOE 80 % tržeb 2032; katalyzátory CagriSema US (konec 2026), REDEFINE 3 (4Q27). **Rozpor** s BofA (Underperform, 285, LOE 2031), MS (UW), Scotiabank (SO) | 10. 12. 2026 | log 2026-12 · HSBC 10. 12. (Healthcare in 2027) |
@@ -517,6 +522,12 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Datum | Instituce | Co | Z → na | Zdroj (log) |
 |---|---|---|---|---|
+| 14. 12. 2026 | Barclays | LVMH (MC) | OW → **EW**, 470 → 410 EUR | web, alert 15. 12. 2026 |
+| 14. 12. 2026 | Barclays | Luxus / Hermès | Neutral → **Negative** / EW → **UW** | web, alert 15. 12. 2026 |
+| 14. 12. 2026 | BofA | MU – cíl | 1 550 → **950 USD** (Buy beze změny) | web, alert 15. 12. 2026 |
+| 14. 12. 2026 | MS | MU – cíl | 1 200 → **1 080 USD** (OW beze změny) | web, alert 15. 12. 2026 |
+| 14. 12. 2026 | Wells Fargo | COIN – cíl | 174 → **106 USD** (EW beze změny) | web, alert 15. 12. 2026 |
+| 14. 12. 2026 | Gerdes Energy Research | VTS | Neutral → **Buy**, PT 16 USD | web, alert 15. 12. 2026 |
 | 11. 12. 2026 | MS (McDermott) | US Energy Majors & E&Ps | → **In-Line** (výchozí stav neuveden, „lowers“) | log 2026-12 · MS (sales) 11. 12. (Global Reflections) |
 | 11. 12. 2026 | MS (Tang) | US IG | UW → **EW** (dál UW pod 5 let) | log 2026-12 · MS (sales) 11. 12. (Global Reflections) |
 | 11. 12. 2026 | MS (Quelch) | EU Diversified Financials | → **In-Line** | log 2026-12 · MS (sales) 11. 12. (Global Reflections) |

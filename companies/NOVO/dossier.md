@@ -1,6 +1,6 @@
 # Novo Nordisk (NOVO) – dossier
 
-_Poslední aktualizace: 2. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Novo Nordisk (id 3875)](https://web.quartr.com/m/companies/3875) · IR: [novonordisk.com/investors](https://www.novonordisk.com/investors.html)_
+_Poslední aktualizace: 15. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Novo Nordisk (id 3875)](https://web.quartr.com/m/companies/3875) · IR: [novonordisk.com/investors](https://www.novonordisk.com/investors.html)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -133,6 +133,7 @@ Novo je vedle Eli Lilly jedním ze dvou globálních lídrů GLP-1 léčby diabe
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 15. 12. 2026 | Close 14. 12. 278,90 DKK (−2,7 %, C25 −1,1 %), bez firemní zprávy. Buyback 7.–11. 12. 1,095 mil. akcií za 311 mil. DKK. CagriSema: žádost podána v Brazílii (Anvisa, 8. 12.), rozhodnutí FDA dál čekáno do konce roku [Fakt]. Signál beze změny | [npinvestor](https://npinvestor.dk/aktier/novo-nordisk/), [GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/14/3420536/0/en/novo-nordisk-a-s-share-repurchase-programme.html) |
 | 11. 12. 2026 | HSBC cíl 280 → 300 DKK (Hold), BNP 295 → 308 DKK (Neutral); FDA k CagriSema zatím nerozhodla (spekulace 18. 12.). Close 10. 12. 286,20 DKK (+0,4 %). Signál beze změny | log 2026-12 · HSBC 10. 12.; [Börse Express](https://boerse-express.com/news/articles/novo-nordisk-aktie-fda-hat-cagrisema-zulassung-auf-dem-tisch-970787) |
 | 8. 12. 2026 | Wegovy v tabletě se uvede v Dánsku 21. 12. a ve Švédsku 24. 12. [Fakt]. Drobnost, signál beze změny | [fxmag](https://fxmag.com/stocks/novo-nordisk-shares-fall-an-important-test-is-coming-breakthrough-announcement-of-the-giant-ozempic-and-wegovy) |
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Tracker |

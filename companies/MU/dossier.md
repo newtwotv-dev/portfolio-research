@@ -1,6 +1,6 @@
 # Micron Technology (MU) – dossier
 
-_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Polovodiče · Quartr: [Micron Technology (id 5199)](https://web.quartr.com/m/companies/5199) · IR: [investors.micron.com](https://investors.micron.com)_
+_Poslední aktualizace: 15. 12. 2026 · Tier: A · Skupina: Polovodiče · Quartr: [Micron Technology (id 5199)](https://web.quartr.com/m/companies/5199) · IR: [investors.micron.com](https://investors.micron.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -111,6 +111,7 @@ Micron je jeden ze tří globálních výrobců DRAM (z 10–15 hráčů kolem r
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 14. 12. 2026 | BofA / MS / Wedbush / Cantor / Susquehanna | Škrty cílů před FQ1, ratingy beze změny: **BofA Buy 1 550 → 950**, MS OW 1 200 → 1 080, Wedbush Outperform 1 400 → 1 200 (slabší ceny na sekundárním trhu, poptávka ale nad nabídkou po většinu 2027), Cantor OW 2 000 → 1 500, Susquehanna Positive 2 000 → 1 750 USD. JPM: paměti OW, >40 % výnos za 2 roky [Fakt] | web: [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-bank-of-america-has-lowered-expectations-for-micron-technology-nasdaq-mu-stock-price-2026-12-14/), [MarketBeat 2](https://www.marketbeat.com/instant-alerts/price-micron-technology-nasdaq-mu-stock-price-down-23-on-analyst-downgrade-2026-12-14/), [price-target.com](https://price-target.com/2026/12/14/180754/), [24/7 Wall St](https://247wallst.com/investing/2026/12/14/susquehannas-mehdi-hosseini-cut-his-micron-target-to-1750-today-the-stock-is-rising-6-anyway-as-jpmorgan-reportedly-sees-40-plus-memory-returns/) |
 | 13. 12. 2026 | Hawkeye (Week ahead) | Konsenzus FQ1 (17. 12. po close): **EPS 38,29 USD, tržby 61,8 mld. USD** (minulý Q 32,99 / 54,2 mld.), nad středem guidance 61,5 ± 1,5 mld. [Fakt] | log 2026-12 · Hawkeye 13. 12. |
 | 12. 12. 2026 | Hawkeye / GS / MS (sales) | Hawkeye: MU 11. 12. +6,6 % (vzorky automobilové LPDDR6); korejský export čipů 1.–10. 12. +244 % r/r, Samsung podle zpráv zvedl smluvní ceny DRAM 4Q o ~20 %; Sandisk −16,5 % za týden [Fakt]. GS Taiwan: tchajwanské paměti v listopadu +180 až +365 % r/r, ale zpomalují a akcie až −41 % za 3M [Fakt]. MS sales: zákazníci chtějí delší kontrakty na úložiště, CoreWeave 10× převis poptávky, HF v Asii ale odprodávají paměti; MATCH Act revize (riziko pro WFE v Číně) [Fakt]. Před FQ1 17. 12. [Názor: trh oceňuje vrchol růstu, ne konec nedostatku] | log 2026-12 · Hawkeye 11. 12. a Recap 12. 12., GS 11. 12. (Taiwan Kickstart), MS (sales) 11. 12. |
 | 10. 12. 2026 | Gavekal (Denyer) | Warsh přiznal utažení financování nejslabších článků AI řetězce, jestřábí doty zvyšují cenu kapitálu pro AI capex (nepřímo) | log 2026-12 · Gavekal 10. 12. (A Hawkish Hike) |
@@ -164,6 +165,7 @@ Micron je jeden ze tří globálních výrobců DRAM (z 10–15 hráčů kolem r
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 15. 12. 2026 | Pět škrtů cílů (nejvíc BofA −39 % na 950 USD), ratingy beze změny. Akcie 14. 12. **−2,3 % na 739,65 USD** (vnitrodenně až +6 %, nad 800), SOX −3,1 %; 15. 12. v Koreji SK hynix −6,3 % [Fakt]. Signál 🟡 beze změny, rozhodne FQ1 17. 12. po close (konsenzus EPS ~38,3 USD, tržby ~61,8 mld.). Deep dive až po výsledcích [Názor] | briefs/alerts/2026-12-15.md, [Kyunghyang](https://www.khan.co.kr/en/article/202612150902067/), [Edaily](https://en.edaily.co.kr/news/eda202612155392/) |
 | 12. 12. 2026 | Akcie 11. 12. **+6,6 % na 756,75 USD** (od weekly +5,7 %; SOX +4,2 %). Důvody podle webu: konec omezení z CHIPS Act uvolnil buyback z autorizace ~35 mld. USD a první vzorky automotive LPDDR6. Citi Buy potvrzena (cíl neuveden). Gavekal: NDAA zpřísní vývoz Blackwell a DUV do Číny (nepřímé riziko odvety). Signál beze změny, rozhodne FQ1 17. 12. [Fakt/Názor] | [gurufocus 11. 12.](https://www.gurufocus.com/news/9252867), web (Motley Fool, alphastreet 11. 12.), log 2026-12 · Gavekal 11. 12. |
 | 10. 12. 2026 | Akcie 9. 12. **+11,1 % na 739,08 USD** (objem ~48,7 mil.): skončilo dvouleté omezení buybacků z CHIPS Act, firma může čerpat autorizaci >35 mld. USD (tempo neoznámeno). Spouštěč 🟢 „výrazný buyback“ zatím jen jako možnost → signál 🟡 beze změny. Zmínky BCA a Alpine (paměti zranitelné) v Broker views. Alert 10. 12. | [Fool](https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/) |
 | 9. 12. 2026 | Close 8. 12. 665,15 USD (−1,9 %) po snížení cíle Stifelem na 1 000 USD (rating neověřen). Od 9. 12. může začít buyback (autorizace 35,16 mld. USD). Výsledky FQ1 FY27 17. 12. Signál beze změny | prices.json (marketminute, Yahoo Finance live blog) |

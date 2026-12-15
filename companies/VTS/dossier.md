@@ -1,6 +1,6 @@
 # Vitesse Energy (VTS) – dossier
 
-_Poslední aktualizace: 14. 12. 2026 · Tier: A · Skupina: Energie · Quartr: [Vitesse (id 14225)](https://web.quartr.com/m/companies/14225) · IR: [vitesse-energy.com](https://www.vitesse-energy.com)_
+_Poslední aktualizace: 15. 12. 2026 · Tier: A · Skupina: Energie · Quartr: [Vitesse (id 14225)](https://web.quartr.com/m/companies/14225) · IR: [vitesse-energy.com](https://www.vitesse-energy.com)_
 _Poslední deep dive: [v1 – 14. 12. 2026](deep-dive-v1.md) · [Claude Doc](https://claude.ai/artifact/9BuFddieGTfVpvEYRcSDBw)_
 
 ## Signál
@@ -109,6 +109,8 @@ VTS jmenovitě v research logu nefiguruje. Níže jen makro kontext ropy a plynu
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 14. 12. 2026 | Gavekal (Holland) | Brent podlaha 70 USD, průměr cca 80 USD v 1H27 (válečná prémie, obnova zásob) [Názor autora]. WTI by tak zůstala pod break-even dividendy ~89 USD (2027) [Názor] | log 2026-12 · Gavekal 14. 12. (After Oil's Fall) |
+| 14. 12. 2026 | Gerdes Energy Research | **Neutral → Buy, cíl 16 USD** (+25 %). Konsenzus MarketBeat Buy, cíl 18,25 USD [Fakt]. **Rozpor** s naším deep dive (vážený 13,06 USD vč. dividend, base 14,04) | web: [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-vitesse-energy-nyse-vts-stock-rating-upgraded-by-gerdes-energy-research-2026-12-14/) |
 | 11. 12. 2026 | GS / MS (sales) / TD / Hawkeye | GS Oil Analyst: frachty cca 15 USD/bbl drží širší Brent–WTI (horší relativní realizace WTI); GS ToM: Brent 1Q27 96 beze změny, NYMEX plyn 3,97 → 2,95 v 1Q27. MS McDermott: US Energy Majors & E&Ps → In-Line (šok nabídky odeznívá) vs. TD Parham: ropa před plynem v 2027, soukromé firmy +94 ropných souprav. WTI 11. 12. −6,05 % na 76,95, za týden −7,5 % [Fakt / Názor autora] | log 2026-12 · GS 11. 12. (Oil Analyst, ToM), MS (sales) 11. 12., TD (sales) 11. 12., Hawkeye 11. 12. |
 | 11. 12. 2026 | Gavekal (Holland) / GS (Europe Kickstart) | Gavekal: OPEC nemusí 2027 přežít jako významná síla (SAE venku, Irák chce vyšší kvótu) → víc nabídky a dlouhodobě nižší ceny. GS: valuace evropských majors implikují dlouhodobý Brent 76 USD (konsenzus 81–83). Pro VTS negativní [Názor] | log 2026-12 · Gavekal 11. 12., GS 11. 12. |
 | 19. 11. 2026 | Tracker | Southwest IDEAS 18. 11.: produkce ~17 MBOE/d, dividenda 1,75 USD, capex 80–90 mil., hedging ropy ~70 % 2026, >50 % 2027, >40 % 2028 | state.json → pending_mentions · [Quartr](https://web.quartr.com/m/events/789981) |
@@ -132,6 +134,7 @@ VTS jmenovitě v research logu nefiguruje. Níže jen makro kontext ropy a plynu
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 15. 12. 2026 | Gerdes upgrade na Buy (cíl 16 USD, důvod nedohledán), akcie 14. 12. vnitrodenně 12,85 USD (+1,2 %) [Fakt]. Cíl leží mezi base (14,04) a bull (19,39), krytí dividendy z FCF neřeší → 🔴 + ⚡ vystoupit/redukovat beze změny [Názor] | briefs/alerts/2026-12-15.md, [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-vitesse-energy-nyse-vts-stock-rating-upgraded-by-gerdes-energy-research-2026-12-14/) |
 | 14. 12. 2026 | **Deep dive v1** (na povel z chatu): 🔴 + ⚡ vystoupit/redukovat ke zvážení; scénáře 7,20/14,04/19,39 USD (30/50/20), vážený 13,06 USD ~1,4 % p. a.; break-even WTI pro dividendu ~89 (2027) / ~81 (2028); close 11. 12. **12,70 USD (−7,2 %, nové 52W minimum)**, prices.json opraven z 13,69; insideři za 12M čistě prodávají (9,4 vs. 2,0 mil. USD); do refresh_queue (2. 3. 2027) | [deep-dive-v1.md](deep-dive-v1.md), [IR](https://ir.vitesse-vts.com/stock-data/quote), [Massive](https://massive.com/quote/vts) |
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Deep dive – onboarding |
 | 20. 11. 2026 | Novinky od 18. 11.: bez firemních zpráv. Close 19. 11. 14,55 USD (−0,4 %), 18. 11. 14,61 USD. Těsně nad 52W minimem 14,40 | [Yahoo](https://finance.yahoo.com/quote/VTS?p=VTS) |

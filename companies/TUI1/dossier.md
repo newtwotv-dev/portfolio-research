@@ -1,6 +1,6 @@
 # TUI AG (TUI1) – dossier
 
-_Poslední aktualizace: 12. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
+_Poslední aktualizace: 15. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -106,6 +106,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 14. 12. 2026 | Deutsche Bank (Stuber) | Buy, **cíl 10,10 → 10,90 EUR**: zaostává za sektorem, pro 2027 preferuje Německo před UK. TUI Cruises vydává dluhopis 350 mil. EUR (13. 12.) [Fakt] | web: [Goldesel](https://goldesel.de/aktien/news/tui-aktie-deutsche-bank-hebt-kursziel-auf-1090-euro-an), [finanznachrichten](https://www.finanznachrichten.de/nachrichten-aktien/tui-ag.htm) |
 | 11. 12. 2026 | MS (sales) / GS / Hawkeye | MS sales: rekordní výsledky lodí podpořily střed guidance FY27 underlying EBIT 1,4 mld. EUR (nové jen potvrzení), evropský cestovní ruch +3 % za týden [Fakt]. GS Oil Analyst: drahé frachty drží dražší produkty a jet fuel se normalizuje až v pol. 2027 → úleva na palivu se zpožděním [Odhad autora]. WTI za týden −7,5 %, aerolinky 11. 12. nahoru [Fakt] | log 2026-12 · MS (sales) 11. 12., GS 11. 12. (Oil Analyst), Hawkeye 11. 12. |
 | 11. 12. 2026 | GS (Europe Weekly Kickstart) | Travel & Leisure Neutral beze změny; revize EPS sektoru od začátku íránského konfliktu (27. 2.) −21 %, valuace ropných majors implikují Brent 76 USD dlouhodobě (levnější palivo = plus pro TUI) | log 2026-12 · GS 11. 12. (Europe Weekly Kickstart) |
 | 8.–9. 12. 2026 | UBS / konsenzus | UBS Neutral, cíl 9,60 → 8,50 EUR (8. 12., před výsledky). Konsenzus FY 26 upr. EBIT ~1,28 mld. (Visible Alpha) = splněno. **Rozpor** s JPM OW 12,60 EUR | web: [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-gewinn-runter-dividende-rauf-reicht-der-ausblick-2027-fuer-die-wende) |
