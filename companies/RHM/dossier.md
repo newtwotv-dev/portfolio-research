@@ -1,6 +1,6 @@
 # Rheinmetall (RHM) – dossier
 
-_Poslední aktualizace: 15. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
+_Poslední aktualizace: 16. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
 _Poslední deep dive: companies/RHM/deep-dive-v1.md (29. 11. 2026, [Claude Doc](https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx))_
 
 ## Signál
@@ -146,6 +146,7 @@ FY2026: tržby **~13,2 mld. EUR (dřív 13,7–14,2 mld.)**, operating marže **
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 16. 12. 2026 | Close 15. 12. **835,00 EUR (+4,1 %)**, mezi nejsilnějšími v DAXu, důvod zdroje neuvádějí. Kreml potvrdil dvě krátké sváteční pauzy v bojích (31. 12.–2. 1. a 6.–8. 1.) [Fakt]. Signál 🟡 beze změny | [finanzen.net](https://www.finanzen.net/nachricht/aktien/xetra-schluss-dax-gibt-nach-heidelberg-materials-klar-schlusslicht-16119101), [aktiencheck](https://aktiencheck.de/artikel/waffenruhe-im-ukraine-krieg-zwei-feuerpausen-und-3404-gefangene-was-bedeutet-das) |
 | 15. 12. 2026 | Bundeswehr odmítla **10 hotových systémů Skyranger** nabízených k dodání od srpna; ministerstvo uvádí výkonová omezení, malou časovou výhodu a lepší alternativy, systémy se prodaly jinam. Sériové dodávky (1 prototyp + 18 ks, opce 30) zůstávají na 2027, vývoj protahují změny podvozku, radaru a střel [Fakt]. Riziko exekuce v protivzdušné obraně, bez vlivu na guidance → signál 🟡 beze změny [Názor]. Close 14. 12. 801,40 EUR (−1,2 %) | [Euronews](https://www.euronews.com/2026/12/14/rheinmetall-says-bundeswehr-rejected-10-ready-skyranger-air-defence-systems), [aktiencheck](https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-14) |
 | 9. 12. 2026 | Close 8. 12. 771,00 EUR (−0,9 %, vnitrodenně přes −2 %); JPM potvrdil Neutral, cíl 930 EUR. Arminius (hlasování 9. 12.) dál spíš posun do 2027, potvrzení nenalezeno. Inbox: MS (8. 12.) čeká US obranný rozpočet FY27 spíš 1,0–1,1 bil. USD, priorita drony a munice (nepřímo). Signál beze změny | prices.json (aktiencheck), log 2026-12 · MS 8. 12. |
 | 8. 12. 2026 | 7. 12. −2,8 % na 778,00 EUR (Xetra; spolu s TKMS a Renkem). Drobná zakázka: 16 mobilních sanitních zařízení pro Bundeswehr z rámcové smlouvy (dodávky do 2034, hodnota neuvedena). **Hlasování o Arminius 9. 12. se nepotvrdilo**, zprávy spíš ukazují na posun do 2027 (spor o cenu a množství) – v souladu s firemním „1Q27“ [Fakt, aktiencheck]. Signál beze změny | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-dax-verlierer-des-tages-ruestungsriese-faellt-unter-780-euro), [aktiencheck Arminius](https://aktiencheck.de/artikel/rheinmetall-aktie-euro-stoxx-50-verlierer-am-mittag-arminius-warten-belastet-den) |

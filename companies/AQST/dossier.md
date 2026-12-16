@@ -1,6 +1,6 @@
 # Aquestive Therapeutics (AQST) – dossier
 
-_Poslední aktualizace: 15. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [12753](https://web.quartr.com/m/companies/12753) · IR: [investors.aquestive.com](https://investors.aquestive.com)_
+_Poslední aktualizace: 16. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [12753](https://web.quartr.com/m/companies/12753) · IR: [investors.aquestive.com](https://investors.aquestive.com)_
 _Poslední deep dive: companies/AQST/deep-dive-v1.md (18. 11. 2026, [Claude Doc](https://claude.ai/artifact/NaAfpAtZTFi5dfKvkKobL8))_
 
 ## Signál
@@ -122,6 +122,7 @@ Guidance 2026 beze změny: tržby 46–50 mil. USD, adj. EBITDA −30 až −35 
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 16. 12. 2026 | Akcie 15. 12. **+~13 % na ~4,68 USD** (15:55 ET, close nedohledán; předchozí close 4,13) bez firemní zprávy [Fakt]. Od weekly +15 %, od deep dive (3,70) +26 % → **refresh_queue**. Pozice 14,5 % = největší Tomášova, rámec 3–4 %; vážená hodnota 2,93 USD je 37 % pod cenou, bull 6,45 jen +38 % → ⚡ redukovat platí, důvod zesílil [Názor]. Form 4 z 4. 12. (Boyd, 2 506 ks) jen srážka daně; Form 144 ze 14. 12. dál bez jména | [GuruFocus](https://www.gurufocus.com/news/9257932/aquestive-therapeutics-aqst-stock-jumps-13-on-winning-streak), [SEC Form 4](https://www.sec.gov/Archives/edgar/data/0001398733/000121465926015211/marketforms-74498.xml), briefs/alerts/2026-12-16.md |
 | 15. 12. 2026 | Form 144 ze 14. 12. (oznámený prodej insidera), jméno ani objem nedohledány; ověřit podle Form 4 [Fakt]. Signál beze změny | [Investing.com](https://uk.investing.com/news/stock-market-news/form-144-aquestive-therapeutics-for-14-december-93CH-5034492) |
 | 18. 11. 2026 | Založen dossier + deep dive v1 | companies/AQST/deep-dive-v1.md |
 | 19. 11. 2026 | 18. 11. close 3,78 USD (+2,2 %). Firma oznámila prezentaci CEO na Piper Sandler Healthcare Conference 2. 12. (10:30 ET); výsledky Q4 2026 5. 3. 2027 (Quartr). Žádné FDA ani financování. Signál beze změny | [GlobeNewswire](https://www.globenewswire.com/news-release/2026/11/18/3405512/0/en/aquestive-therapeutics-to-present-at-the-piper-sandler-38th-annual-healthcare-conference.html), [Quartr](https://web.quartr.com/m/events/784036) |

@@ -1,6 +1,6 @@
 # LVMH (MC) – dossier
 
-_Poslední aktualizace: 15. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
+_Poslední aktualizace: 16. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
 _Poslední deep dive: [v1 – 6. 12. 2026](deep-dive-v1.md) (výpočty [valuation-v1.py](valuation-v1.py), Claude Doc: https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs)_
 
 ## Signál
@@ -119,6 +119,7 @@ Kontext H1 2026: tržby 38,6 mld. EUR (+2 % org.), provozní zisk 8,7 mld. (mar�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 15. 12. 2026 | AlphaValue | Accumulate, cíl **512 → 442 EUR** | web: [Idéal Investisseur](https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-hit-a-12-month-low-and-fall-more-than-hermes-and-kering/31733.html) |
 | 14. 12. 2026 | Barclays | **Overweight → Equal Weight, cíl 470 → 410 EUR** ⬇️. LV −2 % v 2027 a růst až v 2028, čínská klientela (~31 % F&LG) ~−7 % v 2026 i 2027, střednědobý org. růst skupiny ~4 %. Luxus na Negative (sektor +2–3 % v 2027, ~3,5 % v 2028–30), Hermès na UW. Konsenzus Bloomberg 15 Buy / 11 Hold / 1 Sell, cíl 475,32 EUR. MS EW, cíl 450 EUR [Fakt] | web: [Investing.com](https://www.investing.com/news/analyst-ratings/lvmh-stock-rating-downgraded-by-barclays-on-luxury-sector-concerns-price-target-cut-to-410-93CH-5085048), [GazeWire](https://gazewire.com/economy/capital-markets/barclays-cuts-lvmh-and-hermes-ratings-as-luxury-sector-view-turns-negative) |
 | 11. 12. 2026 | GS (Europe Weekly Kickstart) | Luxus: v 2027 jen postupné zotavení tažené exekucí značek, růst sektoru 2027 snížen na 6,3 % (z 7,0 %), nejistota Čína/Korea/Francie; rotace vedení od Richemontu a Cucinelli, Burberry ↑ Buy; sektor Neutral. Sedí na náš 🟡 (pomalé zotavení) | log 2026-12 · GS 11. 12. (Europe Weekly Kickstart) |
 | 7. 12. 2026 | SG (Economics, TA) | Francouzský rozpočet spíš přes čl. 49.3 (menší politické riziko, první hlasování o nedůvěře možné 11. 12.); OAT–Bund 124 bp s technickým prostorem k 113–120 bp; DiversifyEU (EK 9. 12.) zvyšuje riziko čínské odvety (nepřímo, ne jménem) | log 2026-12 · SG 7. 12. (Europe Macro Radar, Technical Analysis) |
@@ -154,6 +155,7 @@ Kontext H1 2026: tržby 38,6 mld. EUR (+2 % org.), provozní zisk 8,7 mld. (mar�
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 16. 12. 2026 | 15. 12. **−2,5 % na ~371,10 EUR, nové roční minimum**, slabší než Kering i Hermès, bez firemní zprávy [Fakt]. Signál 🟡 beze změny, ⚡ až ≤ ~330 EUR | [Idéal Investisseur](https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-hit-a-12-month-low-and-fall-more-than-hermes-and-kering/31733.html) |
 | 15. 12. 2026 | **Barclays OW → EW, cíl 410 EUR** (14. 12.), akcie −1,9 % na **380,55 EUR**, 1,3 % nad 52W minimem 375,65 [Fakt]. Barclays leží mezi naším bear a base: zpochybňuje návrat F&LG k růstu v 2027, na kterém stojí base 509 EUR. Přepočet `valuation-v1.py` s cenou 380,55: ~15,8 % p. a. (váhy 30/50/20), při vahách 40/45/15 cíl 452 EUR a ~11,7 % p. a., laťka 9–11 %; reverse DCF ~3,1 % růst při marži 21 % [Odhad]. Názor brokera, ne nová data → signál 🟡 i hranice ⚡ ≤ ~330 EUR beze změny [Názor] | briefs/alerts/2026-12-15.md, [Investing.com](https://www.investing.com/news/analyst-ratings/lvmh-stock-rating-downgraded-by-barclays-on-luxury-sector-concerns-price-target-cut-to-410-93CH-5085048) |
 | 8. 12. 2026 | DB snížila Buy → Hold (cíl 435 EUR), Citi Buy s cílem 514 (z 530) [Fakt]. Cíl DB (435 EUR) leží pod naším váženým cílem 489 EUR i pod base scénářem 509 EUR; scénáře z deep dive v1 beze změny (jde o názor brokera, ne o nová data). Close 7. 12. nedohledán. Signál 🟡 držet beze změny, hranice ⚡ přikoupit ≤ ~330 EUR daleko [Názor] | web: abcbourse, ad-hoc-news (viz Broker views) |
 | 20. 11. 2026 | Onboarding (rychlý dossier) | Quartr, research log, web |

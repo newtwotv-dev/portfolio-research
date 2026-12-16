@@ -1,15 +1,16 @@
 # Pfizer (PFE) – dossier
 
-_Poslední aktualizace: 20. 11. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Pfizer (id 4144)](https://web.quartr.com/m/companies/4144) · IR: [investors.pfizer.com](https://investors.pfizer.com/)_
+_Poslední aktualizace: 16. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Pfizer (id 4144)](https://web.quartr.com/m/companies/4144) · IR: [investors.pfizer.com](https://investors.pfizer.com/)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
 
-**Aktuální:** 🟡 **Sledovat:** Q3 2026 přineslo zvýšenou guidance (tržby 62–64 mld. USD, upr. EPS 2,95–3,05 USD) a nové produkty rostou o 32 %. Firma ale stojí uprostřed patentového útesu (LOE do 2028). Hlavní růstové sázky (měsíční GLP-1 berobenatide, mevrometostat, tilrekimig) přinesou data až v letech 2027–2029. Akcie je na 27,57 USD, ~9–10x upraveného zisku s dividendovým výnosem ~6,2 %. Do deep dive bez akčního signálu. [Názor] · _od 20. 11. 2026_
-**Co by ho zvrátilo:** 🟢 Guidance 2027 (polovina prosince) bez výrazného propadu EPS, pozitivní MEVPRO-1 (Q1 2027), silná data SOLIS-1 (amylin + berobenatide, 2H 2027), důkaz, že akvizice (Metsera, Seagen) nesou tržby nad konsenzem. 🔴 Guidance 2027 výrazně pod konsenzem, selhání MEVPRO nebo berobenatide, zadlužení nad ~3x nebo ohrožení dividendy, další drahá akvizice s nejasnou návratností.
+**Aktuální:** 🟡 **Sledovat (blíž k 🔴):** Výhled 2027 (15. 12.) je pod konsenzem: tržby 58–61 mld. USD (konsenzus ~60,8) a upravené EPS 2,70–2,90 USD (2,94–2,95). Výpadek patentů je větší, než firma říkala loni (~5 mld. USD v 2027 a dalších ~7,5 mld. v 2028), a rok 2028 má být dnem tržeb i zisku. Pokles EPS o ~7 % je ale daleko od hranice −15 %, nové produkty mají růst o ~20 %, dividenda se drží a zadlužení zůstane pod 3×. Za 26,59 USD je to ~9,5× zisk 2027 s výnosem 6,5 %. Nepřikupovat. [Názor] · _🟡 od 20. 11. 2026, přehodnoceno 16. 12. 2026_
+**Co by ho zvrátilo:** 🟢 pozitivní MEVPRO-1 (Q1 2027), silná data SOLIS-1 (amylin + berobenatide, 2H 2027), růst nových produktů nad 20 % a důkaz, že dno 2028 leží nad ~2,25 USD EPS. 🔴 další zvýšení odhadu LOE nebo snížení výhledu 2027, posun dna za rok 2028, selhání MEVPRO nebo berobenatide, zadlužení nad ~3× nebo ohrožení dividendy, další drahá akvizice s nejasnou návratností.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
+| 16. 12. 2026 | 🟡 Sledovat (přehodnoceno, beze změny) | Výhled 2027 pod konsenzem (EPS střed −5 %), LOE ~5 mld. (2027) a ~7,5 mld. USD (2028), dno 2028. Propad EPS ~7 % < hranice 15 %, dividenda drží [Názor] | [Quartr](https://web.quartr.com/m/events/828765), briefs/alerts/2026-12-16.md |
 | 20. 11. 2026 | 🟡 Sledovat | Onboarding. Zvýšená guidance 2026 a růst nových produktů, ale LOE do 2028 a klíčová data až 2027+. Výchozí stav do deep dive | [Quartr Q3 2026](https://web.quartr.com/m/events/723766) |
 
 ## Pozice
@@ -74,7 +75,10 @@ Pfizer je jedna z největších farmaceutických firem světa s tržbami ~63 mld
 ## Guidance a management
 
 - FY 2026: tržby **62–64 mld. USD (střed +1,5 mld.)**, upravené EPS **2,95–3,05 USD (dřív 2,80–3,00)**, daň ~15 %, LOE −1,1 mld. USD, bez buybacků. [Fakt, [Quartr](https://web.quartr.com/m/sources/s67883972206), [Quartr](https://web.quartr.com/m/sources/s50013275339)]
-- Guidance 2027 vyjde **kolem poloviny prosince**. Tlačit budou LOE (Ibrance a Xtandi v US, Eliquis mimo US), IRA (2 produkty v MFP od 2027), 340B a MFN, proti tomu náběh nových produktů. [Fakt, [Quartr](https://web.quartr.com/m/sources/s88719764388669426303097), [Quartr](https://web.quartr.com/m/sources/s73376990562864722209443)]
+- **FY 2027 (15. 12. 2026):** tržby **58–61 mld. USD**, upravené EPS **2,70–2,90 USD**, SI&A 12–13 mld., R&D 11–12 mld., daň ~15 %, hrubá marže v polovině 70 %, capex ~2,5 mld., bez buybacku. Předpoklady: nové a koupené produkty +~20 % op., LOE −~5 mld., FX −0,7 mld., konec evropského kontraktu na Comirnaty −~1 mld. [Fakt, [Quartr](https://web.quartr.com/m/sources/s48506679750), [Quartr](https://web.quartr.com/m/sources/s62950048679), [Quartr](https://web.quartr.com/m/sources/s87918193075692068080414)]
+- **2028:** další LOE ~7,5 mld. USD (Eliquis v US, skoro 100% marže), hrubá marže o pár p. b. níž, dno tržeb i EPS; růst od 2029. [Fakt, [Quartr](https://web.quartr.com/m/sources/s63462416332511681968718), [Quartr](https://web.quartr.com/m/sources/s61878078316381182320625), [Quartr](https://web.quartr.com/m/sources/s80379290956862298970344)]
+- **FY 2026** potvrzeno 15. 12., čeká se horní část rozpětí i po nákladu 0,05 USD za Starna. [Fakt, [Quartr](https://web.quartr.com/m/sources/s52550081371951574687370)]
+- Na callu se management vyhnul potvrzení provozní marže 2028 (dotaz JPM: 27–30 %), samostatnému výhledu covidových produktů i číslům po 2028. Dividendu potvrdil (Q1 2027 0,43 USD). [Fakt/Názor, [Quartr](https://web.quartr.com/m/sources/s94314291784290133689590), [Quartr](https://web.quartr.com/m/sources/s84246821165741717270939)]
 - Dlouhodobě: rizikově vážený vysoký jednociferný CAGR tržeb od konce 2028 do konce 2033. Druhá fáze úspor 2,5 mld. USD má tlumit erozi marží v letech 2027–2029. [Fakt, [Quartr](https://web.quartr.com/m/sources/s71647800420179839319477), [Quartr](https://web.quartr.com/m/sources/s90226269486507799715301)]
 - Alokace kapitálu: reinvestice, držet a zvyšovat dividendu, oddlužení, kapacita na BD ~6 mld. USD. Buybacky až po LOE. [Fakt, [Quartr](https://web.quartr.com/m/sources/s91683392016299657339919)]
 - Tón: Bourla po midterms nečeká změny MFN ani tarifů („rozdělená vláda“), čeká ale vyšetřování v Kongresu. Na Jefferies (17. 11.) řekl, že tlak na ceny v US přijde pod oběma stranami, a za hlavní konkurenty do 2030 označil čínské biotechy. Vyhýbal se konkrétním číslům k 2027. [Fakt/Názor, [Quartr](https://web.quartr.com/m/sources/s91054937666210327281665), [Quartr Jefferies](https://web.quartr.com/m/sources/s195726264020109014891), [Quartr Jefferies](https://web.quartr.com/m/sources/s289379623018156803151)]
@@ -84,13 +88,14 @@ Pfizer je jedna z největších farmaceutických firem světa s tržbami ~63 mld
 | Datum | Událost | Proč na tom záleží |
 |---|---|---|
 | konec 2026 | Update fáze 1/2a amylin + berobenatide (bezpečnost/PK, ne účinnost) a data STAT6 | První signál z obezitní kombinace a z I&I ([Quartr](https://web.quartr.com/m/sources/s83111558095401528579359), [Quartr](https://web.quartr.com/m/sources/s76611794100592081375181)) |
-| ~polovina 12. 2026 | Guidance 2027 | Rozsah propadu kvůli LOE, IRA a MFN ([Quartr](https://web.quartr.com/m/sources/s88719764388669426303097)) |
+| ~~polovina 12.~~ **15. 12. 2026 – proběhlo** | Guidance 2027: EPS 2,70–2,90 USD, tržby 58–61 mld. | Pod konsenzem, akcie −4,9 % na 26,59 USD ([Quartr](https://web.quartr.com/m/events/828765)) |
 | 7. 12. 2026 | Výplata 352. čtvrtletní dividendy | Kontinuita dividendy ([Fool](https://www.fool.com/investing/2026/11/19/pfizer-will-pay-its-352nd-straight-quarterly-divid/)) |
 | konec 2026 | LOE Eliquisu mimo US | Začátek hlavní vlny útesu |
 | 2. 2. 2027 | [Výsledky Q4 2026](https://web.quartr.com/m/events/791903) | Potvrzení guidance 2027 |
 | Q1 2027 | MEVPRO-1 (mevrometostat, rakovina prostaty) | Podle managementu trh až 4x větší než Xtandi ([Quartr](https://web.quartr.com/m/sources/s278204656340172565151), [Quartr Jefferies](https://web.quartr.com/m/sources/s331043889579054900397)) |
 | 2027 | LOE Ibrance a Xtandi v US, 2 produkty v IRA MFP | Tlak na tržby a marže |
 | 2H 2027 | SOLIS-1 (fáze 2b, amylin ± berobenatide), MEVPRO-2 v Q4 2027 | Klíčová data účinnosti v obezitě ([Quartr](https://web.quartr.com/m/sources/s83111558095401528579359)) |
+| 2027 | Elrexfio: rozšíření FDA na monoterapii od 2. linie myelomu (MagnetisMM-5 a MM-32) | Management vidí velký rozdíl proti konsenzu ([Quartr](https://web.quartr.com/m/events/838863)) |
 | 2028 | První schválení berobenatide (měsíční GLP-1) | Vstup na trh obezity ([Quartr](https://web.quartr.com/m/sources/s83161719750966641977485)) |
 | 2028–2029 | Fáze 3 tilrekimig (AD vč. head-to-head s Dupixentem, CHOPN, astma) | Potenciální blockbuster v I&I ([Quartr](https://web.quartr.com/m/sources/s83111558095401528579359)) |
 
@@ -107,6 +112,7 @@ Pfizer je jedna z největších farmaceutických firem světa s tržbami ~63 mld
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 15. 12. 2026 | HSBC (Kumar) | Buy, cíl 35 USD beze změny (před výhledem 2027). Klíčové otázky: co nahradí Ibrance, Xtandi a Eliquis, VEGF bispecifikum, obezita. VESPER-4/5 (4Q27): pravděpodobnost 64 %, po kontrole dat 51 %, dopad −13 / +11 %; MEVPRO-1 43 %, ±4 % | log 2026-12 · HSBC 15. 12. |
 | 11. 12. 2026 | HSBC (client feedback) | Klienti rozděleni před guidance 2028 (15. 12.): EU LO vidí „kitchen-sink“ dno (trough EPS cca 2,25 USD ve 2H28/1H29, 13–14×) a podceněný pipeline (VEGF bispecifika, atirmocyclib, MEVPRO1 v 1Q); US L/S nevěří v páky obratu a vadí jim změna ve vedení financí [Názor klientů]. Nejde o změnu ratingu HSBC (Buy, TP 35) | log 2026-12 · HSBC 11. 12. (Around the clients) |
 | 10. 12. 2026 | HSBC (Kumar) | **Upgrade Hold → Buy, cíl 30 → 35 USD** (+21 % z 28,92). Trh podle HSBC nedává nic za návrat k růstu, konsenzus podceňuje onkologii (atirmociclib, VEGF bispecifikum) a tilrekimig, obezita (VESPER-4/5, 4Q27) jen opce; EPS 2028e +9 % nad konsenzem, div. výnos 6,1 %, LOE 30 % tržeb 2028. **Rozpor** s GS 13F/HFTM (podvážení, shorty) a MS EW | log 2026-12 · HSBC 10. 12. (Healthcare in 2027); [Investing.com](https://www.investing.com/news/stock-market-news/hsbc-upgrades-astrazeneca-pfizer-gsk-and-novartis-to-buy-5079939) |
 | 9. 12. 2026 | GS (Top of Mind) | Změny cen léků (Medicare vyjednávání, uzákonění MFN) téměř jistě součástí zdravotní dohody demokratů s Trumpem v 2027 | log 2026-12 · GS 9. 12. (Top of Mind) |
@@ -134,6 +140,7 @@ Pfizer je jedna z největších farmaceutických firem světa s tržbami ~63 mld
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 16. 12. 2026 | **Výhled 2027 (15. 12.) pod konsenzem**, akcie **−4,9 % na 26,59 USD** (close 14. 12. 27,96) při trojnásobném objemu [Fakt]. Elrexfio: MagnetisMM-5 riziko progrese −44 % (HR 0,56), MM-32 −59 %, podání na FDA [Fakt]. Změněny Signál (🟡 beze změny), Guidance, Katalyzátory | [Quartr guidance](https://web.quartr.com/m/events/828765), [Quartr Elrexfio](https://web.quartr.com/m/events/838863), [Yahoo](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-225802932.html), briefs/alerts/2026-12-16.md |
 | 11. 12. 2026 | HSBC upgrade Hold → Buy, cíl 30 → 35 USD (10. 12.) [Fakt]; akcie v řádném obchodu ~0 %, after-hours +3,9 % (~29,50) [Fakt]. Upside 21 % je pod naší laťkou Buy (+50 %) [Názor]. Signál 🟡 beze změny, rozhodne guidance 2027 (15. 12.). Alert 11. 12. | [Investing.com](https://www.investing.com/news/stock-market-news/hsbc-upgrades-astrazeneca-pfizer-gsk-and-novartis-to-buy-5079939), [Benzinga](https://www.benzinga.com/trading-ideas/movers/26/12/64050085/pfizer-stock-in-focus-after-analyst-upgrade-whats-happening), log 2026-12 · HSBC 10. 12. |
 | 3. 12. 2026 | FDA přijala sNDA k rozšíření LITFULO (ritlecitinib) na nesegmentální vitiligo, PDUFA ve 2H 2027 (oznámeno 2. 12.) [Fakt]. Malá opce v imunologii, guidance 2027 kolem 15. 12. rozhoduje víc [Názor]. Signál beze změny | [Investing.com](https://www.investing.com/news/company-news/fda-accepts-pfizers-litfulo-application-for-vitiligo-treatment-93CH-5061142), [GSM](https://gsmglobalnews.com/article/d20261202-mail-pfizerlitfulo1.html) |
 | 1. 12. 2026 | Jefferies cíl 36 → 37 USD; FDA formálně stáhla registraci Oxbryta (mimo trh od 9/2024, bez finančního dopadu). Signál beze změny | [MarketScreener](https://www.marketscreener.com/news/jefferies-adjusts-pfizer-price-target-to-37-from-36-ce7851ded18ef220), [Federal Register](https://www.federalregister.gov/documents/2026/11/30/2026-24166/global-blood-therapeutics-withdrawal-of-approval-of-new-drug-application-for-oxbryta-voxelotor) |

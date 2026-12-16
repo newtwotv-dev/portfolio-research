@@ -1,6 +1,6 @@
 # Coinbase Global (COIN) – dossier
 
-_Poslední aktualizace: 15. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [Coinbase Global (id 4189)](https://web.quartr.com/m/companies/4189) · IR: [investor.coinbase.com](https://investor.coinbase.com)_
+_Poslední aktualizace: 16. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [Coinbase Global (id 4189)](https://web.quartr.com/m/companies/4189) · IR: [investor.coinbase.com](https://investor.coinbase.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -105,6 +105,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 15. 12. 2026 | Goldman Sachs (Yaro) | Buy, cíl **181 → 156 USD** (předtím 210). **Rozpor:** Wells Fargo EW 106 | web: [24/7 Wall St.](https://247wallst.com/investing/2026/12/15/coinbases-25-collapse-over-1-month-goldman-sachs-expects-65-returns-for-buyers-at-todays-price/) |
 | 14. 12. 2026 | Wells Fargo (Welden) | Equal Weight, **cíl 174 → 106 USD (−39 %)**: slabší krypto a obchodování v 2027. Konsenzus 24 analytiků Buy, cíl 159,46 USD [Fakt] | web: [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/wells-fargo-slashes-coinbase-price-002500185.html) |
 | 11. 12. 2026 | TD / GS / Hawkeye | TD resetovala prognózy BTC/ETH a snížila PT u 5 DAT firem kvůli kvantovým rizikům, obnova podmíněná kvantově odolným zabezpečením; TD Cowen: stablecoiny v reálné ekonomice +48 % r/r, CLARITY Act katalyzátor 2027 [Fakt / Názor autora]. GS: BTC YTD −46 % (nejhorší aktivum). BTC za týden +3,7 % na ~46,9 tis. USD, dál pod hranicí 55–60 tis. [Fakt] | log 2026-12 · TD (sales) 11. 12., TD Cowen 10. 12., GS 11. 12. (US Weekly Kickstart), Hawkeye Recap 12. 12. |
 | 9. 12. 2026 | Hawkeye | +8,84 % (nejlepší v S&P 500): karetní odměny rozšířené o akcie a ETF, připojení k závazku k postkvantové bezpečnosti; Cboe zkoumá tokenizované cenné papíry s Ondo (konkurence) | log 2026-12 · Hawkeye 9. 12. |
@@ -132,6 +133,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 16. 12. 2026 | Close 15. 12. **90,30 USD (−4,6 %)**, nové 52W minimum 88,85; BTC až 43,6 tis. USD, ke konci dne ~45,4 tis. [Fakt]. 🔴 beze změny | [GuruFocus](https://www.gurufocus.com/news/9258115/coinbase-global-inc-coin-shares-fall-46-what-gf-score-of-74-tells-investors), [Unusual Whales](https://unusualwhales.com/news/coinbase-shares-fall-hit-fresh-52-week-low-2026-12-15) |
 | 15. 12. 2026 | Wells Fargo cíl 174 → 106 USD (EW). Akcie 14. 12. **−2,9 % na 94,69 USD**, BTC ~46,4 tis. USD [Fakt]. Potvrzuje důvod pro 🔴, signál beze změny [Názor] | briefs/alerts/2026-12-15.md, [whyisstock](https://www.whyisstock.com/stocks/COIN) |
 | 12. 12. 2026 | Akcie 11. 12. **−3,0 % na 97,53 USD** (od weekly +6,8 %), BTC ~46,6 tis. USD (−1,5 %). Coinbase 11. 12. potvrdila problémy s bankovními převody (wire vklady a výběry) a zpoždění direct deposit, vyšetřuje je. Provozní incident bez vyčíslení dopadu [Fakt]; signál 🔴 beze změny | [gurufocus 11. 12.](https://www.gurufocus.com/news/9252964) |
 | 10. 12. 2026 | Akcie 9. 12. **+8,8 % na 107,39 USD** (od weekly +17,6 %) s BTC +5–6 % k ~50 tis. USD. Nasdaq London (9. 12.): „code red“ na postkvantovou bezpečnost, >50 % BTC na platformě už odolné, nové klíče během dnů a týdnů, návrh migrace Bitcoinu v lednu; **výhled Q4 beze změny**; volatilita 4Q +30 % vs. 3Q; licence DCO/DCM od 9. 12.; predikční trhy >200 mil. run-rate. Spouštěč zvratu „plán postkvantového zabezpečení“ se plní, BTC ale pod 55–60 tis. → 🔴 beze změny. Alert 10. 12. | [Quartr](https://web.quartr.com/m/events/825775), [GuruFocus](https://www.gurufocus.com/news/9248795/is-it-too-late-to-buy-coinbase-global-inc-coin-after-88-rally-gf-value-says-undervalued) |

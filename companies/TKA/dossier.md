@@ -1,6 +1,6 @@
 # thyssenkrupp (TKA) – dossier
 
-_Poslední aktualizace: 13. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [thyssenkrupp (id 5770)](https://web.quartr.com/m/companies/5770) · IR: [thyssenkrupp.com/en/investors](https://www.thyssenkrupp.com/en/investors/calendar)_
+_Poslední aktualizace: 16. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [thyssenkrupp (id 5770)](https://web.quartr.com/m/companies/5770) · IR: [thyssenkrupp.com/en/investors](https://www.thyssenkrupp.com/en/investors/calendar)_
 _Poslední deep dive: companies/TKA/deep-dive-v2.md ([Claude Doc](https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS), 13. 12. 2026; předchozí v1 18. 11. 2026)_
 
 ## Signál
@@ -142,6 +142,7 @@ Steel CMD (28. 9. 2026): střednědobě 1,2 mld.+ EUR adj. EBITDA, většinou ze
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 16. 12. 2026 | Close 15. 12. **9,93 EUR (−2,7 %)**, mezi nejslabšími v MDAXu, bez zprávy; pod oknem pro redukci ~10,4 EUR a nad laťkou ~9,5 EUR [Fakt]. Signál beze změny | [finanzen.at](https://www.finanzen.at/nachrichten/aktien/mdax-aktuell-mdax-liegt-letztendlich-im-minus-1036842767) |
 | 13. 12. 2026 | **Deep dive v2** (spouštěč FY 25/26 + výhled 26/27): signál potvrzen 🔴 + ⚡ redukovat, cíl ~8 % (z 7–8 %). Pravděpodobnosti 25/50/25 → 30/50/20, cíle 5,10/12,00/20,40 → 5,45/11,82/19,35 EUR, vážený výnos ~4 % → ~7 % p. a. (jen díky nižší ceně 10,31). Implikovaná EBITDA oceli v ceně 0,62–0,90 → 0,41–0,66 mld. Nové: spin-off oceli s menšinovým podílem TKA, holdingová net cash ~1,96 mld., penze holdingu ~3,85 mld. (konsolidovaně 4,70), cost base holdingu ~0,22 mld., rating BB/Ba3 stabilní. Aktualizovány Signál, Potvrdí/Vyvrátí; refresh v3 po Q1 26/27 (11. 2. 2027) | companies/TKA/deep-dive-v2.md, [Quartr FY 25/26](https://web.quartr.com/m/events/722119) |
 | 10. 12. 2026 | Akcie 9. 12. **+5,6 % na 10,51 EUR** (nejlepší v MDAXu) po −10,9 % den předtím. Cena zpět nad ~10,4 EUR = okno pro postupnou redukci k ~7–8 % podle alertu 9. 12.; pozice 12,5 %, rodina thyssenkrupp ~17,4 %. Signál beze změny | [aktiencheck](https://aktiencheck.de/artikel/thyssenkrupp-aktie-mdax-gewinner-des-tages-2026-12-09) |
 | 9. 12. 2026 | **FY 2025/26 + výhled 26/27 (8. 12.).** FY: adj. EBIT 804 mil. (nad konsenzem), FCF před M&A −398 mil., net cash 4,2 mld., dividenda 0,15. Výhled 26/27: adj. EBIT 0,6–1,0 mld. (konsenzus ~1,1), FCF −0,7 až −0,4 mld., EBITDA oceli 0,5–0,7 mld., čistý zisk 0–0,4 mld.; oddělení oceli bez termínu. Akcie **−10,9 % na 9,95 EUR** (nejhorší v MDAX i STOXX 600). Aktualizovány Signál, Poslední výsledky, Guidance, Katalyzátory, Broker views. Signál ⚡ redukovat (teze 🟡) → **🔴 teze oslabena + ⚡ redukovat při odrazu**. Pozice 12,1 %, rodina thyssenkrupp 16,8 % (`tools/portfolio.py`, close 8. 12.). Read-across TKCC −5,3 % (L&S), TKMS −0,25 %. Deep dive v2 aktivní v refresh_queue (odložen kvůli alertu) | [Quartr](https://web.quartr.com/m/events/722119), [transcript](https://web.quartr.com/m/documents/5133656), briefs/alerts/2026-12-09.md |

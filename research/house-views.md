@@ -9,6 +9,8 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Téma | Instituce | Pohled | Od | Zdroj (log) |
 |---|---|---|---|---|
+| Globální alokace 6–12 M | BCA CoreMacro (Berezin, Budaghyan, Peloso, Sima) | **Defenzivně, dluhopisy > akcie**, defenzivní sektory, vyspělé trhy mimo US > US, EM neutral (uvnitř EM OW Čína). Vrchol akcií: Budaghyan už byl, Berezin začátek 2027 po tech rally, Peloso 2028–29. **Rozpor** s house view BCA (akcie > dluhopisy) a se SG (kupovat poklesy) | 15. 12. 2026 | log 2026-12 · BCA 15. 12. (Timing The Exit) |
+| Cross-asset 2027 | SG (van Slooten, Bokobza) | **Kupovat poklesy** potvrzeno: S&P 500 8 500, STOXX 600 720 (konec 2027), akcie 55–60 %, dluhopisy 25 %, komodity 15 %, Čína 3 %; obrat Fedu = vrchol USD a další rotace | 15. 12. 2026 | log 2026-12 · SG 15. 12. (Asset Classes In Pictures) |
 | Itálie – volby 2027 | SG (Martinez, Economics) | Meloni favoritkou, ale ne jistě; volby možné od dubna 2027 (rozhodnutí ÚS o Stabilicu možná v lednu). Práh 42 % pro bonus: pravice bez Vannacciho cca 40 %, levice cca 39 %, s FN 46–47 %. Po konci NGEU riziko fiskálního sklouzávání → **širší spready BTP** (dluh cca 140 % HDP). Volby FR/IT/PL 2027 posunou EU doprava (obrana, migrace), ale zfragmentují většiny. **Rozpor** s BCA Savary (long BTP vs. OAT) | 10. 12. 2026 | log 2026-12 · SG 10. 12. (Italy 2027 election) |
 | EU politika – pravicový posun | Gavekal (Gemehl) | AfD v Sasku-Anhaltsku, pravice ve Španělsku a sblížení Le Penová–Meloniová jsou symbolické, pravice je fragmentovaná (ECR / Patrioti / ESN / EPP). Pravděpodobné je přesměrování politik (Green Deal, deregulace); **blokační menšina FR+IT+ES (cca 40 % populace) proti podpoře Ukrajiny je reálná, ne základní scénář**; změna smluv nepravděpodobná. Doplňuje řádek „Ukrajina – financování EU“ (Gemehl, Gudmundsson 27. 11.) | 10. 12. 2026 | log 2026-12 · Gavekal 10. 12. (Video: What Can Europe's Rightward Shift Deliver?) |
 | Multi-asset / AI 2027 | Robeco (van der Welle) | AI spíš „rewiring“ než prasknutí, riziko až po 2027; rotace od enablerů k adopterům, vyšší volatilita. Bear case: imploze capexu, mírná US recese, S&P −40 %+ (CAPE 41), nejvíc zasažena Korea a Tchaj-wan; riziko term premium (deficit US 6 % HDP). EM diskont >40 %, **pozitivní na Koreu**, Čína/Brazílie/Indie levné. Doplňuje řádek Robeco 11. 11. (OW akcií, US) | 10. 12. 2026 | log 2026-12 · Robeco 10. 12. (2027 Outlook) |
@@ -284,6 +286,8 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Téma | Instituce | Pohled | Od | Zdroj (log) |
 |---|---|---|---|---|
+| Jen (JPY) | Gavekal (Sikand) / BCA (Berezin, Budaghyan) | **Býčí:** trh přeceňuje fiskální riziko, BoJ překoná očekávání hiků a Fed je zklame. BCA: short EUR/JPY (jen −39 % pod férovou hodnotou) a long koš KRW, JPY, TWD, CNY, SGD, CHF vs. USD. **Rozpor:** MS long USD/JPY, cíl 163 | 15. 12. 2026 | log 2026-12 · Gavekal 15. 12.; BCA 15. 12. |
+| EUR/USD | BCA (Peloso, Berezin) | Cca **1,05 v 1H27** (francouzské volby, recese eurozóny), nákupní příležitost ve 2Q27. Budaghyan: dolar padne spolu s US akciemi | 15. 12. 2026 | log 2026-12 · BCA 15. 12. (Timing The Exit) |
 | Brent 1H 2027 | Gavekal (Holland) | **Podlaha 70 USD, průměr cca 80 USD v 1H27.** Pád po FOMC je snižování rizika, ne konec krize; přebytek IEA 2,5 mb/d pohltí obnova zásob (Čína, OECD, Indie). **Rozpor:** GS 1Q27 96 a MS 95 (výš), JPM vysoké 70. léta, Alpine Zhao 50 (níž) | 14. 12. 2026 | log 2026-12 · Gavekal 14. 12. (After Oil's Fall) |
 | Ropa – exporty z Perského zálivu (adaptace) | GS (Quiroga, Dart, Struyven) | Export roste díky adaptaci, útoky na tankery od MoU (17. 6.) ho průkazně nebrzdí. Podíl úrovně 2025 (listopad → prosinec): ropa 93 → 98 %, produkty 54 → 62 %, LNG 47 → 57 %. LNG strop cca 83 % do najetí katarských expanzí v 2027, produkty pod úrovní 2025 do pol. 2027. Podporuje pokles cen v 2027, riziko nahoru jsou údery na exportní zařízení. **Rozpor** se SG Haigh (ropa cca 65 %, produkty cca 17 %); shoda s Alpine Alamariu a MS Rats | 10. 12. 2026 | log 2026-12 · GS 10. 12. (Commodity Analyst: Energy Supply Adaptation Outweighs Attacks) |
 | Ropa – tankery / frachty | GS (Grigsby, Struyven) | Nedostatek tankerů nehrozí (cca 25 % ložné kapacity stojí, flotila +6–8 % ročně 2027–28). Frachty cca 15 USD/bbl (5× průměr 2025) budou klesat, ale v 2027 zůstanou víc než 2× nad normálem → širší Brent–WTI, nižší marže rafinerií, dražší produkty. Hlavní riziko dolů je mír. **Rozpor** s HSBC (tankery pozitivně), shoda s BCA Papic (short tankery) | 11. 12. 2026 | log 2026-12 · GS 11. 12. (Oil Analyst: Tankers) |
@@ -481,6 +485,11 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Firma | Instituce | Rating / cílová cena | Od | Zdroj (log) |
 |---|---|---|---|---|
+| CSG | Morgan Stanley (Law) | **Equal Weight (z Overweight), PT 10 EUR (ze 30)**; důvody zdroj neuvádí. Níž než JPM 12, BofA 13, DB 14 | 15. 12. 2026 | web, alert 16. 12. 2026 |
+| COIN | Goldman Sachs (Yaro) | Buy, **PT 156 USD (ze 181)**. **Rozpor:** Wells Fargo EW 106 | 15. 12. 2026 | web, alert 16. 12. 2026 |
+| MC | AlphaValue | Accumulate, **PT 442 EUR (z 512)** | 15. 12. 2026 | web, alert 16. 12. 2026 |
+| MU | Baird (Gerra) | Outperform, PT 1 520 USD potvrzen: růst nabídky DRAM v 2027 zpomalí. **Rozpor** se škrty pěti bank 14. 12. | 15. 12. 2026 | web, alert 16. 12. 2026 |
+| NOVO / PFE | HSBC (Kumar) | Hold 300 DKK / Buy 35 USD beze změny (ceny 9. 12., před výhledem PFE 2027); CagriSema FDA: pravděpodobnost 89 %, po kontrole dat 58 %, dopad −14 / +3 % | 15. 12. 2026 | log 2026-12 · HSBC 15. 12. |
 | MC | Barclays | **Equal Weight (z Overweight), PT 410 EUR (ze 470)**: Louis Vuitton −2 % v 2027, růst až 2028, střednědobý org. růst skupiny cca 4 % | 14. 12. 2026 | web, alert 15. 12. 2026 |
 | MU | BofA / MS / Wedbush / Cantor / Susquehanna | Ratingy beze změny (Buy / OW / Outperform / OW / Positive), **PT 950 / 1 080 / 1 200 / 1 500 / 1 750 USD** (z 1 550 / 1 200 / 1 400 / 2 000 / 2 000). **Rozpor** s Bernstein (MP 760) a BNP (Neutral 775) | 14. 12. 2026 | web, alert 15. 12. 2026 |
 | COIN | Wells Fargo (Welden) | Equal Weight, **PT 106 USD (ze 174)**, slabší obchodování s kryptem v 2027 | 14. 12. 2026 | web, alert 15. 12. 2026 |
@@ -522,6 +531,9 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Datum | Instituce | Co | Z → na | Zdroj (log) |
 |---|---|---|---|---|
+| 15. 12. 2026 | Morgan Stanley | CSG | OW → **EW**, 30 → 10 EUR | web, alert 16. 12. 2026 |
+| 15. 12. 2026 | Goldman Sachs | COIN cíl | 181 → 156 USD (Buy) | web, alert 16. 12. 2026 |
+| 15. 12. 2026 | AlphaValue | MC cíl | 512 → 442 EUR (Accumulate) | web, alert 16. 12. 2026 |
 | 14. 12. 2026 | Barclays | LVMH (MC) | OW → **EW**, 470 → 410 EUR | web, alert 15. 12. 2026 |
 | 14. 12. 2026 | Barclays | Luxus / Hermès | Neutral → **Negative** / EW → **UW** | web, alert 15. 12. 2026 |
 | 14. 12. 2026 | BofA | MU – cíl | 1 550 → **950 USD** (Buy beze změny) | web, alert 15. 12. 2026 |
