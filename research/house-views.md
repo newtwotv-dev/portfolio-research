@@ -202,6 +202,7 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 | US–Čína exportní kontroly | MS (Salvatore) | **G20 preview (8. 12.): základ = prodloužení příměří z Busanu (platí do 10. 1.) s úpravami, bez velkého obchodu.** Section 301 do 20 % = návrat k rovnováze, 40 % = odveta. Hlavní riziko NDAA (MATCH, Chip Security, AI OVERWATCH, RASA) a pravidlo BIS (licenční termín 17. 2. 2027); červená linie Pekingu = MATCH Act → vzácné zeminy. Korea: USTR navrhuje clo do 15 % | 8. 12. 2026 (z 23. 11.) | log 2026-11 · MS 23. 11. (Public Policy), log 2026-12 · MS 8. 12. (G20 Summit Preview) |
 | US–Čína exportní kontroly / DC v JV Asii | Gavekal (Miller) | Huang zpět, ale jestřábi mají navrch: pravidla od 19. 11. přenášejí licence a prověřování zákazníků na zámořská DC (i pro instalované vybavení), Nvidia zastavila dodávky serverů do JV Asie; 32 % kapacity DC v SG/MY/TH/ID napojeno na Čínu (Natixis) → rušení projektů (dluh 48 mld. USD). **Rozpor** uvnitř Gavekalu (Denyer 25. 11.: přesun, ne zrušení) | 27. 11. 2026 | log 2026-11 · Gavekal 27. 11. (Nvidia Aftershock) |
 | US–Čína – Pax Silica (AI řetězec) | Gavekal (Miller) | Po roce 26 členů, ale bez hmatatelného průmyslového výsledku a bez pevných závazků konsorcia (SoftBank, Temasek, Mubadala). Test: hub New Clark City na Filipínách (nikl, měď, montáž čipů, cíl TSMC a Foxconn; 2 GW = 10× dostupná kapacita). Konkrétní výsledky zatím přináší DFC, Pentagon a ministerstvo obchodu mimo Pax Silica. V 2027 sledovat peníze DFC, závazné dohody a kotevního nájemce | 10. 12. 2026 | log 2026-12 · Gavekal 10. 12. (From Pax Americana To Pax Silica) |
+| US–Čína – příměří a MATCH Act | Gavekal (Kroeber) | Příměří se po 10. 1. **nejspíš prodlouží o 2–3 měsíce**, zůstane ale křehké. Hlavní riziko je Kongres: MATCH Act (zařízení na výrobu čipů vč. ASML a TEL) v NDAA, šance na schválení v tomto zasedání cca 50:50, jinak znovu na jaře. Shoda s Millerem a MS Salvatore | 16. 12. 2026 | log 2026-12 · Gavekal 16. 12. |
 | US–Čína – G20 Miami a příměří | Gavekal (Miller) | Summit 14.–15. 12. = bilaterální dohody s Trumpem. Základ: **další krátké prodloužení příměří** (vyprší 10. 1.; Trump řekl, že ho prodlouží, +7,5 p. b. cla po Section 301 je s ním v souladu). Riziko: NDAA se zákazem Blackwell do Číny ≥18 M a přísnějšími pravidly pro DUV ASML → čínská odveta (vzácné zeminy); kolaps příměří v 2027 by nepřekvapil. Vietnam 35/20 %, Indie 25/17 % (bez/s dohodou). Shoda s MS Salvatore (8. 12.) a Alpine | 11. 12. 2026 | log 2026-12 · Gavekal 11. 12. (Geoeconomic Monitor: Cutting Deals) |
 | EU polovodiče / AI enablery | GS (Duval) | Konstruktivně: adopce AI raná, compute poptávka cca 5× nabídka, úzká hrdla se šíří na paměť, CPU, fotoniku a energii; Buy ASML (CL, PT 2 315 EUR), Infineon (91 EUR), Logitech (99 CHF), Technoprobe (44 EUR) | 27. 11. 2026 | log 2026-11 · GS 27. 11. (AI & Semis Symposium) |
 | Paměti – poptávka (kvalitativně) | GS (Duval, symposium) | Paměť jako budoucí architektonické omezení AI (agentní AI násobí kontext); ASML: silná paměťová litografie 2027/28, EUV na DRAM 1c; Logitech: ceny pamětí tlačí marži. **Rozpor** s TrendForce (25. 11.) a BCA (UW paměti) | 27. 11. 2026 | log 2026-11 · GS 27. 11. (AI & Semis Symposium) |
@@ -485,6 +486,8 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Firma | Instituce | Rating / cílová cena | Od | Zdroj (log) |
 |---|---|---|---|---|
+| TKMS | Citi (Armitage) | **Neutral/High Risk (z Buy/High Risk), PT 100 EUR beze změny**: ocenění po růstu; v sektoru preferuje RENK (62) a MTU (480), nejméně Saab. **Rozpor:** mwb Buy 140, DB a Bernstein 115 | 16. 12. 2026 | web, alert 17. 12. 2026 |
+| PFE | GS / Morgan Stanley / BofA / Guggenheim | **PT 24 (z 28) / 24 (z 26) / 27 (z 28) / 33 USD**, ratingy beze změny (Neutral / EW / Neutral / Buy). BofA EPS 2028 2,19 USD (konsenzus před callem 2,43). **Rozpor** s HSBC (Buy 35) | 16. 12. 2026 | web, alert 17. 12. 2026 |
 | CSG | Morgan Stanley (Law) | **Equal Weight (z Overweight), PT 10 EUR (ze 30)**; důvody zdroj neuvádí. Níž než JPM 12, BofA 13, DB 14 | 15. 12. 2026 | web, alert 16. 12. 2026 |
 | COIN | Goldman Sachs (Yaro) | Buy, **PT 156 USD (ze 181)**. **Rozpor:** Wells Fargo EW 106 | 15. 12. 2026 | web, alert 16. 12. 2026 |
 | MC | AlphaValue | Accumulate, **PT 442 EUR (z 512)** | 15. 12. 2026 | web, alert 16. 12. 2026 |
@@ -531,6 +534,10 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Datum | Instituce | Co | Z → na | Zdroj (log) |
 |---|---|---|---|---|
+| 16. 12. 2026 | Citi | TKMS | Buy → **Neutral**, PT 100 EUR beze změny | web, alert 17. 12. 2026 |
+| 16. 12. 2026 | Goldman Sachs | PFE cíl | 28 → 24 USD (Neutral) | web, alert 17. 12. 2026 |
+| 16. 12. 2026 | Morgan Stanley | PFE cíl | 26 → 24 USD (EW) | web, alert 17. 12. 2026 |
+| 16. 12. 2026 | BofA | PFE cíl | 28 → 27 USD (Neutral) | web, alert 17. 12. 2026 |
 | 15. 12. 2026 | Morgan Stanley | CSG | OW → **EW**, 30 → 10 EUR | web, alert 16. 12. 2026 |
 | 15. 12. 2026 | Goldman Sachs | COIN cíl | 181 → 156 USD (Buy) | web, alert 16. 12. 2026 |
 | 15. 12. 2026 | AlphaValue | MC cíl | 512 → 442 EUR (Accumulate) | web, alert 16. 12. 2026 |

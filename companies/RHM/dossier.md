@@ -1,6 +1,6 @@
 # Rheinmetall (RHM) – dossier
 
-_Poslední aktualizace: 16. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
+_Poslední aktualizace: 17. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
 _Poslední deep dive: companies/RHM/deep-dive-v1.md (29. 11. 2026, [Claude Doc](https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx))_
 
 ## Signál
@@ -111,6 +111,7 @@ FY2026: tržby **~13,2 mld. EUR (dřív 13,7–14,2 mld.)**, operating marže **
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 16. 12. 2026 | Citi (sektorový výhled 2027) | Podle médií pochybuje i o snížených cílech 2030 (33–37 mld. EUR) a vidí prostor pro výrazný pokles dodávek munice. Rating a cíl média neuvádějí (naposledy 4. 12.: Buy, 1 099 → 1 083 EUR) | web: [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-prognose-kursziele-930-bis-1350-euro-16-dezember-2026), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/rheinmetall-slips-as-berlin-confirms-it-turned-down-skyranger-offer-with-citi-flagging-munitions/70679980), [stock-world](https://www.stock-world.de/rheinmetall-aktie-citi-bleibt-dabei/) |
 | 11. 12. 2026 | GS (Europe Weekly Kickstart) | Defense OW potvrzen v tabulce sektorových doporučení | log 2026-12 · GS 11. 12. (Europe Weekly Kickstart) |
 | 10. 12. 2026 | Gavekal (Gemehl) / MS (Space) | Gemehl: riziko blokační menšiny FR+IT+ES proti financování Ukrajiny po volbách 2027. MS: suverénní vesmírný program Německa, obrana 2. největší zdroj poptávky po konstelacích (RHM nejmenován) | log 2026-12 · Gavekal 10. 12. (Video), MS 10. 12. (Space) |
 | 4. 12. 2026 | MS (Riggio; citováno v sales) | **OW, PT 1 100 EUR.** De-rating cca −40 % YTD vs. downgrade EPS −18 %, trh ztratil důvěru v cíle [Fakt]; milníky CMD reset, Arminius (>12 mld. EUR), několik kvartálů plnění, obnova potrvá [Názor autora]. Evropská obrana za týden cca +7 %, HF v Evropě přidávají A&D [Fakt] | log 2026-12 · MS (sales) 4. 12. (Global Reflections) |
@@ -146,6 +147,7 @@ FY2026: tržby **~13,2 mld. EUR (dřív 13,7–14,2 mld.)**, operating marže **
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 17. 12. 2026 | Close 16. 12. **790,80 EUR (−5,2 %)**, nejslabší v DAXu a celé úterní zisky pryč: Citi pochybuje o cílech 2030 a čeká nižší dodávky munice, k tomu downgrade TKMS a slabý trh. Firemní zpráva žádná [Fakt]. Riziko odvolávek munice (W&A marže) je v deep dive, nejde o nová data → 🟡 beze změny; u Michala (10,4 %, rámec 3–5 %) trvá ⚡ ke zvážení redukovat [Názor] | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-prognose-kursziele-930-bis-1350-euro-16-dezember-2026), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/rheinmetall-slips-as-berlin-confirms-it-turned-down-skyranger-offer-with-citi-flagging-munitions/70679980), briefs/alerts/2026-12-17.md |
 | 16. 12. 2026 | Close 15. 12. **835,00 EUR (+4,1 %)**, mezi nejsilnějšími v DAXu, důvod zdroje neuvádějí. Kreml potvrdil dvě krátké sváteční pauzy v bojích (31. 12.–2. 1. a 6.–8. 1.) [Fakt]. Signál 🟡 beze změny | [finanzen.net](https://www.finanzen.net/nachricht/aktien/xetra-schluss-dax-gibt-nach-heidelberg-materials-klar-schlusslicht-16119101), [aktiencheck](https://aktiencheck.de/artikel/waffenruhe-im-ukraine-krieg-zwei-feuerpausen-und-3404-gefangene-was-bedeutet-das) |
 | 15. 12. 2026 | Bundeswehr odmítla **10 hotových systémů Skyranger** nabízených k dodání od srpna; ministerstvo uvádí výkonová omezení, malou časovou výhodu a lepší alternativy, systémy se prodaly jinam. Sériové dodávky (1 prototyp + 18 ks, opce 30) zůstávají na 2027, vývoj protahují změny podvozku, radaru a střel [Fakt]. Riziko exekuce v protivzdušné obraně, bez vlivu na guidance → signál 🟡 beze změny [Názor]. Close 14. 12. 801,40 EUR (−1,2 %) | [Euronews](https://www.euronews.com/2026/12/14/rheinmetall-says-bundeswehr-rejected-10-ready-skyranger-air-defence-systems), [aktiencheck](https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-14) |
 | 9. 12. 2026 | Close 8. 12. 771,00 EUR (−0,9 %, vnitrodenně přes −2 %); JPM potvrdil Neutral, cíl 930 EUR. Arminius (hlasování 9. 12.) dál spíš posun do 2027, potvrzení nenalezeno. Inbox: MS (8. 12.) čeká US obranný rozpočet FY27 spíš 1,0–1,1 bil. USD, priorita drony a munice (nepřímo). Signál beze změny | prices.json (aktiencheck), log 2026-12 · MS 8. 12. |

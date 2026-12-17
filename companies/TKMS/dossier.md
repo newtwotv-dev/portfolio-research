@@ -1,6 +1,6 @@
 # TKMS (ThyssenKrupp Marine Systems) (TKMS) – dossier
 
-_Poslední aktualizace: 14. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [TKMS (id 21594)](https://web.quartr.com/m/companies/21594) · IR: [tkms.com/investor-relations](https://www.tkms.com/en/investor-relations)_
+_Poslední aktualizace: 17. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [TKMS (id 21594)](https://web.quartr.com/m/companies/21594) · IR: [tkms.com/investor-relations](https://www.tkms.com/en/investor-relations)_
 _Poslední deep dive: [v1 – 14. 12. 2026](deep-dive-v1.md) · [Claude Doc](https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm)_
 
 ## Signál
@@ -110,6 +110,7 @@ Cíl k 12/2028 = EV/EBIT × adj. EBIT FY 28/29 + čistá finanční pozice + div
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 16. 12. 2026 | Citi (Armitage) | **Buy → Neutral (High Risk), cíl 100 EUR beze změny**: ocenění po růstu ceny férové; krátkodobý růst silný, dlouhodobě brzdí plató německého rozpočtu, nízké marže, nerovnoměrný cash flow. Preferuje RENK a MTU | web: [aktiencheck](https://aktiencheck.de/artikel/warum-faellt-tkms-aktie-heute-16-dezember-2026), [Börse Express](https://www.boerse-express.com/news/articles/tkms-aktie-citigroup-setzt-lieber-auf-renk-972352) |
 | 11. 12. 2026 | GS (Europe Weekly Kickstart) | Defense OW potvrzen v tabulce sektorových doporučení | log 2026-12 · GS 11. 12. (Europe Weekly Kickstart) |
 | 10. 12. 2026 | Gavekal (Gemehl) | Riziko blokační menšiny FR+IT+ES proti financování Ukrajiny z EU po volbách 2027 (nepřímo) | log 2026-12 · Gavekal 10. 12. (Video) |
 | 18. 11. 2026 | mwb research | Buy potvrzeno, cíl 140 EUR. Čeká backlog téměř 30 mld. EUR | web: [Börse Express](https://www.boerse-express.com/news/articles/tkms-aktie-mwb-research-bestaetigt-kaufempfehlung-964436) |
@@ -126,6 +127,7 @@ Cíl k 12/2028 = EV/EBIT × adj. EBIT FY 28/29 + čistá finanční pozice + div
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 17. 12. 2026 | **Citi (Armitage) Buy → Neutral, cíl 100 EUR beze změny** kvůli ocenění; akcie 16. 12. **−6,7 % na 79,20 EUR**, od weekly −7,9 % [Fakt]. Vážený cíl 98,1 EUR dává z téhle ceny ~11,3 % p. a., tedy spodní hranu laťky 11–13 % [Odhad]. ⚡ přikoupit až pod ~77 EUR zůstává, navíc efektivní expozice přes TKA a celá obrana (26 %) jsou nad rámcem → 🟡 držet, nepřikupovat beze změny [Názor] | [aktiencheck](https://aktiencheck.de/artikel/warum-faellt-tkms-aktie-heute-16-dezember-2026), [Investing.com](https://ca.investing.com/news/analyst-ratings/tkms-stock-drops-as-citi-downgrades-on-valuation-concerns-5015997), briefs/alerts/2026-12-17.md |
 | 14. 12. 2026 | **Deep dive v1** (na povel z chatu): signál 🟡 držet, nepřikupovat; scénáře 56,6/99,2/137,2 EUR (25/50/25), vážený 98,1 EUR ~6,8 % p. a. vs. 11–13 %; efektivní expozice přes TKA ~9,4 %; do refresh_queue k 11. 2. 2027 | [deep-dive-v1.md](deep-dive-v1.md), [Claude Doc](https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm) |
 | 8. 12. 2026 | Reakce na výsledky: 7. 12. **−4,45 % na 81,50 EUR** (Xetra, ráno až −6 %), trh zklamal výhled tržeb 26/27 jen +2–5 %; Citi (Armitage) i Bernstein (Rabier) považují výhled za konzervativní, nové cíle zatím nejsou [Fakt]. Od weekly −4,5 %. CMD 9. 6. 2027 (Quartr). Signál 🟡 beze změny | [aktiencheck](https://aktiencheck.de/artikel/tkms-aktie-mdax-verlierer-des-tages-2026-12-07), [finanznachrichten/dpa](https://www.finanznachrichten.de/nachrichten-2026-12/70318344-aktien-im-fokus-ruestungswerte-kontern-erholung-mit-verlusten-vor-allem-tkms-016.htm), [Quartr](https://web.quartr.com/m/events/827328) |
 | 19. 11. 2026 | Onboarding (rychlý dossier) | Tracker |

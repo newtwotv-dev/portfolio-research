@@ -1,6 +1,6 @@
 # CSG (Czechoslovak Group) (CSG) – dossier
 
-_Poslední aktualizace: 16. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [CSG (id 21954)](https://web.quartr.com/m/companies/21954) · IR: [investors.csg.com](https://investors.csg.com/case)_
+_Poslední aktualizace: 17. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [CSG (id 21954)](https://web.quartr.com/m/companies/21954) · IR: [investors.csg.com](https://investors.csg.com/case)_
 _Poslední deep dive: [companies/CSG/deep-dive-v1.md](deep-dive-v1.md), 20. 11. 2026 ([Claude Doc](https://claude.ai/artifact/BKYryLXPMitFSxrbgMBk3K))_
 
 ## Signál
@@ -131,6 +131,7 @@ FY 2026: tržby 7,4–7,6 mld. EUR potvrzeny. Adj. operating EBIT marže **cca 2
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 17. 12. 2026 | Praha 16. 12. **196,00 Kč (−2,8 %)**, ~8,00 EUR; 52W minimum 193,30 Kč z 15. 12. [Fakt]. Cena je na ~8 EUR, kde deep dive uvažoval o přikoupení. Platí důvody z 16. 12. proti: pozice 9,6 % i obrana 26 % nad limitem, chybí výhled 2027, v pátek 18. 12. prodeje indexových fondů (STOXX 600) → 🟡 beze změny [Názor] | [Patria](https://www.patria.cz/akcie/aa0d57c0-7f3a-4223-bac0-a035bce94c18/czechoslovak-group/online.html) |
 | 16. 12. 2026 | **MS snížila na EW, cíl 10 EUR** (ze 30) [Fakt]; pod naším base 12,59 i váženým cílem 12,02 EUR. Praha 15. 12. 201,60 Kč (+0,2 %, ~8,23 EUR); XTB píše o poklesu pod 8 EUR v Amsterdamu (s pražskou cenou nesedí). Cena je těsně nad ~8 EUR, kde deep dive uvažoval o přikoupení, ale pozice (9,5 %) i obrana (26 %) jsou nad limitem a chybí výhled 2027 → signál 🟡 beze změny [Názor] | [FXstreet.cz](https://www.fxstreet.cz/zpravodajstvi-212028.html), [XTB](https://www.xtb.com/cz/trzni-analyzy/zpravy-z-trhu/csg-pada-pod-8-eur-vyrazeni-z-indexu-i-tlak-na-marze-srazeji-akcii-k-historickym-minimum), briefs/alerts/2026-12-16.md |
 | 14. 12. 2026 | Týdenní souhrn: 8. 12. Praha poprvé pod 200 Kč (minimum 198,90 Kč, Amsterdam ~8,13 EUR); důvody podle Peníze247 čistý dluh 4,3 mld. EUR, FCF 9M −780 mil. EUR, daňové prodeje ke konci roku [Fakt]. 11. 12. Praha 207 Kč, za týden −3,7 % v CZK. Prodeje pasivních fondů na close 18. 12. (STOXX 600). Signál beze změny | [Peníze247](https://penize247.cz/clanky/csg-akcie-pod-200-korun-investori-kapituluji) |
 | 8. 12. 2026 | 7. 12. Praha **208 CZK (−3,9 %), nové minimum**, bez firemní zprávy, obrana slabá (≈ 8,53 EUR [Odhad při EUR/CZK 24,38]). Od weekly −3,9 %. Blíží se vyřazení ze STOXX 600 (21. 12.). Signál beze změny | [ČTK](https://www.ceskenoviny.cz/zpravy/prazska-burza-znovu-oslabila-px-klesa-od-zacatku-prosince/2912191) |

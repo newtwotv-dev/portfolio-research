@@ -1,6 +1,6 @@
 # LVMH (MC) – dossier
 
-_Poslední aktualizace: 16. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
+_Poslední aktualizace: 17. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
 _Poslední deep dive: [v1 – 6. 12. 2026](deep-dive-v1.md) (výpočty [valuation-v1.py](valuation-v1.py), Claude Doc: https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs)_
 
 ## Signál
@@ -155,6 +155,7 @@ Kontext H1 2026: tržby 38,6 mld. EUR (+2 % org.), provozní zisk 8,7 mld. (mar�
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 17. 12. 2026 | 16. 12. **−3,2 % na ~358,45 EUR**, nejníž za šest let (minimum 358,05), za týden −9 %, bez firemní zprávy; Kering −5,2 % [Fakt]. K hranici ⚡ ≤ ~330 EUR zbývá ~8 %. Signál 🟡 beze změny [Názor] | [Idéal Investisseur](https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-erase-six-years-of-trading-and-touch-eur358-05-intraday/31872.html) |
 | 16. 12. 2026 | 15. 12. **−2,5 % na ~371,10 EUR, nové roční minimum**, slabší než Kering i Hermès, bez firemní zprávy [Fakt]. Signál 🟡 beze změny, ⚡ až ≤ ~330 EUR | [Idéal Investisseur](https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-hit-a-12-month-low-and-fall-more-than-hermes-and-kering/31733.html) |
 | 15. 12. 2026 | **Barclays OW → EW, cíl 410 EUR** (14. 12.), akcie −1,9 % na **380,55 EUR**, 1,3 % nad 52W minimem 375,65 [Fakt]. Barclays leží mezi naším bear a base: zpochybňuje návrat F&LG k růstu v 2027, na kterém stojí base 509 EUR. Přepočet `valuation-v1.py` s cenou 380,55: ~15,8 % p. a. (váhy 30/50/20), při vahách 40/45/15 cíl 452 EUR a ~11,7 % p. a., laťka 9–11 %; reverse DCF ~3,1 % růst při marži 21 % [Odhad]. Názor brokera, ne nová data → signál 🟡 i hranice ⚡ ≤ ~330 EUR beze změny [Názor] | briefs/alerts/2026-12-15.md, [Investing.com](https://www.investing.com/news/analyst-ratings/lvmh-stock-rating-downgraded-by-barclays-on-luxury-sector-concerns-price-target-cut-to-410-93CH-5085048) |
 | 8. 12. 2026 | DB snížila Buy → Hold (cíl 435 EUR), Citi Buy s cílem 514 (z 530) [Fakt]. Cíl DB (435 EUR) leží pod naším váženým cílem 489 EUR i pod base scénářem 509 EUR; scénáře z deep dive v1 beze změny (jde o názor brokera, ne o nová data). Close 7. 12. nedohledán. Signál 🟡 držet beze změny, hranice ⚡ přikoupit ≤ ~330 EUR daleko [Názor] | web: abcbourse, ad-hoc-news (viz Broker views) |

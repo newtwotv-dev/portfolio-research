@@ -1,6 +1,6 @@
 # Micron Technology (MU) – dossier
 
-_Poslední aktualizace: 16. 12. 2026 · Tier: A · Skupina: Polovodiče · Quartr: [Micron Technology (id 5199)](https://web.quartr.com/m/companies/5199) · IR: [investors.micron.com](https://investors.micron.com)_
+_Poslední aktualizace: 17. 12. 2026 · Tier: A · Skupina: Polovodiče · Quartr: [Micron Technology (id 5199)](https://web.quartr.com/m/companies/5199) · IR: [investors.micron.com](https://investors.micron.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -88,6 +88,7 @@ Micron je jeden ze tří globálních výrobců DRAM (z 10–15 hráčů kolem r
 
 | Datum | Událost | Proč na tom záleží |
 |---|---|---|
+| 2028 | Start výroby LPDDR5X pro Apple v Manassasu (kontrakt 8,5 mld. USD) | Odběr mimo AI datacentra ([Reuters/Investing](https://ca.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5017031)) |
 | 1. 12. 2026 | [UBS Global Technology and AI Conference](https://web.quartr.com/m/events/801563) | Komentář k cenám 2027/28 a ke capital return |
 | 9. 12. 2026 | Konec omezení z CHIPS Act | Start vyšších buybacků, nová autorizace ([Quartr](https://web.quartr.com/m/sources/s329493047807869614976)) |
 | 17. 12. 2026 (po zavření, 21:30 UTC) | [Výsledky FQ1 FY27](https://web.quartr.com/m/events/760934) | Plnění guidance 61,5 mld., guidance FQ2, capex FY27, výše buybacku (termín podle Quartru 23. 11.: 17. 12.; dřív uváděno 16. 12.) |
@@ -166,6 +167,7 @@ Micron je jeden ze tří globálních výrobců DRAM (z 10–15 hráčů kolem r
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 17. 12. 2026 | **Apple koupí paměti za 8,5 mld. USD** z Manassasu (LPDDR5X pro vlastní 5G modemy, proces 1-alpha, výroba od 2028, období neuvedeno); MU tam investuje přes 1 mld. navíc [Fakt]. Akcie 16. 12. **+7,9 % na 801,79 USD**, od weekly +6,0 %. Celek = ~6 % tržeb FY26, navíc rozložený do let po 2028: diverzifikace mimo AI, na zisk 2027 bez vlivu. Signál 🟡 beze změny, dnes po zavření FQ1 [Názor]. Oprava: close 15. 12. ~743,3 USD (+0,5 %), ne 765 | [Reuters/Investing](https://ca.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5017031), [UPI/Yahoo](https://finance.yahoo.com/technology/articles/apple-micron-expand-partnership-build-202058485.html), [bullstory](https://bullstory.io/en/markets/us/movers/2026-12-16), briefs/alerts/2026-12-17.md |
 | 16. 12. 2026 | 15. 12. vnitrodenně ~+3,4 % na 765 USD (close nedohledán), odraz s Oraclem (+9,9 %). Trump podle Xinhua ochoten vyvážet do Číny víc čipů; SK hynix 16. 12. +2,2 % [Fakt]. Signál 🟡 beze změny, výsledky FQ1 17. 12. po zavření | [Fool](https://www.fool.com/investing/2026/12/15/why-micron-stock-popped-again-on-tuesday/), [Seoul Economic Daily](https://en.sedaily.com/market/2026/12/16/kospi-reclaims-5040-after-trump-signals-wider-chip-exports) |
 | 15. 12. 2026 | Pět škrtů cílů (nejvíc BofA −39 % na 950 USD), ratingy beze změny. Akcie 14. 12. **−2,3 % na 739,65 USD** (vnitrodenně až +6 %, nad 800), SOX −3,1 %; 15. 12. v Koreji SK hynix −6,3 % [Fakt]. Signál 🟡 beze změny, rozhodne FQ1 17. 12. po close (konsenzus EPS ~38,3 USD, tržby ~61,8 mld.). Deep dive až po výsledcích [Názor] | briefs/alerts/2026-12-15.md, [Kyunghyang](https://www.khan.co.kr/en/article/202612150902067/), [Edaily](https://en.edaily.co.kr/news/eda202612155392/) |
 | 12. 12. 2026 | Akcie 11. 12. **+6,6 % na 756,75 USD** (od weekly +5,7 %; SOX +4,2 %). Důvody podle webu: konec omezení z CHIPS Act uvolnil buyback z autorizace ~35 mld. USD a první vzorky automotive LPDDR6. Citi Buy potvrzena (cíl neuveden). Gavekal: NDAA zpřísní vývoz Blackwell a DUV do Číny (nepřímé riziko odvety). Signál beze změny, rozhodne FQ1 17. 12. [Fakt/Názor] | [gurufocus 11. 12.](https://www.gurufocus.com/news/9252867), web (Motley Fool, alphastreet 11. 12.), log 2026-12 · Gavekal 11. 12. |
