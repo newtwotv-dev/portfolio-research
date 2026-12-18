@@ -1,6 +1,6 @@
 # Pfizer (PFE) – dossier
 
-_Poslední aktualizace: 17. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Pfizer (id 4144)](https://web.quartr.com/m/companies/4144) · IR: [investors.pfizer.com](https://investors.pfizer.com/)_
+_Poslední aktualizace: 18. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Pfizer (id 4144)](https://web.quartr.com/m/companies/4144) · IR: [investors.pfizer.com](https://investors.pfizer.com/)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -141,6 +141,7 @@ Pfizer je jedna z největších farmaceutických firem světa s tržbami ~63 mld
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 18. 12. 2026 | Argus 17. 12.: Buy potvrzen, **cíl 40 → 34 USD** (další škrt po guidance 2027). Akcie +2,0 % na 26,02. Signál beze změny | [MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-argus-has-lowered-expectations-for-pfizer-nyse-pfe-stock-price-2026-12-17/) |
 | 17. 12. 2026 | Druhý den po výhledu další **−4,1 % na 25,50 USD** (za dva dny −8,8 %). GS, MS a BofA snížily cíle na 24 / 24 / 27 USD, ratingy beze změny [Fakt]. BofA čeká EPS 2028 2,19 USD, těsně pod naší hranicí 2,25; dividenda 1,72 USD by z toho vzala ~79 %, výnos dnes 6,7 %, P/E 2027 ~9,1× [Výpočet]. Jde o odhad brokera, ne nová firemní data → 🟡 (blíž k 🔴) beze změny, nepřikupovat [Názor] | [bullstory](https://bullstory.io/en/markets/us/movers/2026-12-16), [Investing.com – BofA](https://www.investing.com/news/analyst-ratings/pfizer-stock-price-target-cut-to-27-by-bofa-on-weak-fy27-outlook-93CH-5089457), briefs/alerts/2026-12-17.md |
 | 16. 12. 2026 | **Výhled 2027 (15. 12.) pod konsenzem**, akcie **−4,9 % na 26,59 USD** (close 14. 12. 27,96) při trojnásobném objemu [Fakt]. Elrexfio: MagnetisMM-5 riziko progrese −44 % (HR 0,56), MM-32 −59 %, podání na FDA [Fakt]. Změněny Signál (🟡 beze změny), Guidance, Katalyzátory | [Quartr guidance](https://web.quartr.com/m/events/828765), [Quartr Elrexfio](https://web.quartr.com/m/events/838863), [Yahoo](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-225802932.html), briefs/alerts/2026-12-16.md |
 | 11. 12. 2026 | HSBC upgrade Hold → Buy, cíl 30 → 35 USD (10. 12.) [Fakt]; akcie v řádném obchodu ~0 %, after-hours +3,9 % (~29,50) [Fakt]. Upside 21 % je pod naší laťkou Buy (+50 %) [Názor]. Signál 🟡 beze změny, rozhodne guidance 2027 (15. 12.). Alert 11. 12. | [Investing.com](https://www.investing.com/news/stock-market-news/hsbc-upgrades-astrazeneca-pfizer-gsk-and-novartis-to-buy-5079939), [Benzinga](https://www.benzinga.com/trading-ideas/movers/26/12/64050085/pfizer-stock-in-focus-after-analyst-upgrade-whats-happening), log 2026-12 · HSBC 10. 12. |

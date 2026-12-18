@@ -1,6 +1,6 @@
 # Neutron Holdings / Lime (LIME) – dossier
 
-_Poslední aktualizace: 17. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [Neutron Holdings (id 22606)](https://web.quartr.com/m/companies/22606) · IR: doplnit_
+_Poslední aktualizace: 18. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [Neutron Holdings (id 22606)](https://web.quartr.com/m/companies/22606) · IR: doplnit_
 _Poslední deep dive: [v1 – 24. 11. 2026](deep-dive-v1.md) · [Claude Doc](https://claude.ai/artifact/AZNH3RisbnWTyrLQcEawUq)_
 
 ## Signál
@@ -123,6 +123,7 @@ FY2026: tržby 1,04–1,10 mld. USD potvrzeny. Adj. EBITDA **253–255 mil. USD 
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 18. 12. 2026 | CEO Ting prodal 17. 12. **21 957 akcií za 15,47 USD** jen na daň z RSU (drží 608 949); Form 4 i CFO (pravděpodobně taky RSU). Cena během dne ~15,5, tedy **nad hranicí 14,77** (refresh nespuštěn). Blokové prodeje velkých akcionářů: nic nenalezeno. Close 17. 12. nemám. Signál beze změny | [SEC Form 4](https://www.sec.gov/Archives/edgar/data/0001699963/000162828026080209/wk-form4_1797556438.xml) |
 | 17. 12. 2026 | 16. 12. vnitrodenně **14,86 USD (−3,5 %)**, nové minimum 14,64; od weekly −7 %. „Downgrade“ je jen kvantový rating Weiss (D+ → D), analytici beze změny [Fakt]. Cena je pod 15 USD z bodu „Vyvrátí“ (blokové prodeje pod 15 USD), zprávu o blokovém prodeji jsem ale nenašel, bod zatím neberu jako splněný; ověřit Form 4/144 a 13D/G velkých akcionářů. Od deep dive (19,69) je to −24,5 %, close pod ~14,77 USD spouští aktualizaci deep dive. Signál 🟡 držet, nepřikupovat beze změny (6,3 % vs. rámec 4–6 %) [Názor] | [MarketBeat](https://www.marketbeat.com/instant-alerts/price-neutron-nasdaq-lime-sets-new-12-month-low-on-analyst-downgrade-2026-12-16/) |
 | 9. 12. 2026 | Close 8. 12. **16,41 USD (−7,6 %)**, 7. 12. 17,75 (dřív v prices.json chybně 19,5); od týdenního souhrnu −15,8 % (alert). Konkrétní zpráva nenalezena, souvisí s koncem lock-upu (7.–9. 12.) i přes buyback 100 mil. USD. Bod „Potvrdí“ (lock-up bez propadu pod ~17,5 USD) nesplněn, „Vyvrátí“ (blokové prodeje pod 15 USD) zatím ne. Cena je pod hranicí Buy z deep dive (~18,3 USD; vážený cíl 27,5 = +68 %), ale pozice 6,7 % je nad rámcem 4–6 %, proto signál 🟡 držet, nepřikupovat beze změny [Názor] | prices.json (6ix, Quiver/RTTNews), briefs/alerts/2026-12-09.md |
 | 8. 12. 2026 | **Buyback až 100 mil. USD** schválen 7. 12. po close (~8,6 % market capu ~1,16 mld., bez časového limitu, z hotovosti), zároveň vyšší investice v Evropě; po close +3,1 % [Fakt]. Za týden −9,6 %, blízko 52W minima 17,22; close 7. 12. nedohledán. Buyback přichází přesně v okně konce lock-upu (7.–9. 12.) a tlumí převis nabídky. Signál 🟡 držet beze změny; pod ~18,3 USD při stejných fundamentech platí hranice Buy z deep dive [Názor] | [GuruFocus](https://www.gurufocus.com/news/9243078/neutron-holdings-lime-authorizes-100-million-buyback-as-it-steps-up-europe-spending), [6ix/PR](https://6ix.com/news/lime-announces-dollar100-million-share-repurchase-authorization) |

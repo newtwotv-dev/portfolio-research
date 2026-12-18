@@ -1,6 +1,6 @@
 # SoFi Technologies (SOFI) – dossier
 
-_Poslední aktualizace: 17. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [SoFi Technologies (5065)](https://web.quartr.com/m/companies/5065) · IR: [investors.sofi.com](https://investors.sofi.com)_
+_Poslední aktualizace: 18. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [SoFi Technologies (5065)](https://web.quartr.com/m/companies/5065) · IR: [investors.sofi.com](https://investors.sofi.com)_
 _Poslední deep dive: companies/SOFI/deep-dive-v1.md (18. 11. 2026)_
 
 ## Signál
@@ -141,6 +141,7 @@ _Rozpor [Fakt]: sell-side je rozdělený zhruba na třetiny (Buy 24–30 USD vs.
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 18. 12. 2026 | Close 17. 12. **12,61 USD (+5,3 %)** po minimu 11,88 (16. 12.). Form 4 CFO Lapointe (58 980 ks) a CTO Rishel (43 019 ks) = zadržení na daň z RSU, žádný prodej na trhu. Signál beze změny | [MarketBeat](https://www.marketbeat.com/instant-alerts/price-sofi-technologies-nasdaq-sofi-shares-climb-53-should-you-buy-2026-12-17/), [SEC](https://www.sec.gov/Archives/edgar/data/0001818874/000186450826000010/wk-form4_1797469360.xml) |
 | 17. 12. 2026 | **Form 144 z 15. 12. vyjasněn:** čtyři manažeři oznámili prodej 126 687 ks za ~1,55 mil. USD (Keough 68 049, CTO Rishel 43 019, CRO Pinto 12 208, Schuppenhauer 3 411), podle zdroje i na daň z odměn v akciích [Fakt] → rutinní, malý objem [Názor]. Akcie 16. 12. vnitrodenně 11,91, nové minimum 11,88 USD (close 15. 12. 12,04), ~3 % nad hranicí Buy ~11,5. Signál 🟡 beze změny | [Yahoo](https://finance.yahoo.com/markets/stocks/articles/sofi-stock-dips-overnight-insiders-013932973.html), [MarketBeat](https://www.marketbeat.com/instant-alerts/price-sofi-technologies-nasdaq-sofi-hits-new-1-year-low-heres-why-2026-12-16/) |
 | 16. 12. 2026 | 15. 12. vnitrodenně ~12,0–12,2 USD (−2 až −3 %, 52W minimum 11,95), blízko hranice Buy ~11,5. Trump znovu prosazuje strop 10 % na úroky z karet; Form 144 (15. 12.) bez jména a objemu [Fakt]. Signál 🟡 beze změny | [Benzinga](https://www.benzinga.com/trading-ideas/movers/26/12/64182989/sofi-stock-has-lost-more-than-half-its-value-in-2026-whats-going-on), [MarketBeat](https://www.marketbeat.com/instant-alerts/price-sofi-technologies-nasdaq-sofi-stock-falls-33-time-to-sell-2026-12-15/), [Investing.com](https://ng.investing.com/news/stock-market-news/form-144-sofi-technologies-for-15-december-93CH-2862414) |
 | 12. 12. 2026 | Quartr: DEFA14A (11. 12.) – nový **Retail Voting Program** (akcionář může dát stálý pokyn hlasovat podle doporučení boardu); administrativní, bez dopadu na tezi [Fakt]. Close 11. 12. 12,74 USD (+0,7 %) | [Quartr](https://web.quartr.com/m/documents/5278275), web (longbridge) |

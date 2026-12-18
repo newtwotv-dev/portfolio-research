@@ -110,6 +110,7 @@ Cíl k 12/2028 = EV/EBIT × adj. EBIT FY 28/29 + čistá finanční pozice + div
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 17. 12. 2026 | GS (Jaisson, strategie Evropa) | V koši obrany GSSBDEFE s váhou 2,8 % (kapitalizace 5,4 mld. USD, ADV 16,6 mil. USD). Bez ratingu | log 2026-12 · GS 17. 12. (Strategy in Style: baskets) |
 | 16. 12. 2026 | Citi (Armitage) | **Buy → Neutral (High Risk), cíl 100 EUR beze změny**: ocenění po růstu ceny férové; krátkodobý růst silný, dlouhodobě brzdí plató německého rozpočtu, nízké marže, nerovnoměrný cash flow. Preferuje RENK a MTU | web: [aktiencheck](https://aktiencheck.de/artikel/warum-faellt-tkms-aktie-heute-16-dezember-2026), [Börse Express](https://www.boerse-express.com/news/articles/tkms-aktie-citigroup-setzt-lieber-auf-renk-972352) |
 | 11. 12. 2026 | GS (Europe Weekly Kickstart) | Defense OW potvrzen v tabulce sektorových doporučení | log 2026-12 · GS 11. 12. (Europe Weekly Kickstart) |
 | 10. 12. 2026 | Gavekal (Gemehl) | Riziko blokační menšiny FR+IT+ES proti financování Ukrajiny z EU po volbách 2027 (nepřímo) | log 2026-12 · Gavekal 10. 12. (Video) |

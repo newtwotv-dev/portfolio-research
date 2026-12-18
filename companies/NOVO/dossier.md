@@ -1,15 +1,16 @@
 # Novo Nordisk (NOVO) – dossier
 
-_Poslední aktualizace: 16. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Novo Nordisk (id 3875)](https://web.quartr.com/m/companies/3875) · IR: [novonordisk.com/investors](https://www.novonordisk.com/investors.html)_
+_Poslední aktualizace: 18. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Novo Nordisk (id 3875)](https://web.quartr.com/m/companies/3875) · IR: [novonordisk.com/investors](https://www.novonordisk.com/investors.html)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
 
-**Aktuální:** 🟡 **Sledovat:** Q3 2026 vyšlo nad očekávání a guidance 2026 se zvedla potřetí (na −2 až +2 % CER). Obezita roste o 22 % a Wegovy pill se rozjíždí. Proti tomu stojí eroze cen v US (u Wegovy 30–35 % za kvartál), plochá poptávka v US mimo Medicare Bridge a ztráta exkluzivity semaglutidu v IO a v Číně (2027). Akcie je na 265,15 DKK, tedy o 35 % pod 52W maximem. Do deep dive bez akčního signálu. [Názor] · _od 20. 11. 2026_
-**Co by ho zvrátilo:** 🟢 Schválení CagriSema FDA do konce 2026 a rychlý start prodejů v 1H27, guidance 2027 s růstem tržeb (3. 2. 2027), stabilizace US cen pod −15 % ročně, udržení podílu nad 50 % nových pacientů s obezitou v US. 🔴 Odklad nebo CRL u CagriSema, guidance 2027 výrazně v minusu, další pipeline odpisy (letos už 15 mld. DKK), nové bezpečnostní nálezy u GLP-1 (NAION), ztráta podílu ve prospěch Lilly (perorální orforglipron/Foundayo).
+**Aktuální:** 🟢 **Teze posílena:** FDA 17. 12. večer schválila **Glemway (CagriSema)**, první kombinaci GLP-1 a amylinu na obezitu (REDEFINE 1: −20,4 % hmotnosti u všech pacientů, −22,7 % při dodržení léčby). Uvedení v US koncem prosince přes telehealth, plně začátkem ledna 2027. Splněn hlavní bod „Potvrdí“. Trvají rizika: eroze cen v US, LOE semaglutidu v IO a Číně (2027), konkurence Lilly (Zepbound vyšší dávka v head-to-head lepší, orforglipron) a chybějící KV data u Glemway. Další test: guidance 2027 (3. 2. 2027). Bez ⚡, deep dive ve frontě. [Názor] · _od 18. 12. 2026_
+**Co by ho zvrátilo:** 🔴 pomalý start Glemway (preskripce v 1Q27 pod očekáváním, nízká cena pro samoplátce bez objemů), guidance 2027 výrazně v minusu (3. 2. 2027), US cenová eroze nad 35 % ročně, další pipeline odpisy, nové bezpečnostní nálezy u GLP-1, ztráta podílu nových pacientů pod 50 %. 🟢 dál: guidance 2027 s růstem tržeb, rychlé pokrytí pojišťovnami.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
+| 18. 12. 2026 | 🟡 → 🟢 **Teze posílena** | FDA schválila Glemway (CagriSema) 17. 12. po zavření burz, launch v US koncem prosince / začátkem ledna; bod „Potvrdí“ splněn. ADR NVO v AH +2 až +3 %. Close Kodaň 17. 12. 279,20 DKK je ještě před zprávou [Fakt/Názor] | [Novo PR/Yahoo](https://finance.yahoo.com/healthcare/articles/fda-approves-novos-glemway-cagrisema-221500668.html), [MarketScreener/DJ](https://www.marketscreener.com/news/novo-nordisk-shares-up-on-weight-loss-drug-approval-ce7850dddc81f22d) |
 | 20. 11. 2026 | 🟡 Sledovat | Onboarding. Silné Q3 (upr. EBIT +27 % CER, guidance ↑), ale cenová eroze v US, LOE semaglutidu a konkurence Lilly. Výchozí stav do deep dive | [Quartr Q3 2026](https://web.quartr.com/m/events/537153) |
 | 2. 12. 2026 | 🟡 Sledovat (přehodnoceno, beze změny) | BofA Underperform opakuje rizika, která dossier už má (ceny GLP-1, CagriSema vs. tirzepatid, LOE semaglutidu); nová data nepřináší a její cíl 285 DKK je na úrovni ceny. Třetí velká banka na UW/Sell (MS UW od 15. 11.) proti Scotiabank Outperform. Rozhodne FDA k CagriSema (do konce 2026) a guidance 2027 (3. 2. 2027) [Názor] | [Investing.com](https://ca.investing.com/news/stock-market-news/bofa-cuts-novo-nordisk-stock-on-low-visibility-4988402) |
 
@@ -84,7 +85,7 @@ Novo je vedle Eli Lilly jedním ze dvou globálních lídrů GLP-1 léčby diabe
 
 | Datum | Událost | Proč na tom záleží |
 |---|---|---|
-| do 31. 12. 2026 | Rozhodnutí FDA k CagriSema (launch v US začátkem 2027) | Hlavní nový produkt. Odpověď Lilly na tirzepatid |
+| ~~do 31. 12. 2026~~ 17. 12. schváleno | Rozhodnutí FDA k CagriSema → Glemway, launch v US koncem 12/2026 – 1/2027 | Hlavní nový produkt. Odpověď Lilly na tirzepatid |
 | ~~do 31. 12. 2026~~ **2. 12. 2026 – schváleno** | Rozhodnutí FDA k Ozempic pill 25 mg | FDA schválila (T2D vč. snížení KV rizika), launch v US v lednu 2027 ([RTTNews](https://www.rttnews.com/3719999/fda-approves-higher-dose-of-novo-s-ozempic-pill-for-adults-with-type-2-diabetes.aspx)) |
 | přelom 2026/27 | Frehemgo (denecimig, hemofilie): první launche v EU, v US 1H 2027 | Diverzifikace mimo GLP-1 ([Quartr](https://web.quartr.com/m/sources/s66788711009)) |
 | 31. 12. 2026 / 1. 1. 2027 | Odchod CFO Knudsena, nástup La Corteho. Snížení ceníkových cen v US na 675 USD | Guidance 2027 sestaví nový CFO. Cenový dopad |
@@ -108,6 +109,7 @@ Novo je vedle Eli Lilly jedním ze dvou globálních lídrů GLP-1 léčby diabe
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 17. 12. 2026 | GS (Jaisson, strategie Evropa / Passport) | Bez ratingu. Koše Stable Growers, High & Stable Margins (EBIT marže 5Y 43,7 %), Quality, High Dividend Yield, US Exposure (58 % tržeb z US), International (83 % mimo Evropu), Pharma (11,9 %). Kapitalizace 163,9 mld. EUR, NTM P/E 12,1× | log 2026-12 · GS 17. 12. (Strategy in Style: baskets), GS 17. 12. (Europe Portfolio Passport) |
 | 15. 12. 2026 | HSBC (Kumar) | Hold, cíl 300 DKK. FDA k CagriSema: pravděpodobnost 89 %, po kontrole dat 58 % („červené“ riziko replikace), dopad **−14 / +3 %**; REDEFINE 3 stejně; amycretin s.c. AMAZE 1 68 → 44 % | log 2026-12 · HSBC 15. 12. |
 | 11. 12. 2026 | HSBC (client feedback) | HK L/S klienti: obtížný poměr riziko/výnos – konkurence v obezitě, tlak DTC cen, orální GLP-1 ředí hrubou marži, LOE = strukturální tlak na násobek cca 15 % ročně (zisky musí růst rychleji jen pro stagnaci ceny) [Názor klientů]. Rating HSBC Hold, TP 300 DKK beze změny | log 2026-12 · HSBC 11. 12. (Around the clients) |
 | 10. 12. 2026 | HSBC (Kumar) | Hold beze změny, **cíl 280 → 300 DKK**; EPS 2027/28e −7/−10 % pod konsenzem (Ozempic, generika, orforglipron), LOE 80 % tržeb 2032; CagriSema US konec 2026 (bull/bear +3,2/−13,6 %), REDEFINE 3 4Q27 s vysokým rizikem replikace. BNP Neutral cíl 295 → 308 DKK (Börse Express 10. 12.). **Rozpor:** BofA Underperform 285, MS UW | log 2026-12 · HSBC 10. 12. (Healthcare in 2027) |
@@ -134,6 +136,7 @@ Novo je vedle Eli Lilly jedním ze dvou globálních lídrů GLP-1 léčby diabe
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 18. 12. 2026 | **FDA schválila Glemway (CagriSema)** 17. 12. (~23:15 SEČ): semaglutid 2,4 mg + cagrilintid 2,4 mg týdně, obezita/nadváha s komorbiditou; launch přes telehealth koncem prosince, plně začátkem ledna 2027; KV benefit Glemway zatím neprokázán (štítek cituje SELECT u semaglutidu); cena pro samoplátce 299 USD jen z titulku, neověřeno. Signál 🟡 → 🟢. Close 17. 12. 279,20 DKK (+0,43 %). Alert 18. 12. | [Novo PR/Yahoo](https://finance.yahoo.com/healthcare/articles/fda-approves-novos-glemway-cagrisema-221500668.html), [MarketScreener](https://www.marketscreener.com/news/novo-nordisk-shares-up-on-weight-loss-drug-approval-ce7850dddc81f22d), [Endpoints](https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/) |
 | 16. 12. 2026 | Close 15. 12. 274,35 DKK (−1,6 %). Delhi High Court 9. 12. odmítl zakázat Torrentu generický orální semaglutid (spor trvá). Etavopivat (HIBISCUS): krize −27 %, únava nevýznamná, víc jaterních příhod [Fakt]. FDA k CagriSema nerozhodla. Signál beze změny | [NPinvestor](https://npinvestor.dk/nyheder/mest-handlet-tirsdag-var-novo-nordisk-mens-c25-endte-ned-068-pct/), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/novo-nordisk-s-legal-setback-in-india-overshadowed-by-mixed-etavopivat-data-and-upgraded-hsbc-target/70675804) |
 | 15. 12. 2026 | Close 14. 12. 278,90 DKK (−2,7 %, C25 −1,1 %), bez firemní zprávy. Buyback 7.–11. 12. 1,095 mil. akcií za 311 mil. DKK. CagriSema: žádost podána v Brazílii (Anvisa, 8. 12.), rozhodnutí FDA dál čekáno do konce roku [Fakt]. Signál beze změny | [npinvestor](https://npinvestor.dk/aktier/novo-nordisk/), [GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/14/3420536/0/en/novo-nordisk-a-s-share-repurchase-programme.html) |
 | 11. 12. 2026 | HSBC cíl 280 → 300 DKK (Hold), BNP 295 → 308 DKK (Neutral); FDA k CagriSema zatím nerozhodla (spekulace 18. 12.). Close 10. 12. 286,20 DKK (+0,4 %). Signál beze změny | log 2026-12 · HSBC 10. 12.; [Börse Express](https://boerse-express.com/news/articles/novo-nordisk-aktie-fda-hat-cagrisema-zulassung-auf-dem-tisch-970787) |

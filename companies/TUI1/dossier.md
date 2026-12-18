@@ -1,6 +1,6 @@
 # TUI AG (TUI1) – dossier
 
-_Poslední aktualizace: 15. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
+_Poslední aktualizace: 18. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -106,6 +106,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 17. 12. 2026 | GS (Jaisson, strategie Evropa / Passport) | Bez ratingu (sektor T&L Neutral). Koše Cyclicals (beta 1,59), Recovery (Altman Z 0,9, NTM P/E 5,4×), Pension Risk (závazky 69 % kapitalizace, deficit 15 %), Hospitality & Leisure (19,5 %). **36 % tržeb z UK.** Kapitalizace 3,7 mld. EUR | log 2026-12 · GS 17. 12. (Strategy in Style: baskets), GS 17. 12. (Europe Portfolio Passport) |
 | 14. 12. 2026 | Deutsche Bank (Stuber) | Buy, **cíl 10,10 → 10,90 EUR**: zaostává za sektorem, pro 2027 preferuje Německo před UK. TUI Cruises vydává dluhopis 350 mil. EUR (13. 12.) [Fakt] | web: [Goldesel](https://goldesel.de/aktien/news/tui-aktie-deutsche-bank-hebt-kursziel-auf-1090-euro-an), [finanznachrichten](https://www.finanznachrichten.de/nachrichten-aktien/tui-ag.htm) |
 | 11. 12. 2026 | MS (sales) / GS / Hawkeye | MS sales: rekordní výsledky lodí podpořily střed guidance FY27 underlying EBIT 1,4 mld. EUR (nové jen potvrzení), evropský cestovní ruch +3 % za týden [Fakt]. GS Oil Analyst: drahé frachty drží dražší produkty a jet fuel se normalizuje až v pol. 2027 → úleva na palivu se zpožděním [Odhad autora]. WTI za týden −7,5 %, aerolinky 11. 12. nahoru [Fakt] | log 2026-12 · MS (sales) 11. 12., GS 11. 12. (Oil Analyst), Hawkeye 11. 12. |
 | 11. 12. 2026 | GS (Europe Weekly Kickstart) | Travel & Leisure Neutral beze změny; revize EPS sektoru od začátku íránského konfliktu (27. 2.) −21 %, valuace ropných majors implikují Brent 76 USD dlouhodobě (levnější palivo = plus pro TUI) | log 2026-12 · GS 11. 12. (Europe Weekly Kickstart) |
@@ -131,6 +132,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 18. 12. 2026 | Citi 17. 12.: Neutral, **cíl 7,20 → 8,60 EUR**. Close 7,02 (−1,07 %). GS koše (17. 12.): 36 % tržeb z UK, penzijní závazky 69 % kapitalizace (Broker views). Signál beze změny | [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-citigroup-kursziel-8-60-euro) |
 | 12. 12. 2026 | Akcie 11. 12. **+2,7 % na 7,442 EUR** (Xetra) s pádem ropy (WTI cca −6 % na ~77 USD, Brent pod 85 USD), od weekly +9,3 %. Jefferies Hold, cíl 7 EUR. Signál beze změny [Fakt] | web (aktiencheck MDAX 11. 12.) |
 | 10. 12. 2026 | **Výsledky FY 26 + výhled FY 27** (9. 12.): upr. EBIT 1 279 mil., výhled FY 27 1,3–1,5 mld., dividenda 0,18 EUR, čistý dluh 1,57 mld.; akcie +9,3 % na 7,44 EUR. Signál 🟡 → 🟢. Aktualizovány sekce Signál, Poslední výsledky, Guidance, Broker views. Alert 10. 12. | [Quartr FY 2026](https://web.quartr.com/m/events/691155), [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-mdax-gewinner-des-tages-2026-12-09) |
 | 5. 12. 2026 | JPM cíl 12,20 → 12,60 EUR (Overweight). Akcie 4. 12. ~6,76 EUR (vnitrodenní). Mein Schiff 3 zpět v provozu od 28. 11. Výsledky FY 9. 12. Signál beze změny | [boerse-express](https://www.boerse-express.com/news/articles/tui-aktie-mein-schiff-3-nimmt-wieder-fahrt-auf-969242) |

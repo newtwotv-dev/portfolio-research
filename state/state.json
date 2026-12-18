@@ -1,34 +1,22 @@
 {
   "schema_version": 1,
   "research_inbox": {
-    "last_processed_at": "2026-12-16T09:05:41Z",
-    "last_run": "2026-12-17",
+    "last_processed_at": "2026-12-17T22:25:26Z",
+    "last_run": "2026-12-18",
     "last_run_stats": {
-      "plne_extrakty": 1,
-      "z_toho_gmail_reportu": 1,
-      "z_toho_outlook": 0,
+      "plne_extrakty": 12,
+      "z_toho_gmail_reportu": 11,
+      "z_toho_outlook": 1,
       "jen_titulek": 0,
       "duplikaty": 0,
-      "bez_extraktu_zalogovano": 0,
-      "zahozeno": 0,
-      "gmail": "1 nové vlákno (dotaz after:2026/12/14): Gavekal Daily Xi And Trump Keep The Peace, For Now (PDF OK). needs_pdf beze změny (3).",
-      "outlook": "Zpracováno, nic nového. Hawkeye za 15. 12. nedorazil (měl přijít 16. 12. ~06:00 UTC), nejnovější mail je z 15. 12.; vydání za 16. 12. chodí až po běhu. Pozor: Hawkeye leží ve složce Junk Email, hledat přes folderName, hledání podle odesílatele vrací prázdno. T212 nic nového.",
-      "okno": "2026-12-15T19:05Z až 2026-12-17 ~05:20 UTC",
-      "poznamka": "Zmínka do dossieru: BABA. Smazáno 9 ID starších 21 dní."
+      "bez_extraktu_zalogovano": 3,
+      "zahozeno": 2,
+      "gmail": "16 nových vláken (dotaz after:2026/12/15): 11 extraktů (GS ToM, GS GMV, GS Baskets, GS Portfolio Passport, SG Kabra, SG Edwards, Gavekal Bull Market For Cash, Gavekal Uneven Tightening, UBP House View – jen z těla, PDF jen odkazem, Bruegel, SG/Bernstein Carbon); 3 do Ostatní (Gavekal Holiday Reading List, BCA What Else To Read, Simply Wall St Weekly Picks – bez firem z univerza); zahozeno 2 (Google, OP TAK). SG Kabra: příloha je duplicitní US Outlook 7. 12., extrakt z těla a vložených grafů.",
+      "outlook": "Hawkeye 16. 12. (Junk Email) zpracován. Hawkeye za 17. 12. zatím nedorazil (chodí ~06:00 UTC následující den, běh startoval 06:20). T212 nic nového.",
+      "okno": "2026-12-16T09:05Z až 2026-12-18 ~06:30 UTC",
+      "poznamka": "Extrakty přes 2 pomocné agenty, zápis do logu/house-views/themes/dossierů přes 3. agenta, zkontrolováno. Nové téma #cyber. Nově 🔥 #luxury-demand, #cyber (hraniční). Smazáno 12 ID starších 21 dní."
     },
     "processed_thread_ids": [
-      "1a21771cc7f14a86",
-      "1a2176f6adb2fae4",
-      "1a2176d23d104649",
-      "1a2176bf7b8cd057",
-      "1a2176b4631c14f2",
-      "1a217696486dfc18",
-      "1a217629f101aff6",
-      "1a217328679f9f1b",
-      "1a21731f31e5deac",
-      "1a21731d1294919a",
-      "1a21730ab0d6222d",
-      "1a2172e3ee5b17f1",
       "1a21dd695d5abee8",
       "1a21ce1a474b1b2c",
       "1a21cd00b156f3f6",
@@ -209,7 +197,23 @@
       "1a279a54e6ff02ab",
       "1a279a5f5614cf0d",
       "1a27b19e0c8108f3",
-      "1a27e19e7b52b481"
+      "1a27e19e7b52b481",
+      "1a284e21eacc9cdc",
+      "1a284e1dca59e3d6",
+      "1a284e135c4ff629",
+      "1a2840b419f3cc0a",
+      "1a284060fbd25dc2",
+      "1a283fa7d12c113f",
+      "1a283f89ae143d75",
+      "1a283f67084e49f0",
+      "1a283f56dc14417d",
+      "1a283e20acb70ad3",
+      "1a2838faf2a87f80",
+      "1a2838da46873072",
+      "1a2838a9c67c4215",
+      "1a283575c2659852",
+      "1a282fae09542d19",
+      "1a2861c3ae803cbe"
     ],
     "processed_note": "Mazat ID starší 21 dní podle data mailu (datum lze odvodit: int(id,16)>>20 = ms od epochy). 8. 12. smazána vlákna starší 17. 11. (6 ks).",
     "backlog": [],
@@ -254,7 +258,8 @@
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI5FjCGQAAAA==",
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI5FjCGAAAAA==",
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI5FjCGgAAAA==",
-      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI5WCADAAAAA=="
+      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI5WCADAAAAA==",
+      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI5sdDRQAAAA=="
     ],
     "outlook_note": "Hawkeye Terminal (newsletter@hawkeyeterminal.com) potvrzen Tomášem 19. 11. jako zdroj 'mailů z terminálu', zapsáno v config/sources.yaml.",
     "portfolio_mismatch": {
@@ -296,15 +301,22 @@
         "odesilatel": "Alpine Macro (Harvinder Kalirai, research@alpinemacro.com), FW martinec@jtfg.com",
         "titul": "Global Fixed Income & FX Strategy: Balance Of Payments Monitor (3. 12. 2026)",
         "poznamka": "příloha má jen 1 stranu (úvod + Chart 1), chart pack chybí; extrakt jen z titulní strany"
+      },
+      {
+        "id": "1a284e135c4ff629",
+        "datum_mailu": "2026-12-17",
+        "odesilatel": "UBP Newsletter (newsletter@ubp.com), FW martinec@jtfg.com",
+        "titul": "UBP House View 16. 12. 2026 – Growth is not the whole story",
+        "poznamka": "PDF jen jako odkaz v mailu, ne příloha; extrakt z těla mailu (chybí skóre 1–5 a váhy energie, Evropy, Číny, hotovosti)"
       }
     ],
     "needs_pdf_note": "20. 11. 2026: Tomáš nemá PDF k MS Cross-Asset October Recap (4. 11.) ani k plnému SG Commodity Compass (12. 11.) – uzavřeno s extrakty z těla mailu, nevyžadovat."
   },
   "portfolio_tracker": {
-    "last_run": "2026-12-17",
-    "last_window": "2026-12-16 ~06:30 až 2026-12-17 ~05:30 UTC",
-    "alert": "briefs/alerts/2026-12-17.md",
-    "alert_doc": "https://claude.ai/artifact/LQoooQohYFDhyxP2KHo5kU",
+    "last_run": "2026-12-18",
+    "last_window": "2026-12-17 ~05:30 až 2026-12-18 ~06:45 UTC",
+    "alert": "briefs/alerts/2026-12-18.md",
+    "alert_doc": "https://claude.ai/artifact/4CJAFd3o6CN2Hfgn5Ep4wp",
     "onboarded": [
       "GUTS",
       "INTR",
@@ -330,7 +342,7 @@
       "TUI1"
     ],
     "deep_dive": "SOFI v1, TKA v1, AQST v1 (18. 11.), CSG v1 (20. 11.), LIME v1 (24. 11., https://claude.ai/artifact/AZNH3RisbnWTyrLQcEawUq) na povel; NU v1 (26. 11., z fronty, https://claude.ai/artifact/4bd5LE66A6hFaCHC3eRcwU); RHM v1 (29. 11., z fronty, https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx); IOVA v1 (30. 11., z fronty, https://claude.ai/artifact/5Q8Q3PcGBwqier5ZAv2JWP); BABA v1 (1. 12., z fronty, https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe); MC v1 (6. 12., z fronty, https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs); TKA v2 (13. 12., refresh z fronty, https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS); NU v2 (14. 12., refresh z fronty, https://claude.ai/artifact/NCSP1HjaqmaadXjsG72YND); TKMS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm); SMSH v1 (14. 12., na povel z chatu, https://claude.ai/artifact/8i4tQQ21eNmbM2YoirSpTu); VTS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/9BuFddieGTfVpvEYRcSDBw)",
-    "last_run_note": "17. 12. (čtvrtek): watchlist beze změny (20 firem). Quartr: žádné nové dokumenty mimo PFE z 15. 12. Alert: MU (kontrakt Apple 8,5 mld. USD od 2028, +7,9 %), TKMS (Citi Buy → Neutral, −6,7 %), RHM (Citi pochybnosti k 2030, −5,2 %), PFE (GS/MS/BofA škrty cílů), oprava AQST (close 15. 12. 4,54, ne 4,68). Signály beze změny. Cenová položka AQST z refresh_queue vyřazena (hranice 25 % nesplněna, +15 %). Deep dive odložen. K ověření příště: MU FQ1 (17. 12. po close, zpracovat transcript a pak deep dive MU), close LIME (pod ~14,77 = −25 % od deep dive → refresh) a případné blokové prodeje, close 16. 12. AQST, SOFI, NU, NOVO, VST; ČNB kurzy 16. 12. mimo USD; osud NDAA/MATCH Act; ECB/BoE/ČNB 17. 12.; CagriSema; TKA blízko 9,5 EUR (refresh). Webových dotazů ~85 (limit 100)."
+    "last_run_note": "18. 12. (pátek): watchlist beze změny (20 firem). Quartr: nové dokumenty jen MU (FQ1 FY27 release, slides, prepared remarks, transcript). Alert: MU výsledky (tržby 63,6 mld., marže 87 %, guidance FQ2 68 mld./EPS 43,50, buyback ~19 mld.; AH −7,6 %) → signál 🟡 → 🟢; NOVO FDA schválila Glemway/CagriSema 17. 12. po close → 🟡 → 🟢. Krátce: S&P +3,2 %, ECB 2,75 %, BoE 5:4 hold, ČNB 4,00 %, BABA prodloužení příměří, RHM prohrál EuroPULS (Elbit), CSG 193 Kč minimum + dvojí rebalance 18. 12., LIME CEO RSU 15,47 (nad 14,77), TKA oprava close 16. 12. 9,69, PFE Argus 34, TUI1 Citi 8,60. Refresh_queue beze změny (MU, NOVO bez deep dive). Deep dive odložen kvůli alertu – další MU. Ceny a zprávy přes pomocného agenta (~60 dotazů). K ověření příště: reakce MU a NOVO 18. 12., close BABA/AQST/LIME/TKA/INTR/GUTS/TNEK/ETF, kurzy ČNB EUR/DKK/ILS/KRW 17.–18. 12., analytické reakce na MU (cíle), CSG po rebalanci, BoJ 18. 12., NDAA/MATCH Act, TKMS u ~77 EUR."
   },
   "market_brief": {
     "last_run": "2026-12-14T08:15:00Z",
