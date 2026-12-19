@@ -1,6 +1,6 @@
 # Rheinmetall (RHM) – dossier
 
-_Poslední aktualizace: 18. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
+_Poslední aktualizace: 19. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [Rheinmetall (id 12480)](https://web.quartr.com/m/companies/12480) · IR: [ir.rheinmetall.com](https://ir.rheinmetall.com/)_
 _Poslední deep dive: companies/RHM/deep-dive-v1.md (29. 11. 2026, [Claude Doc](https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx))_
 
 ## Signál
@@ -149,6 +149,7 @@ FY2026: tržby **~13,2 mld. EUR (dřív 13,7–14,2 mld.)**, operating marže **
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 19. 12. 2026 | 17. 12. BAAINBw podepsal s GIWS (JV Rheinmetall/Diehl) **rámcovou smlouvu na sériovou výrobu SMArt155**, potenciál vysoké jednotky mld. EUR, první odvolávka ve vyšších stovkách mil. (podíl RHM nižší až střední stovky mil.); smlouvy s Alstomem o závodu Kassel. Akcie 18. 12. ~777 EUR (~−1,3 %, přesný Xetra close nenalezen). Signál beze změny | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-prognose-smart155-kursziele-880-bis-1735-euro-18-dezember-2026), [finanzen.ch](https://www.finanzen.ch/nachrichten/aktien/xetra-schluss-fest-grosser-verfall-stuetzt-1036847832) |
 | 18. 12. 2026 | Německo 17. 12. zadalo raketové dělostřelectvo **Elbitu (EuroPULS, ~4,9 mld. USD** ve dvou smlouvách, z toho ~3,96 mld. přes Diehl v 10letém rámci); **Rheinmetall s Lockheedem (GMARS) tendr prohrál**. Ztráta upside, ne zásah do backlogu [Názor]. Akcie ~−1,4 % (~780 EUR, Xetra close nenalezen). EU úvěr Ukrajině 45 mld. EUR odložen na 2. pol. ledna. Signál beze změny | [Investing.de](https://de.investing.com/news/stock-market-news/rheinmetallaktie-raketenrennen-verloren--jetzt-kassiert-elbit-49-mrd--3816570), [aktiencheck](https://aktiencheck.de/artikel/45-mrd-vertagt-207-mrd-bewilligt-was-ruestungsaktien-bewegt) |
 | 17. 12. 2026 | Close 16. 12. **790,80 EUR (−5,2 %)**, nejslabší v DAXu a celé úterní zisky pryč: Citi pochybuje o cílech 2030 a čeká nižší dodávky munice, k tomu downgrade TKMS a slabý trh. Firemní zpráva žádná [Fakt]. Riziko odvolávek munice (W&A marže) je v deep dive, nejde o nová data → 🟡 beze změny; u Michala (10,4 %, rámec 3–5 %) trvá ⚡ ke zvážení redukovat [Názor] | [aktiencheck](https://aktiencheck.de/artikel/rheinmetall-aktie-prognose-kursziele-930-bis-1350-euro-16-dezember-2026), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/rheinmetall-slips-as-berlin-confirms-it-turned-down-skyranger-offer-with-citi-flagging-munitions/70679980), briefs/alerts/2026-12-17.md |
 | 16. 12. 2026 | Close 15. 12. **835,00 EUR (+4,1 %)**, mezi nejsilnějšími v DAXu, důvod zdroje neuvádějí. Kreml potvrdil dvě krátké sváteční pauzy v bojích (31. 12.–2. 1. a 6.–8. 1.) [Fakt]. Signál 🟡 beze změny | [finanzen.net](https://www.finanzen.net/nachricht/aktien/xetra-schluss-dax-gibt-nach-heidelberg-materials-klar-schlusslicht-16119101), [aktiencheck](https://aktiencheck.de/artikel/waffenruhe-im-ukraine-krieg-zwei-feuerpausen-und-3404-gefangene-was-bedeutet-das) |

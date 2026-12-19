@@ -1,6 +1,6 @@
 # Coinbase Global (COIN) – dossier
 
-_Poslední aktualizace: 18. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [Coinbase Global (id 4189)](https://web.quartr.com/m/companies/4189) · IR: [investor.coinbase.com](https://investor.coinbase.com)_
+_Poslední aktualizace: 19. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [Coinbase Global (id 4189)](https://web.quartr.com/m/companies/4189) · IR: [investor.coinbase.com](https://investor.coinbase.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -105,6 +105,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 17. 12. 2026 | Hawkeye Terminal | **+7,3 %** (nejlepší ve finančním sektoru S&P). Hawkeye to spojuje se spuštěním pracovní skupiny pro kvantovou odolnost na Base (tracker uváděl tokenizované akcie a predikční trhy). Je to krok k bodu „důvěryhodný plán postkvantového zabezpečení“ z „Co by zvrátilo“, zatím ale jen pracovní skupina, ne plán [Fakt / Názor] | log 2026-12 · Hawkeye 17. 12. |
 | 15. 12. 2026 | Goldman Sachs (Yaro) | Buy, cíl **181 → 156 USD** (předtím 210). **Rozpor:** Wells Fargo EW 106 | web: [24/7 Wall St.](https://247wallst.com/investing/2026/12/15/coinbases-25-collapse-over-1-month-goldman-sachs-expects-65-returns-for-buyers-at-todays-price/) |
 | 14. 12. 2026 | Wells Fargo (Welden) | Equal Weight, **cíl 174 → 106 USD (−39 %)**: slabší krypto a obchodování v 2027. Konsenzus 24 analytiků Buy, cíl 159,46 USD [Fakt] | web: [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/wells-fargo-slashes-coinbase-price-002500185.html) |
 | 11. 12. 2026 | TD / GS / Hawkeye | TD resetovala prognózy BTC/ETH a snížila PT u 5 DAT firem kvůli kvantovým rizikům, obnova podmíněná kvantově odolným zabezpečením; TD Cowen: stablecoiny v reálné ekonomice +48 % r/r, CLARITY Act katalyzátor 2027 [Fakt / Názor autora]. GS: BTC YTD −46 % (nejhorší aktivum). BTC za týden +3,7 % na ~46,9 tis. USD, dál pod hranicí 55–60 tis. [Fakt] | log 2026-12 · TD (sales) 11. 12., TD Cowen 10. 12., GS 11. 12. (US Weekly Kickstart), Hawkeye Recap 12. 12. |
@@ -133,6 +134,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 19. 12. 2026 | Close 18. 12. **93,67 USD (+0,86 %)**. 19. 12. přestal sdílet data s dodavatelem ověřování identity AU10TIX po dalším úniku dat malé skupiny zákazníků; 18. 12. spustil perpetual a termínované futures pro retail v Austrálii. Signál 🔴 beze změny | [stockanalysis](https://stockanalysis.com/stocks/coin/) |
 | 18. 12. 2026 | Close 17. 12. **92,87 USD (+7,3 %)** po pěti dnech poklesu; spuštěny tokenizované akcie a regulované predikční trhy na Base, s BlackRockem tokeny na 11 iShares ETF (obchod 24/7). BTC ~45–46 tis. USD. Pod hranicí alertu 8 %. Signál 🔴 beze změny | [GuruFocus](https://www.gurufocus.com/news/9262857/coinbase-global-coin-jumps-73-gf-score-74100), [Finexus](https://api.finexus.net/api/news/earnings/139309/html) |
 | 17. 12. 2026 | Close 16. 12. **86,57 USD (−4,1 %)**, nové 52W minimum 85,67, od weekly −11 %; BTC ~43,7–44,0 tis. (krátce pod 43 tis.). ARK znovu přikupuje. Média zmiňují návrh SEC na kapitálové požadavky pro krypto brokery (z 9. 12.) [Fakt]. 🔴 beze změny | [heygotrade](https://www.heygotrade.com/en/us-stock/coin/), [Finexus](https://api.finexus.net/api/news/earnings/138737/html), [The Block](https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746) |
 | 16. 12. 2026 | Close 15. 12. **90,30 USD (−4,6 %)**, nové 52W minimum 88,85; BTC až 43,6 tis. USD, ke konci dne ~45,4 tis. [Fakt]. 🔴 beze změny | [GuruFocus](https://www.gurufocus.com/news/9258115/coinbase-global-inc-coin-shares-fall-46-what-gf-score-of-74-tells-investors), [Unusual Whales](https://unusualwhales.com/news/coinbase-shares-fall-hit-fresh-52-week-low-2026-12-15) |

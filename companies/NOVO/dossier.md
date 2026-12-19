@@ -1,6 +1,6 @@
 # Novo Nordisk (NOVO) – dossier
 
-_Poslední aktualizace: 18. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Novo Nordisk (id 3875)](https://web.quartr.com/m/companies/3875) · IR: [novonordisk.com/investors](https://www.novonordisk.com/investors.html)_
+_Poslední aktualizace: 19. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Novo Nordisk (id 3875)](https://web.quartr.com/m/companies/3875) · IR: [novonordisk.com/investors](https://www.novonordisk.com/investors.html)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -136,6 +136,7 @@ Novo je vedle Eli Lilly jedním ze dvou globálních lídrů GLP-1 léčby diabe
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 19. 12. 2026 | Reakce na schválení Glemway: Kodaň 18. 12. otevřela na 289 DKK (high 291,60), zavřela **272,95 DKK (−2,24 %)** – „sell the news“; ADR −3,95 % (10:32 ET). Start v US začátkem ledna 2027, samoplátci 149 USD za první balení nižší síly, pak 299 USD za všechny síly. Změny ratingů po schválení nenalezeny. Signál 🟢 beze změny | [tradedesk.dk](https://tradedesk.dk/stock/novo-b.co), [GuruFocus](https://www.gurufocus.com/news/9264472/novo-nordisk-stocks-fall-395-despite-fda-approval-of-glemway), [ms-aktuell](https://ms-aktuell.de/welt/novo-nordisk-glemway-18-12-2026/) |
 | 18. 12. 2026 | **FDA schválila Glemway (CagriSema)** 17. 12. (~23:15 SEČ): semaglutid 2,4 mg + cagrilintid 2,4 mg týdně, obezita/nadváha s komorbiditou; launch přes telehealth koncem prosince, plně začátkem ledna 2027; KV benefit Glemway zatím neprokázán (štítek cituje SELECT u semaglutidu); cena pro samoplátce 299 USD jen z titulku, neověřeno. Signál 🟡 → 🟢. Close 17. 12. 279,20 DKK (+0,43 %). Alert 18. 12. | [Novo PR/Yahoo](https://finance.yahoo.com/healthcare/articles/fda-approves-novos-glemway-cagrisema-221500668.html), [MarketScreener](https://www.marketscreener.com/news/novo-nordisk-shares-up-on-weight-loss-drug-approval-ce7850dddc81f22d), [Endpoints](https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/) |
 | 16. 12. 2026 | Close 15. 12. 274,35 DKK (−1,6 %). Delhi High Court 9. 12. odmítl zakázat Torrentu generický orální semaglutid (spor trvá). Etavopivat (HIBISCUS): krize −27 %, únava nevýznamná, víc jaterních příhod [Fakt]. FDA k CagriSema nerozhodla. Signál beze změny | [NPinvestor](https://npinvestor.dk/nyheder/mest-handlet-tirsdag-var-novo-nordisk-mens-c25-endte-ned-068-pct/), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/novo-nordisk-s-legal-setback-in-india-overshadowed-by-mixed-etavopivat-data-and-upgraded-hsbc-target/70675804) |
 | 15. 12. 2026 | Close 14. 12. 278,90 DKK (−2,7 %, C25 −1,1 %), bez firemní zprávy. Buyback 7.–11. 12. 1,095 mil. akcií za 311 mil. DKK. CagriSema: žádost podána v Brazílii (Anvisa, 8. 12.), rozhodnutí FDA dál čekáno do konce roku [Fakt]. Signál beze změny | [npinvestor](https://npinvestor.dk/aktier/novo-nordisk/), [GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/14/3420536/0/en/novo-nordisk-a-s-share-repurchase-programme.html) |

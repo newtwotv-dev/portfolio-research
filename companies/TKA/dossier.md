@@ -1,6 +1,6 @@
 # thyssenkrupp (TKA) – dossier
 
-_Poslední aktualizace: 18. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [thyssenkrupp (id 5770)](https://web.quartr.com/m/companies/5770) · IR: [thyssenkrupp.com/en/investors](https://www.thyssenkrupp.com/en/investors/calendar)_
+_Poslední aktualizace: 19. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [thyssenkrupp (id 5770)](https://web.quartr.com/m/companies/5770) · IR: [thyssenkrupp.com/en/investors](https://www.thyssenkrupp.com/en/investors/calendar)_
 _Poslední deep dive: companies/TKA/deep-dive-v2.md ([Claude Doc](https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS), 13. 12. 2026; předchozí v1 18. 11. 2026)_
 
 ## Signál
@@ -143,6 +143,7 @@ Steel CMD (28. 9. 2026): střednědobě 1,2 mld.+ EUR adj. EBITDA, většinou ze
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 19. 12. 2026 | 18. 12. L&S 9,894 EUR (Xetra close nenalezen, ~beze změny). IG Metall odmítl nabídku zaměstnavatelů v kolektivním vyjednávání v oceli; BofA 17. 12. potvrdila Buy. T212 (Outlook 18. 12.) rozeslal hlasování na valnou hromadu 5. 2. 2027. Signál beze změny | [wallstreet-online](https://www.wallstreet-online.de/aktien/thyssenkrupp-aktie), [investing.de](https://de.investing.com/news/stock-market-news/thyssenkrupp-salzgitter-voestalpine-bofa-sagt-kauf--nur-eine-besteht-den-check-3816145) |
 | 18. 12. 2026 | Oprava: Xetra close 16. 12. byl **9,69 EUR** (ne 9,76); 17. 12. ráno 9,87–9,89 po číslech nucery (objednávky FY25/26 +61 % na 559 mil., výhled EBIT −35 až +20 mil.). Pod laťku ~9,5 (refresh) nespadla. Valná hromada **5. 2. 2027** (virtuální). GS koš Pension Risk (deficit ~76 % kapitalizace) v Broker views. Signál beze změny | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/vorboerse/nucera-auftragseingang-stuetzt-thyssenkrupp-aktie-9-87-euro-1-86-prozent-hoeher/70681310), [finanzen.net](https://www.finanzen.net/nachricht/aktien/eqs-hv-thyssenkrupp-ag-bekanntmachung-der-einberufung-zur-hauptversammlung-am-05-02-2027-in-virtuell-mit-dem-ziel-der-europaweiten-verbreitung-gem-121-aktg-16122841) |
 | 16. 12. 2026 | Close 15. 12. **9,93 EUR (−2,7 %)**, mezi nejslabšími v MDAXu, bez zprávy; pod oknem pro redukci ~10,4 EUR a nad laťkou ~9,5 EUR [Fakt]. Signál beze změny | [finanzen.at](https://www.finanzen.at/nachrichten/aktien/mdax-aktuell-mdax-liegt-letztendlich-im-minus-1036842767) |
 | 13. 12. 2026 | **Deep dive v2** (spouštěč FY 25/26 + výhled 26/27): signál potvrzen 🔴 + ⚡ redukovat, cíl ~8 % (z 7–8 %). Pravděpodobnosti 25/50/25 → 30/50/20, cíle 5,10/12,00/20,40 → 5,45/11,82/19,35 EUR, vážený výnos ~4 % → ~7 % p. a. (jen díky nižší ceně 10,31). Implikovaná EBITDA oceli v ceně 0,62–0,90 → 0,41–0,66 mld. Nové: spin-off oceli s menšinovým podílem TKA, holdingová net cash ~1,96 mld., penze holdingu ~3,85 mld. (konsolidovaně 4,70), cost base holdingu ~0,22 mld., rating BB/Ba3 stabilní. Aktualizovány Signál, Potvrdí/Vyvrátí; refresh v3 po Q1 26/27 (11. 2. 2027) | companies/TKA/deep-dive-v2.md, [Quartr FY 25/26](https://web.quartr.com/m/events/722119) |

@@ -1,6 +1,6 @@
 # TUI AG (TUI1) – dossier
 
-_Poslední aktualizace: 18. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
+_Poslední aktualizace: 19. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -132,6 +132,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 19. 12. 2026 | Insider: člen představenstva M. Kiep koupil 18. 12. akcie za 7,036 EUR (~10 tis. EUR) – malý nákup. Close 18. 12. nenalezen. Signál beze změny | [finanzen.at](https://www.finanzen.at/nachrichten/aktien/eqs-dd-tui-ag-mathias-kiep-kauf-1036847285) |
 | 18. 12. 2026 | Citi 17. 12.: Neutral, **cíl 7,20 → 8,60 EUR**. Close 7,02 (−1,07 %). GS koše (17. 12.): 36 % tržeb z UK, penzijní závazky 69 % kapitalizace (Broker views). Signál beze změny | [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-citigroup-kursziel-8-60-euro) |
 | 12. 12. 2026 | Akcie 11. 12. **+2,7 % na 7,442 EUR** (Xetra) s pádem ropy (WTI cca −6 % na ~77 USD, Brent pod 85 USD), od weekly +9,3 %. Jefferies Hold, cíl 7 EUR. Signál beze změny [Fakt] | web (aktiencheck MDAX 11. 12.) |
 | 10. 12. 2026 | **Výsledky FY 26 + výhled FY 27** (9. 12.): upr. EBIT 1 279 mil., výhled FY 27 1,3–1,5 mld., dividenda 0,18 EUR, čistý dluh 1,57 mld.; akcie +9,3 % na 7,44 EUR. Signál 🟡 → 🟢. Aktualizovány sekce Signál, Poslední výsledky, Guidance, Broker views. Alert 10. 12. | [Quartr FY 2026](https://web.quartr.com/m/events/691155), [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-mdax-gewinner-des-tages-2026-12-09) |

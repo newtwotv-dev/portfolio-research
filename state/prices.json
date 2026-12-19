@@ -1,39 +1,39 @@
 {
-  "as_of": "2026-12-17 (close 17. 12., Tracker 18. 12., web přes pomocného agenta; vysoká jistota MU 859,81 (+7,24 %, regulérní seance; after-hours po výsledcích ~794,65, −7,6 %), TKMS 78,20, NOVO 279,20 (před schválením FDA po zavření); střední až vysoká SOFI 12,61, COIN 92,87, TUI1 7,02, MC 362,95; střední IBKR 80,27, VST 135,50, PFE 26,02, SMSH 17,79 ILS, CSG 7,87 (Praha 193 Kč / EUR 24,51); nízká – vnitrodenní/přibližné: NU 12,655, IOVA 6,36, VTS 12,27, RHM ~780 (Xetra close nenalezen), TKCC 25,90 (Stuttgart). TKA 9,69 = opravený Xetra close 16. 12. (17. 12. close nenalezen). Bez ceny 17. 12., ponecháno starší: BABA, AQST, LIME (16. 12. vnitrodenní), INTR (14. 12.), GUTS, SPYY, CSPX, TNEK (11. 12.). Kurzy ČNB: USD 17. 12. (22,868), EUR, DKK, ILS, KRW 15. 12. 2026)",
+  "as_of": "2026-12-18 (close 18. 12., Tracker 19. 12., web přes pomocného agenta; vysoká jistota MU 806,37 (−6,22 %), COIN 93,67, TKMS 84,10 (+7,54 %), MC 368,25, NOVO 272,95 DKK (−2,24 %), CSG 7,711 = Praha 188,85 Kč / EUR 24,49 (Amsterdam close nenalezen); střední SOFI 13,13 (MarketBeat), TKCC 25,58, RHM ~777 (odvozeno z Xetra 17. 12. 787,30 a −1,3 %), SMSH 18,40 ILS (investing, nízká–střední), TNEK 25 000 KRW (střední–nízká); nízká TKA 9,894 (L&S 23:00, Xetra close nenalezen), PFE 25,86 (intraday). Bez ceny 18. 12., ponecháno starší: NU, IOVA, VTS, VST, TUI1, IBKR (17. 12.), BABA, AQST, LIME, INTR, GUTS, SPYY, CSPX (starší). Kurzy: USD 22,868 a EUR 24,49 = střed obchodního lístku ČNB 18. 12. (fixing nestažen), DKK 3,283 odhad přes peg, ILS a KRW 15. 12. 2026)",
   "fx_to_czk": {
     "USD": 22.868,
     "EUR": 24.49,
-    "DKK": 3.276,
+    "DKK": 3.283,
     "ILS": 6.798,
     "KRW": 0.01701
   },
   "prices": {
     "BABA": 82.92,
-    "SOFI": 12.61,
-    "PFE": 26.02,
+    "SOFI": 13.13,
+    "PFE": 25.86,
     "VTS": 12.27,
-    "MC": 362.95,
-    "TKA": 9.69,
-    "RHM": 780.0,
+    "MC": 368.25,
+    "TKA": 9.894,
+    "RHM": 777.0,
     "INTR": 3.95,
-    "TKMS": 78.2,
+    "TKMS": 84.1,
     "AQST": 4.25,
-    "CSG": 7.87,
+    "CSG": 7.711,
     "GUTS": 0.6595,
     "LIME": 14.86,
     "NU": 12.655,
-    "TKCC": 25.9,
+    "TKCC": 25.58,
     "SPYY": 278.72,
     "CSPX": 763.65,
-    "COIN": 92.87,
+    "COIN": 93.67,
     "TUI1": 7.02,
     "IOVA": 6.36,
-    "MU": 859.81,
+    "MU": 806.37,
     "VST": 135.5,
-    "SMSH": 17.79,
+    "SMSH": 18.4,
     "IBKR": 80.27,
-    "NOVO": 279.2,
-    "TNEK": 20250
+    "NOVO": 272.95,
+    "TNEK": 25000
   },
   "notes": {
     "zdroje_close_20_11": "US tituly financialcontent / chroniclejournal (oficiální close 20. 11.); CSG Euronext Amsterdam 8,50 (npinvestor, investing; Praha 217 CZK −6,1 %); RHM tradingeconomics/Xetra-Schluss; TKMS, TKCC finanznachrichten Xetra 17:35; TKA finanzen.at Xetra (−7,99 %); TUI1 onvista Xetra; MC tradingeconomics; NOVO npinvestor; SMSH Bizportal 1 450 ILA (čas neuveden; TASE od 1/2026 obchoduje po–pá); TNEK investing.com 13 320 KRW (−16,8 %); FX ČNB 20. 11. přes kurzy.cz",
@@ -65,6 +65,7 @@
     "close_14_12": "Tracker 15. 12.: zdroje MC ideal-investisseur a Boursorama (−1,92 %), MU vlsi.kr a MarketBeat (−2,26 %; vnitrodenně až +6 %), COIN whyisstock a Yahoo, IOVA chartexchange (−3,1 %), RHM aktiencheck (−1,18 %), TKA finanznachrichten Xetra 17:35 (−0,73 %), TKMS aktiencheck (−1,98 %), NOVO npinvestor (−2,67 %), CSG ceskenoviny (Praha 201,30 Kč, −2,75 %). TUI1: finanznachrichten 7,266 s nekonzistentním denním +2,7 %, goldesel 7,25 (−1,1 %), vnitrodenně 7,444. BABA: MarketBeat uvádí close 11. 12. 87,22 (u nás 87,85 dopočet). Indexy 14. 12.: S&P 500 6 984,58 (−1,15 %), Nasdaq 23 308,75 (−1,18 %), Dow 48 499,55 (−1,01 %), Russell 2000 2 624,57 (−0,82 %), VIX 24,50, SOX 8 886,1 (−3,1 %), US 10Y 4,86 %, WTI 77,41 (+0,3 %), zlato 3 682,50 (−1,6 %), BTC ~46,4 tis. USD (−2,4 až −3,1 %), DAX 25 359,60 (+0,17 %), C25 −1,14 %, PX 2 553,76 (+1,19 %), Ibovespa 163 550 (−0,98 %). 15. 12. 13:31 KST: KOSPI 4 900 (−4,5 %), KOSDAQ 716,34 (−2,4 %), SK hynix −6,3 %, Samsung −3,4 %. FX ČNB 14. 12. přes kurzy.cz.",
     "close_15_12": "Tracker 16. 12.: PFE Yahoo/Fool (−4,9 %, close 14. 12. 27,96 – u nás 27,82 z 11. 12.), COIN GuruFocus (−4,6 %, 52W minimum 88,85), RHM dpa-AFX Xetra-Schluss (+4,1 %), TKA finanzen.at (−2,7 %), TKMS dpa-AFX (až +1,5 % v textu, kotace +0,5 %), NOVO npinvestor (−1,6 %), MC ideal-investisseur (−2,5 %, roční minimum), TUI1 finanzen.at postranní tabulka (−1,3 %), CSG Patria (+0,15 %; XTB téhož dne píše o poklesu pod 8 EUR v Amsterdamu – s pražskou cenou nesedí), AQST GuruFocus (+~13 %, předchozí close 4,13 podle MarketBeat), BABA MarketBeat (−2,8 %, předchozí 85,35), SOFI Benzinga 12,19 (MarketBeat 12,04, předchozí close 12,45, ne 12,50), MU Fool 765,02 v 10:55 ET (+3,4 %), kolem poledne ~+3 % (VistaP), close nedohledán. Indexy 15. 12.: S&P 500 6 893,46 (−1,30 %), Nasdaq 23 106,43 (−0,87 %), Dow 47 713,51 (−1,62 %), Russell 2000 2 587,24 (−1,27 %), VIX 24,88, US 10Y 4,839 %, WTI 75,85 (−2,2 %), zlato 3 725,50 (+1,0 %), BTC ~45,4 tis. (−2,1 %, minimum 43 641), DAX 25 142 (−0,9 %), MDAX 30 073 (−0,5 %). PPI listopad −0,1 % m/m, jádro +0,4 % (oček. 0,2 %), 5,7 % r/r (z 6,5 %). 16. 12. 13:30 KST: KOSPI 5 042,71 (+0,65 %), SK hynix +2,2 %, Samsung +1,0 %. FX ČNB 15. 12. přes kurzy.cz.",
     "close_16_12": "Tracker 17. 12.: MU a PFE bullstory.io (+7,87 %, −4,10 %; tradingkey PFE −3,72 %), RHM aktiencheck (−5,21 %, předchozí 834,30), TKMS aktiencheck/finanzen.at (−6,71 %, předchozí 84,90), TKA finanzen.at (−1,49 %), BABA longbridge (+0,02 %), IOVA chartexchange (+0,8 %, předchozí 6,06), COIN heygotrade (titulek „Dec 16 Close 86,57“, vnitrodenně minimum 85,67 podle Finexus), MC ideal-investisseur (−3,2 %, minimum 358,05, předchozí 370,40), CSG Patria (196,00 Kč, −2,78 %, 16:24). Vnitrodenní z MarketBeat: AQST ~4,25 (−6,5 %), SOFI 11,907 (minimum 11,88), LIME 14,86 (minimum 14,64, předchozí 15,40); NU 12,25 GuruFocus 12:50. OPRAVY close 15. 12.: AQST 4,54 (+9,9 %, ne 4,68 / +13 %), MU ~743,3 (+~0,5 %, ne 765,02 = vnitrodenní), SOFI 12,04 (ne 12,19), BABA ~82,90, RHM 834,30, TKMS 84,90, MC 370,40. Indexy 16. 12.: S&P 500 6 974,08 (+1,17 %), Nasdaq 23 448,50 (+1,48 %), Dow 47 916,42 (+0,43 %), Russell 2000 2 606,8 (+0,8 %), VIX ~23,5–23,8, SOX 9 369 (+6,0 %), US 10Y ~4,90 % (+6 bp), 2Y 4,71 %, Brent 86,18 (+3,6 %), WTI 78,3–78,9, zlato ~3 660–3 676, BTC ~43,7–44,0 tis. (minimum pod 43 tis.), DAX 24 823 (−1,3 %), MDAX 29 779 (−1,0 %). Retail sales listopad 0,0 % m/m (v souladu). 17. 12. ráno: KOSPI 5 118 (+1,55 %, po otevření až +3 %), SK hynix +3–4 %, Samsung +2 %. USD ČNB 16. 12. 22,904 (kurzy.cz); EUR/DKK/ILS/KRW 16. 12. nedohledány (stránka ČNB ukazovala ještě lístek z 15. 12.).",
-    "tracker_18_12": "Opravy předchozích close: TKA 16. 12. 9,69 (ne 9,76), VTS 16. 12. 12,21 (v repu bylo zastaralých 12,85), NU 16. 12. 12,32, MC 16. 12. 357,70. LIME 17. 12. během dne ~15,47 (Form 4 CEO), close nenalezen."
+    "tracker_18_12": "Opravy předchozích close: TKA 16. 12. 9,69 (ne 9,76), VTS 16. 12. 12,21 (v repu bylo zastaralých 12,85), NU 16. 12. 12,32, MC 16. 12. 357,70. LIME 17. 12. během dne ~15,47 (Form 4 CEO), close nenalezen.",
+    "close_18_12": "Tracker 19. 12.: indexy S&P 500 7 301,33 (+1,46 %), Nasdaq 24 888,18 (+1,92 %), Dow 49 574,63 (+1,23 %), STOXX 600 644,30 (+1,22 %), DAX 25 464,88 (+1,15 %), PX 2 563,68 (+0,23 %), US 10Y ~4,98 %, Brent intraday ~89,5–89,9 (settlement 17. 12. 89,66), BTC ~44,7–46,3 tis. CSG Amsterdam intraday low 7,63 EUR (−5,1 %). TKA L&S 9,894. CSPX NAV 17. 12. 777,89 USD (18. 12. nenalezen)."
   }
 }

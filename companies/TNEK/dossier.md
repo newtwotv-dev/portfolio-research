@@ -1,6 +1,6 @@
 # TNE Korea (TNEK, 티앤이코리아) – dossier
 
-_Poslední aktualizace: 12. 12. 2026 · Tier: B (plánovaný nákup) · Skupina: Energie (návrh, viz níže) · Quartr: mimo Quartr (search_companies 18. 11. 2026 firmu nenašel) · IR: [IRGO – IR stránka 0053F0](https://m.irgo.co.kr/IR-COMP/0053F0/)_
+_Poslední aktualizace: 19. 12. 2026 · Tier: B (plánovaný nákup) · Skupina: Energie (návrh, viz níže) · Quartr: mimo Quartr (search_companies 18. 11. 2026 firmu nenašel) · IR: [IRGO – IR stránka 0053F0](https://m.irgo.co.kr/IR-COMP/0053F0/)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -118,6 +118,7 @@ _Rozpor [Fakt]: **KRW: GS 1 280 vs. SG 1 410.** Silnější KRW by zvedl hodnotu
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 19. 12. 2026 | 17. 12. KRX zařadila TNEK mezi „investment warning“ tituly (투자경고종목) po růstu (+17 % za 7 dní, téma dodávek pro Bloom Energy/SpaceX). Close 18. 12. ~25 000 KRW (0 %, nízká jistota) – podmínka jednodenního pozastavení 21. 12. zřejmě nesplněna [Odhad]. Signál beze změny | [Topstar News](https://www.topstarnews.net/news/articleView.html?idxno=16303394), [investing.com](https://www.investing.com/equities/tne-korea) |
 | 12. 12. 2026 | Akcie 11. 12. **−5,15 % na 20 250 KRW** s výprodejem korejského trhu (od weekly −10,4 %). Oprava: hodnota 22 000 KRW v prices.json byla close 2. 12., close 10. 12. byl 21 350 KRW. Bez zprávy firmy (DART nekontrolován přímo) [Fakt]. Signál beze změny | web (biggo.com, seoul.co.kr) |
 | 4. 12. 2026 | Close 3. 12. **22 600 KRW (+2,7 %)**, od 27. 11. (13 030) +73 %. 4. 12. ráno propad −8 až −12 % (19 850–20 700, rozpětí 19 460–23 550), realizace zisků bez oznámení na DART/KIND. Inbox: MS Cross-Asset (Korea E/P na 20letém extrému levnosti), Gavekal Gatley (odolnost Koreje stojí na čipech), Gavekal box (CPI 2,7 %, BoK dál utahuje). Lock-up 29. 12. Tier B, nedrženo | [investing](https://www.investing.com/equities/tne-korea), [Seoul Shinmun](https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500030) |
 | 3. 12. 2026 | Close 2. 12. **22 000 KRW (+21,75 %)**, high 23 450; za dva dny +43,5 % (z 15 330), od 25. 11. přes +100 %. Tah dál Bloomberg (SpaceX ~4,3 GW palivových článků Bloom u Starbase, odvozeno z žádosti o emisní povolení, smlouva nepotvrzena). KIS vede TNEK jako druhou volbu mezi korejskými dodavateli Bloomu (po Vinatechu). 3. 12. ráno ~22 600 (+2,7 %, nepotvrzeno). Korejský export polovodičů v listopadu +265 % r/r. Riziko: 2M lock-up ~1,47 mil. akcií 29. 12. Tier B, nedržen → bez alertu | [Job-post](https://www.job-post.co.kr/news/articleView.html?idxno=242542), [Vegannews](https://www.vegannews.co.kr/news/article.html?no=415305), [Etoday](https://www.etoday.co.kr/news/view/2655148), log 2026-12 · Hawkeye 1. 12. |
