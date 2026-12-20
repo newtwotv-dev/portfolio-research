@@ -1,15 +1,16 @@
 # CSG (Czechoslovak Group) (CSG) – dossier
 
-_Poslední aktualizace: 19. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [CSG (id 21954)](https://web.quartr.com/m/companies/21954) · IR: [investors.csg.com](https://investors.csg.com/case)_
-_Poslední deep dive: [companies/CSG/deep-dive-v1.md](deep-dive-v1.md), 20. 11. 2026 ([Claude Doc](https://claude.ai/artifact/BKYryLXPMitFSxrbgMBk3K))_
+_Poslední aktualizace: 20. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [CSG (id 21954)](https://web.quartr.com/m/companies/21954) · IR: [investors.csg.com](https://investors.csg.com/case)_
+_Poslední deep dive: [companies/CSG/deep-dive-v2.md](deep-dive-v2.md), 20. 12. 2026 ([Claude Doc](https://claude.ai/artifact/3GZNFXSouDj3enUNyDPFia)); předchozí [v1](deep-dive-v1.md), 20. 11. 2026 ([Claude Doc](https://claude.ai/artifact/BKYryLXPMitFSxrbgMBk3K))_
 
 ## Signál
 
-**Aktuální:** 🔴 **Teze oslabena + ⚡ Ke zvážení: redukovat (Tomáš k ~6 %, Michal k 2–3 %).** 18. 12. 2026 CSG podruhé za 5 týdnů snížila výhled 2026: tržby pod pásmem 7,4–7,6 mld. EUR (negativní scénář 6,8 mld., ne nový cíl), adj. EBIT marže 18,5–20,0 % místo ~21 %. Spustil se předem daný bod „další revize FY2026“ z deep dive v1. Proti rychlému prodeji: výpadek je hlavně posun dodávek do 2027 (turecký dodavatel, force majeure po zemětřesení), backlog firma hlásí beze změny a cena 7,71 EUR je už jen ~42 % nad bear scénářem 5,43 EUR; scénáře v1 jsou ale zastaralé (FY26 teď leží mezi bear a base) a přepočítá je deep dive v2. Pro redukci: opakovaně nespolehlivý výhled, úzké hrdlo ve výbušninách (~30 % výpadku), převážená pozice (Tomáš 9,1 % vs. rámec 6–8 %, Michal 4,2 % vs. 2–3 %) a obrana 26 % nad limitem 25 %. Redukovat spíš po odeznění indexových prodejů a nejpozději podle guidance 2027 a deep dive v2, ne nutně hned. [Názor] · _od 19. 12. 2026_
-**Co by ho zvrátilo:** 🟢 guidance 2027 s marží ≥21 % a tržbami ≥8 mld. EUR, net debt k 31. 12. 2026 ≤3,5 mld., NWC ≤35 % tržeb, Q4 book-to-bill ≥1, potvrzená dividenda a lock-up bez prodejů Strnada. 🔴 → ⚡ ke zvážení redukovat (Tomáš k ~6 %, Michal k 2–3 %): guidance 2027 s marží pod 19 % nebo tržbami pod 7,5 mld., další revize FY2026, net debt nad 3,9 mld. (leverage nad 2,2×), Q4 book-to-bill pod 0,8 nebo backlog M/L munice pod 5 mld., zrušená dividenda, prodej či placement Strnada, schválená sektorová daň. [Názor]
+**Aktuální:** 🔴 **Teze oslabena + ⚡ Ke zvážení: redukovat (Tomáš k ~6 %, Michal k 2–3 %), nevystupovat celou pozicí.** Potvrzeno deep dive v2 (20. 12.): 18. 12. CSG podruhé za 5 týdnů snížila výhled FY2026 (tržby pod 7,4–7,6 mld., negativně 6,8 mld.; marže 18,5–20 % z ~21 %, implikovaný Q4 ~8–14 %). Scénáře v2 40/45/15 → 4,17 / 11,46 / 19,85 EUR, vážený výnos ~20 % p. a. z ceny 7,77 EUR vs. požadovaných 15–19 % – na papíře těsně nad laťkou, ale jen při pravděpodobnostech, kterým po dvou škrtech nejde moc věřit (při 45/40/15 ~16 % p. a.). Pro redukci: převážená pozice (Tomáš 9,1 % vs. rámec 5–7 %, Michal 4,2 % vs. 2–3 %), obrana 26 % nad limitem 25 %, závislost na dodavatelích výbušnin do konce 2027, lock-up Strnada ~18. 1. 2027. Načasování: A) část převáhy před koncem lock-upu, B) po guidance 2027 / FY2026 (16. 3. 2027). [Názor] · _od 19. 12. 2026, potvrzeno v2 20. 12. 2026_
+**Co by ho zvrátilo:** 🟢 zpět na 🟡 (držet plnou pozici): guidance 2027 s marží ≥20 % a tržbami ≥8,0 mld. EUR, net debt k 31. 12. 2026 ≤3,7 mld., Q4 book-to-bill ≥1, obnovené dodávky tureckého dodavatele v 1Q27, potvrzená dividenda a lock-up bez prodejů. 🔴 → ⚡ vystoupit / redukovat víc (Tomáš k ≤3 %, Michal 0–1 %): guidance 2027 s marží pod 18 % nebo tržbami pod 7,5 mld., net debt >4,2 mld., placement nebo prodej Strnada, zrušená dividenda, další force majeure nebo třetí revize, Q4 book-to-bill <0,8, velká akvizice mimo jádro na dluh, schválená sektorová daň. [Názor]
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
+| 20. 12. 2026 | 🔴 + ⚡ ke zvážení redukovat potvrzeno (deep dive v2) | Scénáře 35/45/20 → 40/45/15, cíle 5,43/12,59/22,26 → 4,17/11,46/19,85 EUR; vážený výnos ~20 % p. a. (z 7,77) vs. požadovaných 15–19 % (z 14–18 %); rámec pozice Tomáš 6–8 → 5–7 %, Michal 2–3 %; nevystupovat celou pozicí | [deep-dive-v2](deep-dive-v2.md), [Claude Doc](https://claude.ai/artifact/3GZNFXSouDj3enUNyDPFia) |
 | 19. 12. 2026 | 🔴 Teze oslabena + ⚡ ke zvážení redukovat (Tomáš k ~6 %, Michal k 2–3 %) | 2. snížení výhledu FY2026 (18. 12.): tržby pod 7,4–7,6 mld., marže 18,5–20 % (z ~21 %); bod „Vyvrátí: další revize FY2026“ z deep dive v1. Pozice 9,1 % / 4,2 %, obrana 26 % | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/csg-slashes-2026-outlook-on-turkish-quake-disruption-while-baltic-order-book-swells/70687548), [Newstream](https://www.newstream.cz/zpravy-z-firem/dalsi-rana-pro-strnada-zemetreseni-v-turecku-muze-jeho-zbrojovku-pripravit-o-miliardy), briefs/alerts/2026-12-19.md |
 | 20. 11. 2026 | 🟡 Sledovat (držet, nepřikupovat) | Deep dive v1: scénáře 35/45/20 % → 5,43 / 12,59 / 22,26 EUR, vážený výnos ~21 % p. a. vs. požadovaných 14–18 %; IPO teze 🔴, nová teze levná, ale nedokázaná; pozice převážená (Tomáš 10,8 % vs. rámec 6–8 %, Michal 5,1 % vs. 2–3 %), rozhodnout po guidance 2027 | [deep-dive-v1](deep-dive-v1.md), [Claude Doc](https://claude.ai/artifact/BKYryLXPMitFSxrbgMBk3K) |
 | 18. 11. 2026 | 🟡 Sledovat | Onboarding. Snížený výhled marže a NWC (11. 11.), akcie −20,6 % (11. 11.) a −8,7 % (17. 11.), downgrady JPM a DB. Výchozí stav do deep dive | [Quartr 9M 2026](https://web.quartr.com/m/events/729445), investing.com |
@@ -18,12 +19,12 @@ _Poslední deep dive: [companies/CSG/deep-dive-v1.md](deep-dive-v1.md), 20. 11. 
 
 | Účet | Vlastník | Počet | Prům. cena | Měna | Váha v portfoliu vlastníka |
 |---|---|---|---|---|---|
-| xtb (XTB) | Tomáš | 17,3381 | 14,174 | EUR | součást 11,1 % |
-| t212_tomas (Trading 212) | Tomáš | 49,13090246 | 14,51 | EUR | součást 11,1 % |
-| **Tomáš celkem** | Tomáš | 66,46900246 | 14,42 (vážený) | EUR | **11,1 %** (k 16. 11. 2026, `tools/portfolio.py`) |
-| t212_michal (Trading 212) | Michal | 3,57470683 | 14,91 | EUR | **5,3 %** (k 16. 11. 2026) |
+| xtb (XTB) | Tomáš | 17,3381 | 14,174 | EUR | součást 9,1 % |
+| t212_tomas (Trading 212) | Tomáš | 49,13090246 | 14,51 | EUR | součást 9,1 % |
+| **Tomáš celkem** | Tomáš | 66,46900246 | 14,42 (vážený) | EUR | **9,1 %** (k close 18. 12. 2026, `tools/portfolio.py`) |
+| t212_michal (Trading 212) | Michal | 3,57470683 | 14,91 | EUR | **4,2 %** (k close 18. 12. 2026) |
 
-Nerealizovaný P&L při 9,18 EUR (close 17. 11.): Tomáš cca −36 %, Michal cca −38 %. Váhy k 16. 11. počítal `tools/portfolio.py` s cenou 10,04 EUR. Po poklesu 17. 11. budou nižší, přepočítat po aktualizaci `state/prices.json`. [Fakt, výpočet]
+Nerealizovaný P&L při 7,77 EUR (close 18. 12., `tools/portfolio.py`): Tomáš −46,1 %, Michal −47,9 %. [Výpočet]
 
 ## Snapshot
 
@@ -49,19 +50,21 @@ CSG je česká zbrojařská skupina Michala Strnada. Jádrem je Defence Systems 
 
 **Tomášova teze:** (doplnit)
 
-**Pracovní teze / variant perception (deep dive v1):** Trh za CSG platí, jako by trvalá marže byla ~18 % (reverse DCF), tedy pod letošními ~21 %. Cíl managementu 26–28 % ale nevychází ani při nejlepší vůli: Land Systems tvoří 57 % backlogu s marží 15–18 %, munice by musela mít ~39 %. Base počítá s ~21 % v roce 2028 a bez re-ratingu. Cena je pesimistická, ale hrozbu (slabé objednávky munice, kratší cyklus podle Bernsteinu, NWC a páka) zatím nikdo nevyvrátil. [Odhad/Názor]
+**Pracovní teze / variant perception (deep dive v2, 20. 12. 2026):** Trh oceňuje CSG, jako by trvalá marže byla ~17 % (reverse DCF při doběhnutí posunu v 2027) a muniční cyklus měl vrchol za sebou. Při base cestě (marže ~20,5 % v 2028 po doběhnutí posunutých dodávek a integraci výbušnin, uvolnění části NWC) je akcie ~45 % pod hodnotou. Edge je slabý: cíl 26–28 % je nereálný (mix s Land Systems), výhledům managementu po dvou škrtech za 5 týdnů nelze věřit a při Bernsteinově 3letém cyklu levná není. [Odhad/Názor]
 
-**Scénáře** (z posledního deep dive):
+**Scénáře** (deep dive v2, horizont do 31. 3. 2028, cena 7,77 EUR):
 
 | Scénář | Pravděpodobnost | Cílová cena | Klíčový předpoklad |
 |---|---|---|---|
-| Bear | 35 % | 5,43 EUR (−42 %) | marže 17 % (2027) / 15,5 % (2028), EV/EBIT 7,5×, kratší muniční cyklus |
-| Base | 45 % | 12,59 EUR (+35 % vč. dividendy 0,30) | marže 19,5 % / 21 %, EV/EBIT 8×, bez re-ratingu |
-| Bull | 20 % | 22,26 EUR (+139 % vč. dividendy 0,35) | marže 22 % / 24 %, EV/EBIT 10,5×, nové velké objednávky munice |
+| Bear | 40 % | 4,17 EUR (−46 %) | tržby/marže 7,0 mld./16 % (2027), 6,8 mld./15 % (2028), EV/EBIT 7×, net debt 2027E 3,70 mld., bez dividendy; turecký dodavatel se nevrátí, ceny ER klesají |
+| Base | 45 % | 11,46 EUR (+47 % vč. dividendy 0,25) | 8,0 mld./19 % (2027), 8,4 mld./20,5 % (2028), EV/EBIT 8×, net debt 2027E 3,30 mld.; posun dodávek se v 2027 dožene |
+| Bull | 15 % | 19,85 EUR (+155 % vč. dividendy 0,30) | 8,6 mld./21,5 %, 9,2 mld./23,5 %, EV/EBIT 10×, nové zakázky SAFE/Pobaltí |
 
-Vážená hodnota 12,02 EUR (+29 % za horizont do 31. 3. 2028, ~21 % p. a.) vs. požadovaný výnos 14–18 % p. a. Při 45/40/15 jen ~12 % p. a. Buy (+50 % váženě) by vycházel až při ceně ~8,0 EUR. [Odhad, výpočet v Pythonu]
+Vážená hodnota 9,80 EUR (+26 % za horizont, ~20 % p. a.) vs. požadovaný výnos 15–19 % p. a. Při 45/40/15 ~16 % p. a., při 50/40/10 ~9 % p. a. Laťka 15 % / 19 % p. a. pod ~8,20 / ~7,85 EUR, Buy (+50 % váženě) až pod ~6,50 EUR. [Odhad, výpočet v Pythonu]
 
-**Potvrdí:** guidance 2027 s marží ≥21 % a tržbami ≥8,0 mld. EUR; FY2026 marže ≥21 % (Q4 ≥17 %); NWC ≤35 %; net debt ≤3,5 mld.; FCF 2026 bez půjček a podílů ≥0; Q4 book-to-bill ≥1,0 a backlog M/L ≥6 mld.; potvrzená dividenda; lock-up bez prodejů; stabilní ceny extended-range munice. · **Vyvrátí:** guidance 2027 s marží <19 % nebo tržbami <7,5 mld.; další revize FY2026; net debt >3,9 mld. nebo leverage >2,2×; NWC >35 %; Q4 book-to-bill <0,8 nebo backlog M/L <5 mld.; zrušená dividenda; placement nebo prodej Strnada; pokles cen extended-range munice; schválená sektorová daň; nové právní kroky kolem prospektu nebo NSPA. [Názor]
+**Potvrdí (🟢 zpět na 🟡):** guidance 2027 s marží ≥20 % a tržbami ≥8,0 mld.; net debt k 31. 12. 2026 ≤3,7 mld.; Q4 book-to-bill ≥1,0 a backlog M/L ≥6 mld.; obnovení tureckých dodávek v 1Q27; potvrzená dividenda; lock-up bez prodejů; stabilní ceny ER. · **Vyvrátí (⚡ vystoupit / redukovat víc):** guidance 2027 s marží <18 % nebo tržbami <7,5 mld.; net debt >4,2 mld.; další force majeure nebo třetí revize FY2026; Q4 book-to-bill <0,8 nebo backlog M/L <5 mld.; zrušená dividenda; placement nebo prodej Strnada; velká akvizice mimo jádro financovaná dluhem; schválená sektorová daň; nové právní kroky kolem prospektu nebo NSPA. [Názor]
+
+_Stav bodů v1 (k 20. 12.): „další revize FY2026“ ✅ nastalo (18. 12.); „FY2026 marže ≥21 %“ ❌; ostatní ⏳ (net debt 2026E ~3,95 mld. na hraně 3,9)._
 
 ## KPI ke sledování
 
@@ -91,12 +94,13 @@ Původní stav po 9M (11. 11.): FY 2026: tržby 7,4–7,6 mld. EUR potvrzeny. Ad
 | 21. 12. 2026 | Vyřazení ze STOXX Europe 600 (oznámeno 2. 12.); rebalance proběhla na close 18. 12. | Nucené prodeje pasivních fondů – hotovo 18. 12. |
 | prosinec 2026 – leden 2027 | Guidance 2027 („at the year end“) | Test, jestli je pokles marže přechodný |
 | cca 18. 1. 2027 [Odhad] | Konec 360denního lock-upu Strnada a velkých akcionářů | Riziko převisu nabídky. Free float jen cca 15 % |
-| 16. 3. 2027 (ad-hoc-news 18. 12.; Quartr dřív 25. 3.) | Výsledky FY 2026 | Uvolnění NWC, leverage, dividenda |
+| 16. 3. 2027 (potvrzeno Quartrem 20. 12.) | Výsledky FY 2026 | Q4 marže vs. ~11 % (base v2), net debt vs. 3,7 / 3,95 / 4,2 mld., NWC, FCF, B2B, dividenda, guidance 2027 |
+| průběžně | Obnovení dodávek tureckého dodavatele (force majeure od 8. 12.) | ~70 % výpadku Q4; podmínka doběhnutí tržeb v 2027 |
 | průběžně | Ukrajina (příměří/mír), české návrhy sektorové daně, spor s Kratochvílem, Hunterbrook, kauza FMG/NSPA | Sentiment a governance diskont |
 | do konce 2027 | 1,1 mil. ks 155 mm a vlastní energetika (Gnaschwitz, Walsrode) | Klíčový předpoklad návratu marží k 26–28 % |
 | září 2027 | Splatnost půjček subdodavatelům (~700 mil. EUR) | Vrácení = uvolnění cash, prodloužení/odpis = kvalita zisku |
 | Q2 2028 | Náběh JV EURENCO (energetika) | Vlastní výbušniny a prach pro marže munice |
-| ~březen 2028 | Výsledky FY2027 (konec horizontu deep dive v1) | Base: marže ≥19,5 % |
+| ~březen 2028 | Výsledky FY2027 (konec horizontu deep dive v2) | Base: marže 19 % (2027), tržby 8,0 mld. |
 
 ## Rizika
 
@@ -106,6 +110,7 @@ Původní stav po 9M (11. 11.): FY 2026: tržby 7,4–7,6 mld. EUR potvrzeny. Ad
 4. **Overhang po lock-upu:** Strnad drží cca 85 %, lock-up končí cca 18. 1. 2027. [Odhad]
 5. **Politika:** příměří na Ukrajině (17 % tržeb), návrh SPD na až 90% daň ze zisku zbrojařů (zatím bez vládního návrhu). [Fakt, [Forbes CZ 12. 11.](https://forbes.cz/akcie-csg-jsou-pod-deseti-eury-investory-znervoznuji-vysledky-i-sektorova-dan/)]
 6. **Délka muničního cyklu (nově 19. 11.):** Bernstein čeká doplňování zásob NATO jen ~3 roky místo 10+ a tlak dronů na ceny i objemy dělostřelecké munice po 2030. Pokud se tento pohled prosadí, trh bude CSG oceňovat jako cyklickou firmu s vrcholem tržeb za sebou. [Fakt/Názor]
+7. **Dodavatelský řetězec a výbušniny (nově 20. 12., deep dive v2):** turecký dodavatel (force majeure po zemětřesení) nese ~70 % výpadku Q4 2026, zbytek kapacita výbušnin; vlastní energetiky až koncem 2027 a v 2028 (Walsrode, Gnaschwitz, Lavrio, EURENCO Q2 2028, Hexest 2028). Další výpadek = třetí revize. [Fakt/Názor]
 
 ## Broker views a zmínky
 
@@ -136,6 +141,7 @@ Původní stav po 9M (11. 11.): FY 2026: tržby 7,4–7,6 mld. EUR potvrzeny. Ad
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 20. 12. 2026 | **Deep dive v2** (refresh po 2. revizi FY2026): signál 🔴 + ⚡ ke zvážení redukovat potvrzen, nevystupovat celou pozicí; scénáře 40/45/15 → 4,17 / 11,46 / 19,85 EUR (v1: 35/45/20 → 5,43 / 12,59 / 22,26), vážený výnos ~20 % p. a. vs. 15–19 % (v1: 14–18 %), reverse DCF ~17 % (v1 ~18 %), implikovaný Q4 2026 ~8–14 %, net debt 2026E ~3,95 mld.; rámec pozice Tomáš 5–7 %. Ověřený close Amsterdam 18. 12. **7,77 EUR (−3,26 %)**. Nové: Strnad (Reuters) hledá akvizice ve vesmíru, dronech a kyberu, uvádí „přes 3 mld. EUR hotovosti“ (s výkazem k 30. 9. nesedí: hotovost 1,19 mld. + nečerpaná linka ~1,36 mld.); podíly SatVu a Atmos Space Cargo. Výsledky FY2026 16. 3. 2027 potvrzeny Quartrem | [deep-dive-v2](deep-dive-v2.md), [Claude Doc](https://claude.ai/artifact/3GZNFXSouDj3enUNyDPFia), [ad-hoc-news 19. 12.](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/csg-chief-strnad-hunts-space-deals-as-quake-hit-supplier-forces-guidance-cut/70689778), [Quartr](https://web.quartr.com/m/events/796107) |
 | 19. 12. 2026 | **2. snížení výhledu FY2026 (18. 12., ~16:00 SEČ):** tržby pod 7,4–7,6 mld. (negativně 6,8 mld.), marže 18,5–20 % (z ~21 %), důvod force majeure tureckého dodavatele (8. 12., ~70 % výpadku) a kapacita výbušnin; dodávky do 2027, backlog beze změny. Praha 18. 12. **188,85 Kč (−2,5 %, nové minimum, ~7,71 EUR)**, Amsterdam intraday až 7,63 (−5,1 %); týž den rebalance STOXX 600/PX. Dohledáno: JV ZVS Holding – Lotyšsko munice ~160 mil. EUR na 3 roky; 10. 12. dohoda o koupi 49 % estonské Hexest Materials. Jefferies Buy 25. Signál 🟡 → **🔴 + ⚡ ke zvážení redukovat** (bod Vyvrátí). Refresh deep dive aktivní (trigger 19. 12.). Alert 19. 12. | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/csg-slashes-2026-outlook-on-turkish-quake-disruption-while-baltic-order-book-swells/70687548), [Newstream](https://www.newstream.cz/zpravy-z-firem/dalsi-rana-pro-strnada-zemetreseni-v-turecku-muze-jeho-zbrojovku-pripravit-o-miliardy), [ČTK](https://www.ceskenoviny.cz/zpravy/koruna-zpevnila-k-euru-a-oslabila-vuci-dolaru-burza-ukoncila-tyden-rustem/2917627) |
 | 18. 12. 2026 | Praha 17. 12. **193 Kč (−1,2 %)**, nové 52W minimum (~7,87 EUR). Dnes (18. 12.) dvojí rebalancování: vyřazení ze STOXX 600 (účinnost 21. 12.) a zároveň změna indexu PX, kde má CSG dostat zhruba trojnásobnou váhu (Finex/kurzy.cz, jen titulky). Guidance 2027 zatím ne. GS koš obrany 3,2 %, 36 % tržeb CEEMEA (Broker views). Signál beze změny | [FXstreet.cz](https://www.fxstreet.cz/zpravodajstvi-212214.html), [kurzy.cz](https://zpravy.kurzy.cz/886325-index-px-ceka-v-patek-historicka-zmena-vig-vyrazne-oslabi-svou-pozici-akcie-csg-ceka-dvoji/), [Finex](https://finex.cz/akcie-csg-se-zritily-o-73-procent-v-prazskem-indexu-ale-ziskaji-trojnasobnou-vahu-jak-je-to-mozne/) |
 | 17. 12. 2026 | Praha 16. 12. **196,00 Kč (−2,8 %)**, ~8,00 EUR; 52W minimum 193,30 Kč z 15. 12. [Fakt]. Cena je na ~8 EUR, kde deep dive uvažoval o přikoupení. Platí důvody z 16. 12. proti: pozice 9,6 % i obrana 26 % nad limitem, chybí výhled 2027, v pátek 18. 12. prodeje indexových fondů (STOXX 600) → 🟡 beze změny [Názor] | [Patria](https://www.patria.cz/akcie/aa0d57c0-7f3a-4223-bac0-a035bce94c18/czechoslovak-group/online.html) |

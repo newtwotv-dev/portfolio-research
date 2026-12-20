@@ -24,7 +24,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | do 18. 12. 2026 | regulace | US Kongres – NDAA s omezeními exportu čipů (schválení před koncem zasedání 18. 12.) | Čína hrozí odvetou; BABA, MU. Gavekal 16. 12.: šance na schválení v tomto zasedání cca 50:50 (vč. MATCH Act na zařízení pro výrobu čipů), jinak jaro 2027 | [Bloomingbit](https://en.bloomingbit.io/feed/news/126702) |
 | 31. 12.–2. 1. a 6.–8. 1. 2027 | politika | Ukrajina – dvě krátké pauzy v bojích (oznámil Trump 11. 12., Kreml potvrdil) | sentiment obrany: RHM, CSG, TKMS | [aktiencheck](https://aktiencheck.de/artikel/waffenruhe-im-ukraine-krieg-zwei-feuerpausen-und-3404-gefangene-was-bedeutet-das) |
 | 17. 12. 2026 | earnings | MU – výsledky FQ1 FY27 – **proběhlo** | tržby 63,6 mld., marže 87 %, EPS 39,93; guidance FQ2 68 mld./43,50; AH −7,6 % (alert 18. 12.) | [Quartr](https://web.quartr.com/m/events/832670) |
-| prosinec 2026 / leden 2027 | guidance | CSG – guidance 2027 | CFO: „at the year end“ | Quartr, 9M call |
+| prosinec 2026 / leden–březen 2027 | guidance | CSG – guidance 2027 (spíš s FY2026 16. 3.) | CFO: „at the year end“; laťky v2: marže 18 / 20 %, tržby 7,5 / 8,0 mld. | Quartr, 9M call, deep dive v2 |
 | 18. 12. 2026 | výroční zpráva | TKCC – výroční zpráva FY 2025/26 | ověřit (IR se nenačetl) | finanzen.net, 31. 10. 2026 |
 | 21. 12. 2026 | index | CSG – vyřazení ze STOXX Europe 600 (oznámeno 2. 12.) – **rebalance proběhla na close 18. 12.** (Praha 188,85 Kč, −2,5 %, minimum) | nucené prodeje pasivních fondů na close 18. 12. (účinnost po close 18. 12., coinero.cz) | [Patria/ČTK](https://www.patria.cz/zpravodajstvi/7434824/csg-vypadne-z-indexu-stoxx-europe-600-pote-co-jeho-hodnota-vyrazne-klesla.html) |
 | do 31. 12. 2026 | kontrakt | TKMS – podpis Kanady (až 12 ponorek) | management cílí do konce 2026, zatím preferovaný dodavatel | [Quartr Q3](https://web.quartr.com/m/sources/s253149721886117355060) |
@@ -82,7 +82,7 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | začátek 2027 | kapacita | MU – první výstup HBM packaging závodu v Singapuru | | [Quartr](https://web.quartr.com/m/sources/s66732233835527500060703) |
 | 18. 3. 2027 | earnings | BABA – výsledky FQ3 FY27 | 11:30 UTC | [Quartr](https://web.quartr.com/m/events/805283) |
 | 23. 3. 2027 | earnings | LIME – výsledky Q4/FY 2026 | pravděpodobně guidance 2027 | [Quartr](https://web.quartr.com/m/events/770046) |
-| 16. 3. 2027 | earnings | CSG – výsledky Q4/FY 2026 | datum podle ad-hoc-news 18. 12. (Quartr dřív 25. 3., ověřit); FY2026 výhled snížen 18. 12. (tržby pod 7,4–7,6 mld., marže 18,5–20 %) | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/csg-slashes-2026-outlook-on-turkish-quake-disruption-while-baltic-order-book-swells/70687548), [Quartr](https://web.quartr.com/m/events/796107) |
+| 16. 3. 2027 | earnings | CSG – výsledky Q4/FY 2026 | datum potvrzeno Quartrem 20. 12. ([event](https://web.quartr.com/m/events/796107)); deep dive v2: Q4 marže base ~11 %, net debt 2026E ~3,95 mld.; FY2026 výhled snížen 18. 12. (tržby pod 7,4–7,6 mld., marže 18,5–20 %) | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/csg-slashes-2026-outlook-on-turkish-quake-disruption-while-baltic-order-book-swells/70687548), [Quartr](https://web.quartr.com/m/events/796107) |
 | 1H 2027 | klinika | IOVA – finální data IOV-LUN-202 (kongres), podklad pro sBLA v plicích | | [Quartr](https://web.quartr.com/m/events/786311) |
 | 5. 5. 2027 | earnings | NOVO – výsledky Q1 2027 | | [Quartr](https://web.quartr.com/m/events/796766) |
 | 1. 6. 2027 | regulace | GUTS – lhůta k MVLS ≥50 mil. a MVPHS ≥15 mil. USD (výzvy 30. 11. a 3. 12. 2026) | alternativa přechod na Nasdaq Capital Market | [SEC 8-K](https://www.sec.gov/Archives/edgar/data/1572616/000119312526488409/guts-20261130.htm) |
@@ -93,7 +93,6 @@ _[Odhad] = datum dopočtené, ne oznámené firmou._
 | září 2027 | splatnost | CSG – půjčky subdodavatelům (~700 mil. EUR) | vrácení = uvolnění cash | deep dive v1 (Quartr 9M) |
 | Q2 2028 | kapacita | CSG – náběh JV EURENCO (energetika) | | deep dive v1 (Quartr) |
 | ~březen 2027 | earnings | SMSH – výsledky Q4 a FY 2026 | [Odhad] podle loňska; test výhledu 52–54 mil. USD a nových zakázek | Tracker 27. 11. |
-| 11. 12. 2026 | politika | Francie – možné první hlasování o nedůvěře (rozpočet přes čl. 49.3) | SG: 49.3 pravděpodobnější než ordonance; MC, OAT | SG Europe Macro Radar 7. 12. |
 | 21. 12. / 24. 12. 2026 | launch | NOVO – Wegovy v tabletě v Dánsku (21. 12.) a ve Švédsku (24. 12.) | | [fxmag](https://fxmag.com/stocks/novo-nordisk-shares-fall-an-important-test-is-coming-breakthrough-announcement-of-the-giant-ozempic-and-wegovy) |
 | 1H FY 2026/27 | M&A | TKCC – uzavření JV evropských service center s TK Steel Europe (TKCC 60 %, Steel 40 %) | ocenění a dopad zatím neznámé | [MarketScreener/Reuters](https://de.marketscreener.com/boerse-nachrichten/thyssenkrupp-werkstofftochter-accelis-legt-zu-ce7851d3d889f122) |
 | 15. 2. 2027 | earnings | TKCC – výsledky Q1 2026/27 | | [Quartr](https://web.quartr.com/m/events/826563) |
