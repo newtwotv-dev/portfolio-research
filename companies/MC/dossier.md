@@ -1,6 +1,6 @@
 # LVMH (MC) – dossier
 
-_Poslední aktualizace: 19. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
+_Poslední aktualizace: 21. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
 _Poslední deep dive: [v1 – 6. 12. 2026](deep-dive-v1.md) (výpočty [valuation-v1.py](valuation-v1.py), Claude Doc: https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs)_
 
 ## Signál
@@ -119,6 +119,7 @@ Kontext H1 2026: tržby 38,6 mld. EUR (+2 % org.), provozní zisk 8,7 mld. (mar�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 18. 12. 2026 | MS (sales) / GS (Jaisson) | MS: Inditex předběhl LVMH v tržní kapitalizaci; relativní revize zisků EU luxusu na rekordním minimu, relativní P/E na 9–10letém minimu. GS: luxus mezi sektory, kde se vyhýbat firmám vystaveným čínské konkurenci, revize EPS sektoru od září −3 % | log 2026-12 · MS (sales) 18. 12. (Global Reflections), GS 18. 12. (Europe Weekly Kickstart) |
 | 17. 12. 2026 | Bernstein | **Outperform → Market Perform, cíl 480 → 390 EUR** | web (pomocný agent, 18. 12.) |
 | 17. 12. 2026 | GS (Jaisson, strategie Evropa / Passport) | Bez ratingu (sektor Neutral). Koše Luxury (18,2 %), High & Stable Margins (EBIT marže 5Y 26,5 %), Capital Intensive, International, China Exposure (Čína 25 % tržeb), EM Exposure. Tržby 23 % Evropa, 27 % Severní Amerika, 37 % Asie-Pacifik, 13 % EM. Kapitalizace 183,2 mld. EUR, NTM P/E 16,0×. Koš luxusu YTD cca −30 % | log 2026-12 · GS 17. 12. (Strategy in Style: baskets), GS 17. 12. (Europe Portfolio Passport) |
 | 15. 12. 2026 | AlphaValue | Accumulate, cíl **512 → 442 EUR** | web: [Idéal Investisseur](https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-hit-a-12-month-low-and-fall-more-than-hermes-and-kering/31733.html) |
