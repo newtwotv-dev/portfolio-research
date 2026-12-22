@@ -1,39 +1,39 @@
 {
-  "as_of": "2026-12-18 (close 18. 12., ověřeno Trackerem 20. 12. přes pomocného agenta: vysoká jistota NU 12,76, BABA 83,64, VTS 12,18, IOVA 6,13, VST 139,86, PFE 25,79 (oficiální close, ne intraday 25,86), SOFI 13,13, TKA 9,91 a RHM 776,40 (Xetra-Schluss), TUI1 7,06 (Xetra), MU 806,37, COIN 93,67, TKMS 84,10, MC 368,25, NOVO 272,95 DKK; střední INTR 4,09, AQST 4,26, LIME 15,92, GUTS 0,7723, IBKR 81,37, CSG 7,77 (Euronext Amsterdam, Patria 17:39), SPYY 288,30 (Xetra), TKCC 25,58; SMSH 18,40 ILS potvrzeno 21. 12. (Bizportal); nízká CSPX 789,23 = NAV 18. 12. (LSE close nenalezen), TNEK 25 000 KRW. Kurzy ČNB fixing 18. 12. (kurzy.cz): USD 22,878, EUR 24,500, DKK 3,277, ILS 6,900, KRW 1,701/100)",
+  "as_of": "2026-12-21 (Tracker 22. 12. přes pomocného agenta, smíšené): close 21. 12.: TKA 10,36, RHM 791,50, TKMS 87,90 (Xetra, aktiencheck, vysoká), MC 369,80 (vysoká), CSG 8,00 EUR (Amsterdam, Patria, vysoká), NOVO 269,60 DKK (vysoká), SMSH 17,93 ILS (investing, vysoká), TNEK 25 750 KRW (Asiae, vysoká), COIN 96,83 (vysoká), SOFI 13,06, IBKR 83,03 (střední–vysoká), BABA 84,77, LIME 16,27, VST 148,74 (Robinhood, může obsahovat AH; Stocktitan +6,45 % v 15:59 ET), střední; MU ≈800,00 dopočteno z −0,79 % (techflowpost/AP) [Odhad]; TUI1 7,12, TKCC 26,06, SPYY 289,30 jen vnitrodenní/Tradegate (nízká–střední). Beze změny (close 18. 12., 21. 12. nenalezeno): PFE 25,79, VTS 12,18, INTR 4,09, AQST 4,26, GUTS 0,7723, NU 12,76, IOVA 6,13, CSPX 789,23 (NAV 18. 12.). Kurzy ČNB 21. 12. přes hedger.cz (sekundární): USD 22,875, EUR 24,490, DKK 3,276, ILS 6,879, KRW/100 1,715.",
   "fx_to_czk": {
-    "USD": 22.878,
-    "EUR": 24.5,
-    "DKK": 3.277,
-    "ILS": 6.9,
-    "KRW": 0.01701
+    "USD": 22.875,
+    "EUR": 24.49,
+    "DKK": 3.276,
+    "ILS": 6.879,
+    "KRW": 0.01715
   },
   "prices": {
-    "BABA": 83.64,
-    "SOFI": 13.13,
+    "BABA": 84.77,
+    "SOFI": 13.06,
     "PFE": 25.79,
     "VTS": 12.18,
-    "MC": 368.25,
-    "TKA": 9.91,
-    "RHM": 776.4,
+    "MC": 369.8,
+    "TKA": 10.36,
+    "RHM": 791.5,
     "INTR": 4.09,
-    "TKMS": 84.1,
+    "TKMS": 87.9,
     "AQST": 4.26,
-    "CSG": 7.77,
+    "CSG": 8.0,
     "GUTS": 0.7723,
-    "LIME": 15.92,
+    "LIME": 16.27,
     "NU": 12.76,
-    "TKCC": 25.58,
-    "SPYY": 288.3,
+    "TKCC": 26.06,
+    "SPYY": 289.3,
     "CSPX": 789.23,
-    "COIN": 93.67,
-    "TUI1": 7.06,
+    "COIN": 96.83,
+    "TUI1": 7.12,
     "IOVA": 6.13,
-    "MU": 806.37,
-    "VST": 139.86,
-    "SMSH": 18.4,
-    "IBKR": 81.37,
-    "NOVO": 272.95,
-    "TNEK": 25000
+    "MU": 800.0,
+    "VST": 148.74,
+    "SMSH": 17.93,
+    "IBKR": 83.03,
+    "NOVO": 269.6,
+    "TNEK": 25750
   },
   "notes": {
     "zdroje_close_20_11": "US tituly financialcontent / chroniclejournal (oficiální close 20. 11.); CSG Euronext Amsterdam 8,50 (npinvestor, investing; Praha 217 CZK −6,1 %); RHM tradingeconomics/Xetra-Schluss; TKMS, TKCC finanznachrichten Xetra 17:35; TKA finanzen.at Xetra (−7,99 %); TUI1 onvista Xetra; MC tradingeconomics; NOVO npinvestor; SMSH Bizportal 1 450 ILA (čas neuveden; TASE od 1/2026 obchoduje po–pá); TNEK investing.com 13 320 KRW (−16,8 %); FX ČNB 20. 11. přes kurzy.cz",
@@ -68,6 +68,7 @@
     "tracker_18_12": "Opravy předchozích close: TKA 16. 12. 9,69 (ne 9,76), VTS 16. 12. 12,21 (v repu bylo zastaralých 12,85), NU 16. 12. 12,32, MC 16. 12. 357,70. LIME 17. 12. během dne ~15,47 (Form 4 CEO), close nenalezen.",
     "close_18_12": "Tracker 19. 12.: indexy S&P 500 7 301,33 (+1,46 %), Nasdaq 24 888,18 (+1,92 %), Dow 49 574,63 (+1,23 %), STOXX 600 644,30 (+1,22 %), DAX 25 464,88 (+1,15 %), PX 2 563,68 (+0,23 %), US 10Y ~4,98 %, Brent intraday ~89,5–89,9 (settlement 17. 12. 89,66), BTC ~44,7–46,3 tis. CSG Amsterdam intraday low 7,63 EUR (−5,1 %). TKA L&S 9,894. CSPX NAV 17. 12. 777,89 USD (18. 12. nenalezen).",
     "close_18_12_overeni": "Tracker 20. 12.: doplněny close 18. 12. (NU, INTR, BABA, VTS, LIME, IOVA, AQST, GUTS, VST, IBKR, TKA, RHM, TUI1, CSG, SPYY, CSPX NAV) a opraveno PFE 25,86 → 25,79. Zdroje: financialcontent/chroniclejournal (Official Closing Price 18. 12. 2026), stocktitan (IOVA), ad-hoc-news (TKA, TUI1 Xetra-Schluss), aktiencheck (RHM KW51), patria.cz (CSG Amsterdam −3,26 %), wallstreet-online (SPYY), iShares (CSPX NAV). Fixing ČNB 18. 12. přes kurzy.cz (cnb.cz blokováno proxy). Denní změny 18. 12.: AQST +4,93 %, VST +3,22 %, VTS +2,87 %, INTR +2,25 %, IBKR +1,37 %, NU +0,95 %, BABA +0,07 %, LIME −0,81 %, GUTS −0,90 %, IOVA −1,92 %, RHM ~−1,4 %, CSG −3,26 % (Amsterdam) – nic nad 8 %.",
-    "weekly_21_12": "Týdenní souhrn 21. 12.: použity close 18. 12. a kurzy ČNB 18. 12. ověřené Trackerem 20. 12. (dnešní závěry a fixing v době běhu ještě neexistují). Xetra close RHM 776,40 a TKA 9,91 nezávisle potvrzeny (ad-hoc-news 21. 12.), VST 139,86 (Finexus)."
+    "weekly_21_12": "Týdenní souhrn 21. 12.: použity close 18. 12. a kurzy ČNB 18. 12. ověřené Trackerem 20. 12. (dnešní závěry a fixing v době běhu ještě neexistují). Xetra close RHM 776,40 a TKA 9,91 nezávisle potvrzeny (ad-hoc-news 21. 12.), VST 139,86 (Finexus).",
+    "indexy_21_12": "S&P 500 7 349,16 (+0,66 %), Nasdaq 25 017,28 (+0,52 %), Dow 49 799,83 (+0,45 %), DAX 25 786,97 (+1,26 %), SOX −0,68 %, US 10Y 5,01 % (+3 bp), Brent 90,61, BTC cca 44 925 USD (zdroje: AP/WPTF, vistapglobal, ariva; Tracker 22. 12.)"
   }
 }

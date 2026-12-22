@@ -114,6 +114,7 @@ SMSH sell-side pokrytí nemá. V logu je jen makro kontext (#israel, #eu-defense
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 16. 12. 2026 | MS (Liwag, A&D 2027 Outlook) | Peer: Elbit EW, **PT 840 → 945 USD** (~46× EPS 2027E); valuace izraelské obrany dál vysoká. SMSH jménem nezmíněn [Fakt] | log 2026-12 · MS 16. 12. (A&D 2027 Outlook) |
 | 11. 12. 2026 | GS (Top of Mind) | Eisenkot premiérem Izraele; GS to řadí mezi důvody poklesu ropy (deeskalace) [Fakt]. MS sales: evropská obrana +2,5 % za týden [Fakt] | log 2026-12 · GS 11. 12. (Top of Mind in Macro Research) |
 | 26. 11. 2026 | Tracker (Globes) | Výsledky Q3 nad naší laťkou (tržby 17,7 mil., marže 59 %), výhled 52–54 mil. USD; trh +~25 %. Sell-side pokrytí dál žádné | [Globes 26. 11.](https://www.globes.co.il/news/article.aspx?did=1001565121) |
 | 25. 11. 2026 | GS / MS (makro) | GS EM FX: dál short ILS (cca −6 % od 4. 11.); MS EEMEA: BoI 3,25 % celý horizont | log 2026-11 · GS 25. 11., MS 23. 11. |

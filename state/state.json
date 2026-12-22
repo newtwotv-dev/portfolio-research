@@ -1,42 +1,22 @@
 {
   "schema_version": 1,
   "research_inbox": {
-    "last_processed_at": "2026-12-20T12:04:44Z",
-    "last_run": "2026-12-21",
+    "last_processed_at": "2026-12-21T18:27:57Z",
+    "last_run": "2026-12-22",
     "last_run_stats": {
-      "plne_extrakty": 13,
-      "z_toho_gmail_reportu": 12,
-      "z_toho_outlook": 1,
+      "plne_extrakty": 16,
+      "z_toho_gmail_reportu": 16,
+      "z_toho_outlook": 0,
       "jen_titulek": 0,
       "duplikaty": 0,
       "bez_extraktu_zalogovano": 1,
       "zahozeno": 0,
-      "gmail": "10 nových vláken z 20. 12. (GS vlákno se 3 Kickstarty Evropa/UK/Japonsko, GS Fund Flows, Oil, Rates, FX + JPM FX v příloze, Gavekal L. Gave, SG Monthly Digest, BCA export controls, MS Global Reflections; Fiscal.ai jen řádek).",
-      "outlook": "Junk Email: Hawkeye Week ahead (20. 12. 06:01 UTC) – plný extrakt. Žádný výpis T212, bez nového nesouladu.",
-      "okno": "2026-12-19 06:04 UTC až 2026-12-21 ~05:00 UTC",
-      "poznamka": "Bez nových témat; 21 témat s odrážkou 21. 12., house-views: 9 řádků doplněno, 4 nové, 6 v logu změn. MS: 53 obrázků grafů neprohlédnuto (jen titulky). U SG a GS čteny klíčové strany, ne celé dokumenty (rozsah v každém záznamu)."
+      "gmail": "17 nových vláken z 21. 12. (FW martinec): 13× MS (EU obrana 14. 12., Land of Equity Yield 14. 12., 2027 European Equity Views 21. 12. – příloha je Year-Ahead 16. 11., A&D 2027, Space 2027, Utilities Monthly Meter Reading, Top 10 Surprises 2027, LTCMA 2027, Charts That Caught My Eye 15. 12., Global Credit 14. 12., META Credit, IG Dashboard, 3Q26 Fundamentals), 3× Gavekal (Daily banky, Dragonomics AI dodavatelé, Ideas banky EU/JP); Fiscal.ai login jen řádek.",
+      "outlook": "Bez nových mailů od 20. 12. 06:01 UTC (Hawkeye Daily za 21. 12. zatím nepřišel). Žádný výpis T212.",
+      "okno": "2026-12-20 12:04 UTC až 2026-12-22 ~06:20 UTC",
+      "poznamka": "Extrakty přes 4 pomocné agenty, sloučeno a zkontrolováno. house-views: 3 řádky nahrazeny (LTCMA MS, US kredit fundamenty, US obrana), 21 nových, 9 v logu změn. themes: 22 témat s odrážkou 22. 12., bez nových štítků (kandidáti #banks, #eu-buybacks). Zmínky do dossierů: RHM, CSG, MC, BABA ×2, TUI1, VST, SMSH. MS Utilities PDF 12,62 MB nad limitem → needs_pdf."
     },
     "processed_thread_ids": [
-      "1a22ee643bad49da",
-      "1a22edea7587bb9e",
-      "1a22edda36186e5b",
-      "1a22edd518fe1ed3",
-      "1a22ed4b2af44aa7",
-      "1a22e0c3e12dc65c",
-      "1a22cdd437fe0cc4",
-      "1a22c4a9bee9afb7",
-      "1a22c2f53ce93f0e",
-      "1a22bf69baee09a5",
-      "1a22be0e045ad4f0",
-      "1a22bd79bc4ad9a0",
-      "1a22bd65990458eb",
-      "1a22bd51aa654415",
-      "1a22bd0112b0a447",
-      "1a22bcde47b6446d",
-      "1a22bcd7cbd254f6",
-      "1a22bcc5e9b11183",
-      "1a22bc8b8ba8ca40",
-      "1a22bc60be2a8ae6",
       "1a2315135236be84",
       "1a2314f675f95ae1",
       "1a2314ba6cf67587",
@@ -200,9 +180,26 @@
       "1a2932fb323c3bed",
       "1a2932ebbb081293",
       "1a2931f6ec7c428f",
-      "1a292ca5d04fa950"
+      "1a292ca5d04fa950",
+      "1a299dca5b3961d2",
+      "1a29919f9099c9e4",
+      "1a299187d0bac83c",
+      "1a29913d3402daac",
+      "1a298c1984bbc9d8",
+      "1a298bdc401e47c3",
+      "1a298a4cb0d699a1",
+      "1a298925ec00b0c1",
+      "1a2987a35ba9aba0",
+      "1a298783567ca586",
+      "1a2987264ec4f7ec",
+      "1a2987124518503a",
+      "1a2986c26b336c0b",
+      "1a297e6bfe8ec4eb",
+      "1a297e311378fd87",
+      "1a297de4c110aab9",
+      "1a2978084309821b"
     ],
-    "processed_note": "Mazat ID starší 21 dní podle data mailu (datum lze odvodit: int(id,16)>>20 = ms od epochy). 8. 12. smazána vlákna starší 17. 11. (6 ks).",
+    "processed_note": "Mazat ID starší 21 dní podle data mailu (datum lze odvodit: int(id,16)>>20 = ms od epochy). 22. 12. smazána vlákna starší 1. 12. (20 ks).",
     "backlog": [],
     "backlog_note": "Backlog prázdný (20. 11. 2026, 2. dávka na povel Tomáše).",
     "licence_decision": "18. 11. 2026 Tomáš: zpracovávat i GS a JPM reporty včetně PDF příloh (JPM příloha je důležitá).",
@@ -300,15 +297,22 @@
         "odesilatel": "UBP Newsletter (newsletter@ubp.com), FW martinec@jtfg.com",
         "titul": "UBP House View 16. 12. 2026 – Growth is not the whole story",
         "poznamka": "PDF jen jako odkaz v mailu, ne příloha; extrakt z těla mailu (chybí skóre 1–5 a váhy energie, Evropy, Číny, hotovosti)"
+      },
+      {
+        "id": "1a298783567ca586",
+        "datum_mailu": "2026-12-21",
+        "odesilatel": "David Arcaro (MS), FW martinec@jtfg.com",
+        "titul": "Regulated & Diversified Utilities / IPPs: Monthly Meter Reading (21. 12. 2026, 88 s.)",
+        "poznamka": "příloha DIVERSIFIED_20261221_0502.pdf 12,62 MB nad limitem 12 MB; extrakt jen z těla mailu – v PDF hledat rating/PT VST, tabulku IPP, forwardy PJM/ERCOT"
       }
     ],
     "needs_pdf_note": "20. 11. 2026: Tomáš nemá PDF k MS Cross-Asset October Recap (4. 11.) ani k plnému SG Commodity Compass (12. 11.) – uzavřeno s extrakty z těla mailu, nevyžadovat."
   },
   "portfolio_tracker": {
-    "last_run": "2026-12-21",
-    "last_window": "2026-12-20 ~06:45 až 2026-12-21 ~05:45 UTC",
-    "alert": "briefs/alerts/2026-12-21.md",
-    "alert_doc": "https://claude.ai/artifact/Y7mDTXYUj5Z6tT3XAEiiJ6",
+    "last_run": "2026-12-22",
+    "last_window": "2026-12-21 ~05:45 až 2026-12-22 ~06:50 UTC",
+    "alert": "briefs/alerts/2026-12-22.md",
+    "alert_doc": "https://claude.ai/artifact/AeGpBs7FjxuvFyXc3tAy5f",
     "onboarded": [
       "GUTS",
       "INTR",
@@ -334,7 +338,7 @@
       "TUI1"
     ],
     "deep_dive": "SOFI v1, TKA v1, AQST v1 (18. 11.), CSG v1 (20. 11.), LIME v1 (24. 11., https://claude.ai/artifact/AZNH3RisbnWTyrLQcEawUq) na povel; NU v1 (26. 11., z fronty, https://claude.ai/artifact/4bd5LE66A6hFaCHC3eRcwU); RHM v1 (29. 11., z fronty, https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx); IOVA v1 (30. 11., z fronty, https://claude.ai/artifact/5Q8Q3PcGBwqier5ZAv2JWP); BABA v1 (1. 12., z fronty, https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe); MC v1 (6. 12., z fronty, https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs); TKA v2 (13. 12., refresh z fronty, https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS); NU v2 (14. 12., refresh z fronty, https://claude.ai/artifact/NCSP1HjaqmaadXjsG72YND); TKMS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm); SMSH v1 (14. 12., na povel z chatu, https://claude.ai/artifact/8i4tQQ21eNmbM2YoirSpTu); VTS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/9BuFddieGTfVpvEYRcSDBw); CSG v2 (20. 12., refresh z refresh_queue po 2. revizi FY2026, https://claude.ai/artifact/3GZNFXSouDj3enUNyDPFia)",
-    "last_run_note": "21. 12. (pondělí, tier A + B, před otevřením EU a US): watchlist beze změny (20 firem). Quartr: žádné nové události ani dokumenty mimo MU FQ1 (z 17. 12., zpracováno 18. 12.; samostatný Post Call transcript 5667552 k eventu 760934 zatím nečten – použít v deep dive MU). Alert BABA: Senát 20. 12. schválil balík exportních kontrol, Sněmovna hlasuje 21. 12.; signál 🟡 beze změny, ⚡ přikoupit pod ~80 USD odloženo. Oprava v dossieru BABA: opatření z 27. 10. ji z pentagonského seznamu nevyřadilo. RHM doplněna odvolávka 155mm > 1 mld. EUR (17. 12.) a rozpočtový výbor 16. 12. Ceny beze změny (close 18. 12.); SMSH 18,40 ILS nově potvrzeno (Bizportal). TNEK 18./21. 12. a oznámení SMSH neověřena: Kokstock, StockHub, TheMarker a stránka kotace Bizportalu vyžadují schválení, které v naplánovaném běhu nikdo nedá. K ověření příště: výsledek hlasování Sněmovny a definice „Chinese military companies“, podpis Trumpa, reakce Číny, anito-cel 23. 12., close CSPX LSE, TNEK close, obnovení dodávek tureckého dodavatele CSG."
+    "last_run_note": "22. 12. (úterý, tier A): watchlist beze změny (20 firem). Quartr: žádné nové dokumenty od 20. 12., nadcházející MU AGM 14. 1., MC Q4 25. 1., SOFI Q4 29. 1. (v kalendáři). Alert: VST – 20leté PPA s Amazonem na 1 872 MW z Beaver Valley (8-K 21. 12., od 1. 1. 2027, plně 2029) + SMR 960 MW s X-energy, akcie +6,4 %; signál 🟢 potvrzen (bod Potvrdí). RHM – CFO Neumann končí (do 31. 12. 2027), nástupce Philipp E. Müller (TK Elevator) nejpozději 1. 7. 2027; 🟡 beze změny. BABA: Sněmovna schválila exportní kontroly 331:0, čeká na podpis Trumpa, HK 22. 12. −2,1 %; 🟡 beze změny. TNEK: Shinhan 2027E tržby 109 mld. KRW, close 21. 12. 25 750. CSG 8,00 EUR (+3 %), Patria zmiňuje další snížení cílů (neověřeno). Ceny 21. 12. přes pomocného agenta (prices.json), nenalezeno: PFE, VTS, INTR, AQST, GUTS, NU, IOVA, CSPX (zůstávají 18. 12.); MU dopočten z −0,79 %. Tomáš 140 889 CZK, Michal 16 432 CZK (tools/portfolio.py). Obrana u Tomáše 26 % (nad limitem). Deep dive odložen kvůli alertu (další MU). refresh_queue beze změny (VST bez deep dive, změna CFO RHM není spouštěč). K ověření příště: výsledky aukce PJM BRA 2029/30 (22. 12.), podpis Trumpa a definice vojenských firem, cílové ceny CSG (Patria 21. 12.), anito-cel 23. 12., close chybějících US titulů, TNEK lock-up 29. 12."
   },
   "market_brief": {
     "last_run": "2026-12-21T06:31:07Z",
