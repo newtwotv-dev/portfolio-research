@@ -1,6 +1,6 @@
 # tk accelis (TKCC) – dossier
 
-_Poslední aktualizace: 9. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [tk accelis (id 25241)](https://web.quartr.com/m/companies/25241) · IR: [investors.tkaccelis.com](https://www.investors.tkaccelis.com/)_
+_Poslední aktualizace: 24. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [tk accelis (id 25241)](https://web.quartr.com/m/companies/25241) · IR: [investors.tkaccelis.com](https://www.investors.tkaccelis.com/)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -121,6 +121,7 @@ Samostatné výsledky zatím nejsou, první vyjdou 7. 12. 2026 (předběžné FY
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 24. 12. 2026 | Close 22. 12. 26,84 (+3,0 %), **23. 12. 28,98 EUR (+8,0 %)**, za dva dny +11,2 %, od weekly +13,3 % (alert od +15 %). Firemní zprávu jsem nenašel. 23. 12. vyšlo jen hlasovací oznámení: **Rubric Capital (David Rosen) z 3,22 na 5,18 %** (podle zprávy z obchodu 17. 11.) [Fakt]. Zda pohyb spustila, nevím [Odhad]. Signál beze změny | [finanznachrichten (EQS PVR)](https://www.finanznachrichten.de/nachrichten-2026-12/70459326-eqs-pvr-tk-accelis-group-ag-co-kgaa-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-022.htm), [aktiencheck](https://aktiencheck.de/aktien/tk-accelis-aktie) |
 | 10. 12. 2026 | **Insider nákup:** CFO Daniel Wodera 9. 12. koupil na Xetra 3 000 akcií za 23,46 EUR (~70,4 tis. EUR; předtím 29. 10. ~3 000 ks za 27,18). Akcie ~+5 % (Stuttgart 24,54 EUR 17:50). Spouštěč 🟢 „insider nákupy“ splněn jen malým objemem → 🟡 (pozitivní sklon) beze změny | [aktiencheck](https://aktiencheck.de/artikel/tk-accelis-aktie-finanzchef-wodera-insiderkauf-2026-12-09) |
 | 9. 12. 2026 | 8. 12. cca **23,38 EUR (−5,3 %**, L&S/onvista, Xetra close nedohledán) spolu s mateřskou TKA (−10,9 % po výhledu 26/27). TKA výhled pro Materials Services (= tk accelis) na 26/27: tržby +6–9 %, adj. EBIT 180–280 mil. EUR (FY 25/26: 230 mil.) [Fakt]. Deutsche Bank 8. 12. potvrdila Buy, cíl 39 EUR. Signál beze změny | [Quartr TKA](https://web.quartr.com/m/sources/s325611266297532749463), prices.json |
 | 8. 12. 2026 | **JV s thyssenkrupp Steel Europe:** evropská divize service center (zpracování oceli a hliníku) přejde do JV, kde TKCC drží 60 % a Steel Europe 40 %; uzavření během FY 26/27, ve společném prohlášení zazněla 1H (CEO Henne na tiskovce k výsledkům) [Fakt]. Akcie 7. 12. Tradegate 24,75 EUR (+1,0 %, 5 dní +9 %). Podrobnosti (ocenění, vklad, dopad na EBITDA) zatím nejsou. Signál 🟡 s pozitivním sklonem beze změny; sledovat, co k tomu řekne TKA 8. 12. [Názor] | [MarketScreener/Reuters](https://de.marketscreener.com/boerse-nachrichten/thyssenkrupp-werkstofftochter-accelis-legt-zu-ce7851d3d889f122) |

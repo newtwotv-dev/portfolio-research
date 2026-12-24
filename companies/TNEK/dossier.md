@@ -1,6 +1,6 @@
 # TNE Korea (TNEK, 티앤이코리아) – dossier
 
-_Poslední aktualizace: 19. 12. 2026 · Tier: B (plánovaný nákup) · Skupina: Energie (návrh, viz níže) · Quartr: mimo Quartr (search_companies 18. 11. 2026 firmu nenašel) · IR: [IRGO – IR stránka 0053F0](https://m.irgo.co.kr/IR-COMP/0053F0/)_
+_Poslední aktualizace: 24. 12. 2026 · Tier: B (plánovaný nákup) · Skupina: Energie (návrh, viz níže) · Quartr: mimo Quartr (search_companies 18. 11. 2026 firmu nenašel) · IR: [IRGO – IR stránka 0053F0](https://m.irgo.co.kr/IR-COMP/0053F0/)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -118,6 +118,7 @@ _Rozpor [Fakt]: **KRW: GS 1 280 vs. SG 1 410.** Silnější KRW by zvedl hodnotu
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 24. 12. 2026 | Close 22. 12. 25 550 KRW (−0,8 %), **23. 12. 22 500 KRW (−11,9 %)**, vnitrodenně 22 450–25 850, objem 0,33 mil. ks (7,9 mld. KRW). KRX 18. 12. zrušila varování pro investory s tím, že ho může obnovit. Konkrétní důvod pádu zpráva neuvádí, 29. 12. končí lock-up 2M [Fakt]. Typické vybírání zisků před uvolněním akcií [Odhad]. Na vstup dál nevhodné, nejdřív deep dive a vstřebání lock-upů [Názor]. Signál 🟡 beze změny | [JobPost](https://www.job-post.co.kr/news/articleView.html?idxno=247534) |
 | 22. 12. 2026 | Shinhan Investment (Choi Min-gi, 22. 12., bez ratingu a cíle): 2027E tržby 109,4 mld. KRW (+143 %), provozní zisk 17,6 mld. (+217 %); kapacita 50 → 171 mld. KRW tržeb; od 1H27 dodává zákazníkovi B (SOFC) sadu recirkulační blower + 2 invertory, tržby na modul ~2,8× [Odhad analytika]. Upozorňuje na převis z lock-upů koncem prosince a ledna. Close 21. 12. **25 750 KRW**, 22. 12. v 10:00 26 600 (+3,3 %). Signál 🟡 beze změny | [Asiae](https://view.asiae.co.kr/article/2026122117000501658) |
 | 21. 12. 2026 | Týdenní kontrola: doplněno **3Q 2026** (Job-post 1. 12.): tržby ~10,9 mld. KRW (+35,8 % r/r), provozní zisk ~1,145 mld. (loni ~0,212 mld.) [Fakt]; DART neověřen. Cena ~25 000 KRW (nízká jistota), za týden ~+23 %. Signál beze změny, vstup zvážit až po uvolnění lock-upu 29. 12. [Názor] | [Job-post](https://www.job-post.co.kr/news/articleView.html?idxno=242261) |
 | 19. 12. 2026 | 17. 12. KRX zařadila TNEK mezi „investment warning“ tituly (투자경고종목) po růstu (+17 % za 7 dní, téma dodávek pro Bloom Energy/SpaceX). Close 18. 12. ~25 000 KRW (0 %, nízká jistota) – podmínka jednodenního pozastavení 21. 12. zřejmě nesplněna [Odhad]. Signál beze změny | [Topstar News](https://www.topstarnews.net/news/articleView.html?idxno=16303394), [investing.com](https://www.investing.com/equities/tne-korea) |

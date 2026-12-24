@@ -1,6 +1,6 @@
 # Coinbase Global (COIN) – dossier
 
-_Poslední aktualizace: 19. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [Coinbase Global (id 4189)](https://web.quartr.com/m/companies/4189) · IR: [investor.coinbase.com](https://investor.coinbase.com)_
+_Poslední aktualizace: 24. 12. 2026 · Tier: A · Skupina: Fintech · Quartr: [Coinbase Global (id 4189)](https://web.quartr.com/m/companies/4189) · IR: [investor.coinbase.com](https://investor.coinbase.com)_
 _Poslední deep dive: zatím ne_
 
 ## Signál
@@ -105,6 +105,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 21. 12. 2026 | Hawkeye Terminal | COIN +3,4 %: s Kakao Pay zkoumá stablecoin krytý wonem pro přeshraniční platby [Fakt] | log 2026-12 · Hawkeye 21. 12. |
 | 17. 12. 2026 | Hawkeye Terminal | **+7,3 %** (nejlepší ve finančním sektoru S&P). Hawkeye to spojuje se spuštěním pracovní skupiny pro kvantovou odolnost na Base (tracker uváděl tokenizované akcie a predikční trhy). Je to krok k bodu „důvěryhodný plán postkvantového zabezpečení“ z „Co by zvrátilo“, zatím ale jen pracovní skupina, ne plán [Fakt / Názor] | log 2026-12 · Hawkeye 17. 12. |
 | 15. 12. 2026 | Goldman Sachs (Yaro) | Buy, cíl **181 → 156 USD** (předtím 210). **Rozpor:** Wells Fargo EW 106 | web: [24/7 Wall St.](https://247wallst.com/investing/2026/12/15/coinbases-25-collapse-over-1-month-goldman-sachs-expects-65-returns-for-buyers-at-todays-price/) |
 | 14. 12. 2026 | Wells Fargo (Welden) | Equal Weight, **cíl 174 → 106 USD (−39 %)**: slabší krypto a obchodování v 2027. Konsenzus 24 analytiků Buy, cíl 159,46 USD [Fakt] | web: [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/wells-fargo-slashes-coinbase-price-002500185.html) |
@@ -134,6 +135,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 24. 12. 2026 | Partnerství s Kakao Pay (21. 12.) na stablecoin krytý wonem: Kakao Pay chce přes infrastrukturu Coinbase (Base) rozšířit přístup k wonovému stablecoinu globálně. Zatím fáze průzkumu, bez čísel [Fakt]. Close 22. 12. 97,08, 23. 12. 98,23 USD (od weekly +4,9 %). Signál beze změny | [The Block](https://theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255), [Asiae](https://view.asiae.co.kr/en/article/2026122110192618417) |
 | 19. 12. 2026 | Close 18. 12. **93,67 USD (+0,86 %)**. 19. 12. přestal sdílet data s dodavatelem ověřování identity AU10TIX po dalším úniku dat malé skupiny zákazníků; 18. 12. spustil perpetual a termínované futures pro retail v Austrálii. Signál 🔴 beze změny | [stockanalysis](https://stockanalysis.com/stocks/coin/) |
 | 18. 12. 2026 | Close 17. 12. **92,87 USD (+7,3 %)** po pěti dnech poklesu; spuštěny tokenizované akcie a regulované predikční trhy na Base, s BlackRockem tokeny na 11 iShares ETF (obchod 24/7). BTC ~45–46 tis. USD. Pod hranicí alertu 8 %. Signál 🔴 beze změny | [GuruFocus](https://www.gurufocus.com/news/9262857/coinbase-global-coin-jumps-73-gf-score-74100), [Finexus](https://api.finexus.net/api/news/earnings/139309/html) |
 | 17. 12. 2026 | Close 16. 12. **86,57 USD (−4,1 %)**, nové 52W minimum 85,67, od weekly −11 %; BTC ~43,7–44,0 tis. (krátce pod 43 tis.). ARK znovu přikupuje. Média zmiňují návrh SEC na kapitálové požadavky pro krypto brokery (z 9. 12.) [Fakt]. 🔴 beze změny | [heygotrade](https://www.heygotrade.com/en/us-stock/coin/), [Finexus](https://api.finexus.net/api/news/earnings/138737/html), [The Block](https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746) |

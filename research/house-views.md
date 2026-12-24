@@ -9,6 +9,7 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Téma | Instituce | Pohled | Od | Zdroj (log) |
 |---|---|---|---|---|
+| Výhled 2027 – dvě klíčové otázky | Gavekal (L. Gave) | Výkon aktiv v 2027 rozhodne, (1) jestli Fed nebude tak jestřábí, jak trh oceňuje (pro „ne“ mluví širší spready, obrat dlouhých výnosů a zpomalení AI capexu, proti tomu fiskál a cla), a (2) jestli Čína před 21. sjezdem přidá plyn. Nejlepší kombinace: holubičí Fed + stimulující Peking. C. a A. Gave podle něj poprvé v tomto desetiletí doporučují státní dluhopisy. **Rozpor** uvnitř Gavekalu: C. Gave 17. 12. „žádná durace, jen T-bills“ | 22. 12. 2026 | log 2026-12 · Gavekal 22. 12. (Merry Christmas And A Happy 2027) |
 | Evropa – výnos pro akcionáře / buybacky | MS (Yamanari, Zavolock) | Celkový výnos Evropy (dividenda + čisté buybacky) **4,1 %** vs. US 2,1 %, prémie vůči US **rekordní**, čistý buyback yield Evropy **poprvé (od 1990) nad US**. Buybacky 248 mld. USD YTD, ~132 mld. ohlášeno a neprovedeno, firmy přikupují v poklesech = opora poptávky. Screeny hlavně banky (ABN, UniCredit, SocGen, CaixaBank Top Picks), BAT, ASML; LVMH v sektorově neutrálním screenu. MSCI Europe 3 030 (+15 % cenově / +19 % celkově) potvrzeno 21. 12. | 14. 12. 2026 (potvrzeno 21. 12.) | log 2026-12 · MS 14. 12. (The Land of Equity Yield); MS 21. 12. (2027 European Equity Strategy Views) |
 | Cross-asset 12M alokace | MS (Tang) | **Max OW globálních akcií potvrzen** (P/E S&P −26 % za 12 M, MSCI EM u 0. percentilu valuací); UST a USD IG neutrálně, zlato EW, měny proti USD záporné. Nejlepší 12M výnos na riziko: Topix, MSCI EM, S&P, MSCI Europe | 18. 12. 2026 | log 2026-12 · MS 18. 12. (Cross-Asset Valuations: Long Run 2027) |
 | Čína – AI dodavatelé / capex elektroniky | Gavekal Dragonomics (Zhang, Gatley) | Elektronika je jediný rostoucí segment čínských investic. Financování není limit (~2 bil. CNY hotovosti ≈ 3 roky capexu), rozhodne poptávka. Konsenzus capexu stavitelů DC 2027 plató, CEO Alibaby naopak čeká nejtěžší cyklus 2027–1H28 (BABA) | 21. 12. 2026 | log 2026-12 · Gavekal Dragonomics 21. 12. (China's AI Suppliers Can Keep Spending) |
@@ -576,6 +577,7 @@ _Odkaz „log 2026-11 · GS 16. 11.“ = záznam v `research/log/2026-11.md` pod
 
 | Datum | Instituce | Co | Z → na | Zdroj (log) |
 |---|---|---|---|---|
+| 23. 12. 2026 | MS (Ross Law) | CSG – cílová cena | 10 → **9,4 EUR**, Equal Weight / Attractive beze změny (důvod zdroj neuvádí) | web: [FXstreet.cz](https://www.fxstreet.cz/zpravodajstvi-212396.html), dossier CSG |
 | 21. 12. 2026 | Gavekal (L. Gave) | Banky | rozložené portfolio proti čtyřem scénářům (18. 12.) → **kupovat pokles bank mimo US**, US banky „hod mincí“ | log 2026-12 · Gavekal 21. 12. (The Rollover In Bank Shares) |
 | 21. 12. 2026 | Gavekal (Tan, Gemehl, Sikand) | Banky EU / JP / US | nový pohled → **kupovat EU a JP banky, US banky zatím ne** | log 2026-12 · Gavekal 21. 12. (The Case For Bank Stocks In Europe And Japan) |
 | 21. 12. 2026 | MS (Arcaro) | US utility | PNW, XEL → **OW**; Eversource obnoveno s **EW**; IPP pořadí: CEG > VST/TLN (proti 22. 11.: VST ve „What to Own“) | log 2026-12 · MS 21. 12. (Monthly Meter Reading) |

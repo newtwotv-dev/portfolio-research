@@ -1,6 +1,6 @@
 # LVMH (MC) – dossier
 
-_Poslední aktualizace: 21. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
+_Poslední aktualizace: 24. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [LVMH (id 4196)](https://web.quartr.com/m/companies/4196) · IR: [lvmh.com – akcionáři](https://www.lvmh.com/fr/actionnaires/lvmh-en-bourse)_
 _Poslední deep dive: [v1 – 6. 12. 2026](deep-dive-v1.md) (výpočty [valuation-v1.py](valuation-v1.py), Claude Doc: https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs)_
 
 ## Signál
@@ -119,6 +119,7 @@ Kontext H1 2026: tržby 38,6 mld. EUR (+2 % org.), provozní zisk 8,7 mld. (mar�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 22.–23. 12. 2026 | Jefferies / JL Warren (přes Bloomberg) | **Jefferies: cíl 380 → 370 EUR, Hold.** Odhad F&LG **Q4 2026 −7,5 %** (Q3 −5 %), FY2027 jen +0,3 %, zotavení ve 2H27 nečeká. Čínská klientela odmítá utrácet, lety z Číny do EMEA ve 4Q −9,6 %. JL Warren odhaduje LV v pevninské Číně ve 4Q **−23 %**. Bloomberg: LV zvažuje prodej přes Tmall a levnější řadu (bez rozhodnutí) [Fakt/Odhad brokera] | web: [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/louis-vuitton-weighs-a-cheaper-line-and-tmall-sales-as-brokers-trim-lvmh-targets/70696422), [BFM Bourse](https://www.tradingsat.com/hermes-intl-FR0000052292/actualites/hermes-intl-une-fin-d-annee-2026-torride-jefferies-table-sur-un-quatrieme-trimestre-ultra-terne-pour-le-luxe-et-voit-la-croissance-d-hermes-tomber-a-seulement-16-1176152.html) |
 | 14. 12. 2026 | MS (Yamanari; Patkar) | EW beze změny; LVMH ve screenu vysokého výnosu pro akcionáře krytého FCF (399 EUR, buyback yield 2027 1,5 %, DY 3,5 %, FCF yield 6,0/6,2 %, výplaty kryté 1,4×). Kredit: CDS 34 bp (+8 bp YTD) vs. akcie −40 % YTD na 7. percentilu, beze změny proti 23. 11. [Fakt] | log 2026-12 · MS 14. 12. (The Land of Equity Yield; Global Credit) |
 | 18. 12. 2026 | MS (sales) / GS (Jaisson) | MS: Inditex předběhl LVMH v tržní kapitalizaci; relativní revize zisků EU luxusu na rekordním minimu, relativní P/E na 9–10letém minimu. GS: luxus mezi sektory, kde se vyhýbat firmám vystaveným čínské konkurenci, revize EPS sektoru od září −3 % | log 2026-12 · MS (sales) 18. 12. (Global Reflections), GS 18. 12. (Europe Weekly Kickstart) |
 | 17. 12. 2026 | Bernstein | **Outperform → Market Perform, cíl 480 → 390 EUR** | web (pomocný agent, 18. 12.) |
@@ -159,6 +160,7 @@ Kontext H1 2026: tržby 38,6 mld. EUR (+2 % org.), provozní zisk 8,7 mld. (mar�
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 24. 12. 2026 | Jefferies (22.–23. 12.): cíl 380 → 370 EUR (Hold), odhad F&LG Q4 **−7,5 %**. To je pod laťkou „Vyvrátí“ (F&LG Q4 ≤ −5 %), ale jde jen o odhad brokera, data přijdou 25. 1. JL Warren: LV v Číně Q4 −23 % [Odhad brokera]. Riziko 🔴 při FY 2026 roste, signál zatím beze změny (rozhodnou výsledky, ne odhady) [Názor]. Close 22. 12. 367,50, 23. 12. 372,30 EUR (od weekly +1,1 %) | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/louis-vuitton-weighs-a-cheaper-line-and-tmall-sales-as-brokers-trim-lvmh-targets/70696422), [BFM Bourse](https://www.tradingsat.com/hermes-intl-FR0000052292/actualites/hermes-intl-une-fin-d-annee-2026-torride-jefferies-table-sur-un-quatrieme-trimestre-ultra-terne-pour-le-luxe-et-voit-la-croissance-d-hermes-tomber-a-seulement-16-1176152.html) |
 | 19. 12. 2026 | Bernstein 17. 12. Outperform → **Market Perform, cíl 480 → 390 EUR**. Close 18. 12. **368,25 EUR (+1,46 %)**. Cíl 390 je pod naším váženým cílem 489 EUR. Signál 🟡 držet beze změny, ⚡ přikoupit ≤ ~330 EUR daleko [Názor] | [ideal-investisseur](https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-rebound-1-5-this-friday-as-kering-finishes-last-in-the-cac-40/32080.html), web (Bernstein přes pomocného agenta) |
 | 17. 12. 2026 | 16. 12. **−3,2 % na ~358,45 EUR**, nejníž za šest let (minimum 358,05), za týden −9 %, bez firemní zprávy; Kering −5,2 % [Fakt]. K hranici ⚡ ≤ ~330 EUR zbývá ~8 %. Signál 🟡 beze změny [Názor] | [Idéal Investisseur](https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-erase-six-years-of-trading-and-touch-eur358-05-intraday/31872.html) |
 | 16. 12. 2026 | 15. 12. **−2,5 % na ~371,10 EUR, nové roční minimum**, slabší než Kering i Hermès, bez firemní zprávy [Fakt]. Signál 🟡 beze změny, ⚡ až ≤ ~330 EUR | [Idéal Investisseur](https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-hit-a-12-month-low-and-fall-more-than-hermes-and-kering/31733.html) |

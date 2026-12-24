@@ -47,7 +47,7 @@ instruments:
           status: planned, data_hint: "Není v Quartru. Zdroje: DART (dart.fss.or.kr), KRX/KIND, korejský tisk, Gmail." }
 
   MU:   { name: Micron Technology, isin: US5951121038, exchange: NASDAQ, ccy: USD, quartr_id: 5199, tier: A, group: "Polovodiče", source: quartr_watchlist,
-          sector: "Polovodiče – paměti (DRAM/HBM/NAND)", themes: [ai-capex, semis-cycle] }
+          sector: "Polovodiče – paměti (DRAM/HBM/NAND)", themes: [ai-capex, semis-cycle], last_deep_dive: 2026-12-24 }
   VST:  { name: Vistra, isin: US92840M1027, exchange: NYSE, ccy: USD, quartr_id: 3840, tier: A, group: "Energie", source: quartr_watchlist,
           sector: "Energetika – výroba elektřiny, jádro", themes: [ai-capex, us-power-demand, natgas] }
   VTS:  { name: Vitesse Energy, isin: US92852X1037, exchange: NYSE, ccy: USD, quartr_id: 14225, tier: A, group: "Energie", source: quartr_watchlist,
