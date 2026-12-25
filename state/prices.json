@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23 (Tracker 24. 12. přes pomocného agenta, WebFetch s datem na stránce): close 23. 12. – US: SOFI 13,30, NU 13,24, INTR 4,04, COIN 98,23, IBKR 82,13, MU 771,03, VTS 12,70, PFE 26,45, IOVA 6,26, AQST 4,20, GUTS 0,6807, BABA 85,12 (vysoká), VST 147,90 (eoddata/TE, střední–vysoká), LIME 16,24 (Schwab, střední); Xetra: RHM 824,30 (vysoká), TKA 10,74, TKCC 28,98, TUI1 7,23 (střední–vysoká), TKMS 89,40 (aktiencheck, střední – předchozí close neověřen), SPYY 290,20 (SSGA, vysoká); CSG 8,44 EUR (Amsterdam, debelegger, střední–vysoká; Praha 207,40 Kč); MC 372,30; NOVO 273,95 DKK; SMSH 17,01 ILS (investing v agorotách, střední); TNEK 22 500 KRW (JobPost, vysoká); CSPX 791,07 = NAV 22. 12. (NAV 23. 12. nenalezen). Kurzy ČNB 23. 12. (cnb.cz): USD 22,915, EUR 24,470, DKK 3,273, ILS 6,931, KRW/100 1,712.",
+  "as_of": "2026-12-24 (Tracker 25. 12.): US close 24. 12. u SOFI, NU, INTR, COIN, IBKR, MU, PFE, IOVA, BABA, VST, LIME; SMSH TASE 24. 12. 16,90 ILS; ostatní (Xetra, Euronext, Kodaň, KOSDAQ, VTS, AQST, GUTS, CSPX, SPYY) beze změny = close 23. 12. (resp. NAV 22. 12.), detaily v notes.close_24_12 a předchozím as_of 23. 12.: RHM 824,30, TKA 10,74, TKCC 28,98, TUI1 7,23, TKMS 89,40, SPYY 290,20, CSG 8,44, MC 372,30, NOVO 273,95 DKK, TNEK 22 500 KRW, VTS 12,70, AQST 4,20, GUTS 0,6807, CSPX 791,07. Kurzy ČNB 23. 12. (24. 12. svátek): USD 22,915, EUR 24,470, DKK 3,273, ILS 6,931, KRW/100 1,712.",
   "fx_to_czk": {
     "USD": 22.915,
     "EUR": 24.47,
@@ -8,30 +8,30 @@
     "KRW": 0.01712
   },
   "prices": {
-    "BABA": 85.12,
-    "SOFI": 13.3,
-    "PFE": 26.45,
+    "BABA": 85.29,
+    "SOFI": 13.38,
+    "PFE": 26.71,
     "VTS": 12.7,
     "MC": 372.3,
     "TKA": 10.74,
     "RHM": 824.3,
-    "INTR": 4.04,
+    "INTR": 4.07,
     "TKMS": 89.4,
     "AQST": 4.2,
     "CSG": 8.44,
     "GUTS": 0.6807,
-    "LIME": 16.24,
-    "NU": 13.24,
+    "LIME": 16.1,
+    "NU": 13.41,
     "TKCC": 28.98,
     "SPYY": 290.2,
     "CSPX": 791.07,
-    "COIN": 98.23,
+    "COIN": 101.72,
     "TUI1": 7.23,
-    "IOVA": 6.26,
-    "MU": 771.03,
-    "VST": 147.9,
-    "SMSH": 17.01,
-    "IBKR": 82.13,
+    "IOVA": 6.25,
+    "MU": 760.19,
+    "VST": 148.74,
+    "SMSH": 16.9,
+    "IBKR": 82.87,
     "NOVO": 273.95,
     "TNEK": 22500
   },
@@ -69,6 +69,7 @@
     "close_18_12": "Tracker 19. 12.: indexy S&P 500 7 301,33 (+1,46 %), Nasdaq 24 888,18 (+1,92 %), Dow 49 574,63 (+1,23 %), STOXX 600 644,30 (+1,22 %), DAX 25 464,88 (+1,15 %), PX 2 563,68 (+0,23 %), US 10Y ~4,98 %, Brent intraday ~89,5–89,9 (settlement 17. 12. 89,66), BTC ~44,7–46,3 tis. CSG Amsterdam intraday low 7,63 EUR (−5,1 %). TKA L&S 9,894. CSPX NAV 17. 12. 777,89 USD (18. 12. nenalezen).",
     "close_18_12_overeni": "Tracker 20. 12.: doplněny close 18. 12. (NU, INTR, BABA, VTS, LIME, IOVA, AQST, GUTS, VST, IBKR, TKA, RHM, TUI1, CSG, SPYY, CSPX NAV) a opraveno PFE 25,86 → 25,79. Zdroje: financialcontent/chroniclejournal (Official Closing Price 18. 12. 2026), stocktitan (IOVA), ad-hoc-news (TKA, TUI1 Xetra-Schluss), aktiencheck (RHM KW51), patria.cz (CSG Amsterdam −3,26 %), wallstreet-online (SPYY), iShares (CSPX NAV). Fixing ČNB 18. 12. přes kurzy.cz (cnb.cz blokováno proxy). Denní změny 18. 12.: AQST +4,93 %, VST +3,22 %, VTS +2,87 %, INTR +2,25 %, IBKR +1,37 %, NU +0,95 %, BABA +0,07 %, LIME −0,81 %, GUTS −0,90 %, IOVA −1,92 %, RHM ~−1,4 %, CSG −3,26 % (Amsterdam) – nic nad 8 %.",
     "weekly_21_12": "Týdenní souhrn 21. 12.: použity close 18. 12. a kurzy ČNB 18. 12. ověřené Trackerem 20. 12. (dnešní závěry a fixing v době běhu ještě neexistují). Xetra close RHM 776,40 a TKA 9,91 nezávisle potvrzeny (ad-hoc-news 21. 12.), VST 139,86 (Finexus).",
-    "indexy_21_12": "S&P 500 7 349,16 (+0,66 %), Nasdaq 25 017,28 (+0,52 %), Dow 49 799,83 (+0,45 %), DAX 25 786,97 (+1,26 %), SOX −0,68 %, US 10Y 5,01 % (+3 bp), Brent 90,61, BTC cca 44 925 USD (zdroje: AP/WPTF, vistapglobal, ariva; Tracker 22. 12.)"
+    "indexy_21_12": "S&P 500 7 349,16 (+0,66 %), Nasdaq 25 017,28 (+0,52 %), Dow 49 799,83 (+0,45 %), DAX 25 786,97 (+1,26 %), SOX −0,68 %, US 10Y 5,01 % (+3 bp), Brent 90,61, BTC cca 44 925 USD (zdroje: AP/WPTF, vistapglobal, ariva; Tracker 22. 12.)",
+    "close_24_12": "Tracker 25. 12. (pomocný agent, web, stránky s datem 24. 12.): US zkrácená seance – SOFI 13,38 (JKN, vysoká), NU 13,41 (eoddata, střední), INTR 4,07 (eoddata), COIN 101,72 (+3,6 %, tokenpost, vysoká), IBKR 82,87 (eoddata), MU 760,19 (−1,4 %, cryptonomist, vysoká), PFE 26,71 (gurufocus, střední), IOVA 6,25 (marketchameleon, střední), BABA 85,29 (+0,2 %, investing + gurufocus, vysoká), VST 148,74 (marketchameleon, střední; close 23. 12. podle dvou webů 147,92), LIME 16,10 (financialcontent, nízká–střední); SMSH 1 690 ag. (investing, střední). Nedohledáno (ponecháno 23. 12.): VTS, AQST, GUTS (23. 12. −6,3 % z 0,7264), CSPX (NAV 22. 12.). Xetra, Euronext a Kodaň 24.–25. 12. zavřené (EU ceny = close 23. 12.). ČNB 24. 12. kurzy nevyhlašovala (svátek) → kurzy 23. 12. Indexy 24. 12.: S&P 500 7 430,93 (+0,71 %), Nasdaq 25 187,15 (+0,63 %), Dow 50 539,15 (+0,86 %), Hang Seng 22 697,41 (+0,46 %, půlden), US 10Y 5,03 %, zlato 3 646,70; BTC ~49,1 tis. USD 25. 12. 00:00 UTC (+4,6 % za 24 h, KuCoin)."
   }
 }
