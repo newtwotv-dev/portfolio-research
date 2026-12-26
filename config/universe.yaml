@@ -38,7 +38,7 @@ instruments:
           sector: "Ocel, průmysl, restrukturalizace/spin-offy", themes: [eu-industry, eu-energy, eu-defense],
           last_deep_dive: 2026-12-13 }
   TKCC: { name: tk accelis, isin: DE000TKCC1S8, exchange: XETRA, ccy: EUR, quartr_id: 25241, tier: A, group: "Průmysl", source: quartr_watchlist,
-          sector: "Spin-off z thyssenkrupp", themes: [eu-industry] }
+          sector: "Spin-off z thyssenkrupp", themes: [eu-industry], last_deep_dive: 2026-12-26 }
   SMSH: { name: Smart Shooter, isin: null, exchange: TASE, ccy: ILS, price_unit: ILA, quartr_id: null, tier: A, group: "Obrana", source: manual,
           sector: "Obrana – systémy řízení palby", themes: [israel, eu-defense, nato-spending],
           data_hint: "Není v Quartru. Zdroje: TASE/MAYA oznámení, web firmy, izraelský tisk (Globes, Calcalist), Gmail.", last_deep_dive: 2026-12-14 }
