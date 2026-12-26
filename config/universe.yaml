@@ -56,7 +56,7 @@ instruments:
   NOVO: { name: Novo Nordisk, isin: DK0062498333, exchange: Nasdaq Copenhagen, ccy: DKK, quartr_id: 3875, tier: A, group: "Farmacie & biotech", source: quartr_watchlist,
           sector: "Farmacie – obezita, diabetes (GLP-1)", themes: [glp1, us-drug-pricing], last_deep_dive: 2026-12-26 }
   PFE:  { name: Pfizer, isin: US7170811035, exchange: NYSE, ccy: USD, quartr_id: 4144, tier: A, group: "Farmacie & biotech", source: quartr_watchlist,
-          sector: "Farmacie – big pharma", themes: [us-drug-pricing, glp1, patent-cliff] }
+          sector: "Farmacie – big pharma", themes: [us-drug-pricing, glp1, patent-cliff], last_deep_dive: 2026-12-26 }
   IOVA: { name: Iovance Biotherapeutics, isin: US4622601007, exchange: NASDAQ, ccy: USD, quartr_id: 13633, tier: A, group: "Farmacie & biotech", source: quartr_watchlist,
           sector: "Biotech – buněčná terapie (TIL), komerční fáze", themes: [biotech-funding, fda], last_deep_dive: 2026-11-30 }
   AQST: { name: Aquestive Therapeutics, isin: US03843E1047, exchange: NASDAQ, ccy: USD, quartr_id: 12753, tier: A, group: "Farmacie & biotech", source: quartr_watchlist,
