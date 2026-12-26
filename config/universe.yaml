@@ -24,7 +24,7 @@ instruments:
   INTR: { name: Inter & Co, isin: KYG4R20B1074, exchange: NASDAQ, ccy: USD, quartr_id: 14505, tier: A, group: "Fintech", source: quartr_watchlist,
           sector: "Digitální banka Brazílie", themes: [latam, em-fx, fintech] }
   COIN: { name: Coinbase Global, isin: US19260Q1076, exchange: NASDAQ, ccy: USD, quartr_id: 4189, tier: A, group: "Fintech", source: quartr_watchlist,
-          sector: "Krypto burza", themes: [btc, crypto-regulation, fintech] }
+          sector: "Krypto burza", themes: [btc, crypto-regulation, fintech], last_deep_dive: 2026-12-26 }
   IBKR: { name: Interactive Brokers, isin: US45841N1072, exchange: NASDAQ, ccy: USD, quartr_id: null, tier: C, group: "Fintech", source: holding,
           sector: "Broker", themes: [us-rates] }
 
