@@ -113,6 +113,7 @@ Vistra je největší konkurenční výrobce elektřiny v US. Po převzetí Coge
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 24. 12. 2026 | Hawkeye Terminal | Projekt New Era Energy & Digital v Ector County (Texas): 180 MW, celková hodnota 5,2 mld. USD, 2. fáze +550 MW (1. fáze přes PPA s Luminantem, viz 23. 12.). PJM aukce 2029/30 16,3 GW pod požadavkem, celá RTO na stropu 337,83 USD/MW-den [Fakt] | log 2026-12 · Hawkeye 24. 12. |
 | 23. 12. 2026 | Hawkeye Terminal | New Era Energy & Digital podepsala 15letý pronájem pozemku s napájením pro „přední AI firmu“; 1. fázi podpoří až **207 MW firm power přes 20leté PPA s Luminantem** (dcera Vistry). Zvažovaný SMR X-energy 960 MW s Amazonem v Pensylvánii připomenut (v dossieru od 22. 12.) [Fakt] | log 2026-12 · Hawkeye 23. 12. |
 | 21. 12. 2026 | Hawkeye Terminal | VST +6,5 % (3. nejlepší v S&P) po PPA s Amazonem (Beaver Valley) a posunu SMR s X-energy. Fakticky nic nového nad alert 22. 12. [Fakt] | log 2026-12 · Hawkeye 21. 12. |
 | 21. 12. 2026 | MS (Arcaro, Monthly Meter Reading; jen tělo mailu, PDF čeká) | Bez formální změny (naposledy OW, PT 211). JV s Diamondback = silná exekuce, upside z přístupu k síti a dalších smluv. V IPP ale **CEG nejlepší blízký setup, upside VST a TLN až po vyjasnění politiky v pol. 2027**. Forwardy listopad: PJM 2027/28 +8–11 %, ERCOT-Houston −1 až −2 %. Dnes výsledky aukce PJM 2029/30 [Fakt/Názor autora] | log 2026-12 · MS 21. 12. (Monthly Meter Reading) |

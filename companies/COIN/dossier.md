@@ -105,6 +105,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 24. 12. 2026 | Hawkeye Terminal | COIN +3,5 % (5. nejlepší v S&P): pokrok v kvantové bezpečnosti úschovy BTC a zprávy, že OCC zvažuje mírnější pravidla pro stablecoiny. Jde k bodu „Co by ho zvrátilo“ (postkvantový plán), konkrétní plán zatím nezveřejněn [Fakt/Názor] | log 2026-12 · Hawkeye 24. 12. |
 | 23. 12. 2026 | Hawkeye Terminal | COIN +1,4 % na konektor pro obchodování „Meta Muse“; Treasury týž den finalizovalo pravidlo ke stablecoinům podle GENIUS Act (PYPL, GPN +1,8 %) [Fakt] | log 2026-12 · Hawkeye 23. 12. |
 | 21. 12. 2026 | Hawkeye Terminal | COIN +3,4 %: s Kakao Pay zkoumá stablecoin krytý wonem pro přeshraniční platby [Fakt] | log 2026-12 · Hawkeye 21. 12. |
 | 17. 12. 2026 | Hawkeye Terminal | **+7,3 %** (nejlepší ve finančním sektoru S&P). Hawkeye to spojuje se spuštěním pracovní skupiny pro kvantovou odolnost na Base (tracker uváděl tokenizované akcie a predikční trhy). Je to krok k bodu „důvěryhodný plán postkvantového zabezpečení“ z „Co by zvrátilo“, zatím ale jen pracovní skupina, ne plán [Fakt / Názor] | log 2026-12 · Hawkeye 17. 12. |

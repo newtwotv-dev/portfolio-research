@@ -54,7 +54,7 @@ instruments:
           sector: "Ropa a plyn – non-operated upstream (Bakken)", themes: [oil, natgas, us-rates], last_deep_dive: 2026-12-14 }
 
   NOVO: { name: Novo Nordisk, isin: DK0062498333, exchange: Nasdaq Copenhagen, ccy: DKK, quartr_id: 3875, tier: A, group: "Farmacie & biotech", source: quartr_watchlist,
-          sector: "Farmacie – obezita, diabetes (GLP-1)", themes: [glp1, us-drug-pricing] }
+          sector: "Farmacie – obezita, diabetes (GLP-1)", themes: [glp1, us-drug-pricing], last_deep_dive: 2026-12-26 }
   PFE:  { name: Pfizer, isin: US7170811035, exchange: NYSE, ccy: USD, quartr_id: 4144, tier: A, group: "Farmacie & biotech", source: quartr_watchlist,
           sector: "Farmacie – big pharma", themes: [us-drug-pricing, glp1, patent-cliff] }
   IOVA: { name: Iovance Biotherapeutics, isin: US4622601007, exchange: NASDAQ, ccy: USD, quartr_id: 13633, tier: A, group: "Farmacie & biotech", source: quartr_watchlist,
