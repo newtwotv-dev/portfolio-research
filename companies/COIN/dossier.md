@@ -122,6 +122,7 @@ Coinbase je největší regulovaná krypto burza v US a custodian (mj. pro vět�
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 26. 12. 2026 | Hawkeye Terminal (Recap 19.–25. 12.) | COIN za týden +8,6 % (2. nejlepší v S&P) při BTC +9,0 % na ~49,9 tis. USD. BTC zůstává pod realized price (~52 tis.) i spouštěčem 60 tis., signál beze změny [Fakt/Názor] | log 2026-12 · Hawkeye 26. 12. |
 | 24. 12. 2026 | Hawkeye Terminal | COIN +3,5 % (5. nejlepší v S&P): pokrok v kvantové bezpečnosti úschovy BTC a zprávy, že OCC zvažuje mírnější pravidla pro stablecoiny. Jde k bodu „Co by ho zvrátilo“ (postkvantový plán), konkrétní plán zatím nezveřejněn [Fakt/Názor] | log 2026-12 · Hawkeye 24. 12. |
 | 23. 12. 2026 | Hawkeye Terminal | COIN +1,4 % na konektor pro obchodování „Meta Muse“; Treasury týž den finalizovalo pravidlo ke stablecoinům podle GENIUS Act (PYPL, GPN +1,8 %) [Fakt] | log 2026-12 · Hawkeye 23. 12. |
 | 22. 12. 2026 | KBW (Glagola) | **Outperform → Market Perform, 221 → 104 USD**: tržby 2027 −5,1 % vs. konsenzus +21,6 %, „kryptografická nejistota“, postkvantové upgrady zaberou většinu 2027; −20 % aktivity = −37 % EBITDA 2027. Preferuje Bullish [Fakt] | web: [Crypto Briefing](https://cryptobriefing.com/kbw-downgrades-coinbase-cryptographic-uncertainty/), [Benzinga](https://www.benzinga.com/trading-ideas/movers/26/12/64412814/coinbase-stock-steadies-whats-happening) |
