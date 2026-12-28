@@ -62,7 +62,7 @@ instruments:
   AQST: { name: Aquestive Therapeutics, isin: US03843E1047, exchange: NASDAQ, ccy: USD, quartr_id: 12753, tier: A, group: "Farmacie & biotech", source: quartr_watchlist,
           sector: "Specialty pharma / biotech", themes: [biotech-funding, fda], last_deep_dive: 2026-11-18 }
   GUTS: { name: Fractyl Health, isin: US35168W2026, exchange: NASDAQ, ccy: USD, quartr_id: 16403, tier: A, group: "Farmacie & biotech", source: quartr_watchlist,
-          sector: "Biotech – metabolické nemoci", themes: [biotech-funding, fda, glp1] }
+          sector: "Biotech – metabolické nemoci", themes: [biotech-funding, fda, glp1], last_deep_dive: 2026-12-28 }
 
   BABA: { name: Alibaba Group, isin: US01609W1027, exchange: NYSE, ccy: USD, quartr_id: 3609, tier: A, group: "Čína", source: quartr_watchlist,
           sector: "Čínský internet, e-commerce, cloud/AI", themes: [china, ai-capex, us-china], last_deep_dive: 2026-12-01 }
