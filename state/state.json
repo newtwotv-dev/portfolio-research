@@ -308,11 +308,11 @@
     "last_alert": "briefs/alerts/2026-12-25.md (https://claude.ai/artifact/T9yHt1kNHgDW3HsyRCeNV8)"
   },
   "market_brief": {
-    "last_run": "2026-12-21T06:31:07Z",
-    "last_period_end": "2026-12-20",
-    "last_brief": "briefs/market/2026-12-21.md",
-    "last_doc": "https://claude.ai/artifact/3Y7SPctYJEhmaFLbLdZqkh",
-    "last_run_note": "Market Brief 21. 12. (období 14.–20. 12., trhy do close 18. 12. + ranní Asie 21. 12.). Research Inbox už dnes proběhl (nespouštěn znovu). Watchlist beze změny (20 firem). 6 témat: centrální banky (leden ~83 %, BoE překvapivě držela), AI a paměti (SOX +11 %, Oracle FCF, MU), Čína (Sněmovna 21. 12.), ropa (Brent 90), dolar a koruna (GS USD/CZK 21,0 = asi −5 % Tomáš), Evropa (obrana, luxus). Předchozí očekávání: 7 ✅, 1 ❌ (BoE), 1 ⏳ (S&P pásmo). Nová očekávání do 31. 12.: jádro PCE 0,2 %, Sněmovna schválí, S&P 7 000–7 550, 10Y 4,80–5,10, EUR/USD 1,05–1,09, Brent 82–98, BTC < 55 tis. Tomáš −0,7 % (140 257 → 139 223), Michal +2,1 % (15 977 → 16 320). Žádný nový signál z makra, dossiery beze změny. Nedohledáno: týdenní výkon sektorů STOXX 600, úroveň TA-35 (jen měsíční maximum). STOXX 600 Hawkeye Recap = čtvrteční close. K ověření příště: výsledek hlasování Sněmovny."
+    "last_run": "2026-12-28T06:28:58Z",
+    "last_period_end": "2026-12-27",
+    "last_brief": "briefs/market/2026-12-28.md",
+    "last_doc": "https://claude.ai/artifact/AftDC496jYTpQYBsNgafZB",
+    "last_run_note": "Market Brief 28. 12. (období 21.–27. 12., US do close 24. 12., Xetra 23. 12., ranní Asie 28. 12.). Research Inbox už dnes proběhl (nespouštěn znovu). Watchlist beze změny (20 firem). 5 témat: čipy a Čína (zákon platí 1. 1. bez podpisu, příměří do 10. 7. 2027, Asie 28. 12. dolů), inflace a Fed (jádro PCE 3,4 % r/r, 10Y 5,02 %, zápis FOMC 30. 12.), AI a elektřina (VST–Amazon, PJM strop; čipy −4,7 %, utility +1,7 %), Evropa (STOXX 600 +2,3 %, DAX +3,3 %, obrana nejlepší týden za 6 měsíců), ropa (Brent 90,8). Předchozí očekávání: 2 ✅, 5 ⏳, 1 ❌ (S&P do 24. 12. ≤ 7 400, close 7 431). Nová očekávání do 3. 1.: zákon bez veta, Čína jen slovně, NBS PMI < 50, S&P 7 250–7 550, 10Y 4,90–5,15, EUR/USD 1,05–1,09, Brent 82–98, BTC 42–58 tis. Tomáš +3,2 % (139 223 → 143 638), Michal +1,8 % (16 320 → 16 621), ceny z prices.json (Tracker 28. 12.), beze změny prices.json. Nově: exploit Coinbase 25. 12. (~80–86 mil. USD firemních, klienti nedotčeni) – Tracker ho nezachytil, doplněn do dossieru COIN, signál beze změny. Žádný nový signál z makra; připomenuto, že rally přibližuje spouštěče redukce TKA (10,8–11 EUR, teď 10,74), CSG a RHM u Michala. Nedohledáno: týdenní výkon sektorů STOXX 600 v číslech, úroveň TA-35 (jen 25. 12. +0,9 %). K ověření příště: reakce Číny po 1. 1., zápis FOMC, COIN po exploitu."
   },
   "weekly": {
     "last_run": "2026-12-21T06:55:25Z",
