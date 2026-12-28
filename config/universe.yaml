@@ -44,7 +44,7 @@ instruments:
           data_hint: "Není v Quartru. Zdroje: TASE/MAYA oznámení, web firmy, izraelský tisk (Globes, Calcalist), Gmail.", last_deep_dive: 2026-12-14 }
   TNEK: { name: TNE Korea, isin: null, exchange: KOSDAQ, local_code: "0053F0", ccy: KRW, quartr_id: null, tier: B, group: "Energie", source: manual,
           sector: "Energetické vybavení – vysokootáčkové turbostroje (blowery/kompresory) pro SOFC a vodík; KOSDAQ od 29. 10. 2026", themes: [korea, ai-capex, us-power-demand],
-          status: planned, data_hint: "Není v Quartru. Zdroje: DART (dart.fss.or.kr), KRX/KIND, korejský tisk, Gmail." }
+          status: planned, data_hint: "Není v Quartru. Zdroje: DART (dart.fss.or.kr), KRX/KIND, korejský tisk, Gmail.", last_deep_dive: 2026-12-28 }
 
   MU:   { name: Micron Technology, isin: US5951121038, exchange: NASDAQ, ccy: USD, quartr_id: 5199, tier: A, group: "Polovodiče", source: quartr_watchlist,
           sector: "Polovodiče – paměti (DRAM/HBM/NAND)", themes: [ai-capex, semis-cycle], last_deep_dive: 2026-12-24 }

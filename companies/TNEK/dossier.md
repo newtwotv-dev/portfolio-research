@@ -1,16 +1,17 @@
 # TNE Korea (TNEK, 티앤이코리아) – dossier
 
 _Poslední aktualizace: 28. 12. 2026 · Tier: B (plánovaný nákup) · Skupina: Energie (návrh, viz níže) · Quartr: mimo Quartr (search_companies 18. 11. 2026 firmu nenašel) · IR: [IRGO – IR stránka 0053F0](https://m.irgo.co.kr/IR-COMP/0053F0/)_
-_Poslední deep dive: zatím ne_
+_Poslední deep dive: v1, 28. 12. 2026 (`deep-dive-v1.md`, [Claude Doc](https://claude.ai/artifact/JFsNsSDC4A3APbABdUgrQz))_
 
 ## Signál
 
-**Aktuální:** 🟡 **Sledovat** (do deep dive): čerstvé IPO (29. 10. 2026) s extrémní volatilitou. Růstový příběh (blowery pro SOFC on-site napájení AI datacenter) stojí na plánu managementu a na jednom americkém zákazníkovi. Před nákupem je potřeba deep dive a počkat na první uvolnění lock-upů. [Názor] · _od 18. 11. 2026_
-**Co by ho zvrátilo:** 🟢 potvrzení objednávek od zákazníka B (SOFC) v objemu plánu 2026–27 (30,9 → 73,3 mld. KRW, viz KPI) a hladké vstřebání lock-upů. 🔴 výrazné nesplnění plánu tržeb 2026 (55,2 mld. KRW), odklad rampy u B nebo prodeje VC fondů tlačící cenu pod IPO cenu 15 300 KRW.
+**Aktuální:** 🟡 **Sledovat, teď nekupovat** (deep dive v1). Po rally z ~11 600 na 22 150 KRW cena už počítá s náběhem zákazníka B. Plán 2026 (55,2 mld. KRW) firma nesplní (9M 32,0 mld., brokeři implikují ~45–47 mld.), celá valuace stojí na roce 2027 a jednom zákazníkovi. Scénáře 9 023 / 23 853 / 47 967 KRW (35/45/20), vážený 23 485 KRW = ~3 % p. a. proti požadovaným 18–22 %. ⚡ Ke zvážení koupit až pod ~16 000 KRW (Buy hranice ~15 700), max. 1–1,5 % portfolia, po částech. Michalovi nevhodné. [Názor/Odhad, `deep-dive-v1.md`, `valuation-v1.py`] · _od 28. 12. 2026_
+**Co by ho zvrátilo:** 🟢 FY 2026 nad 50 mld. KRW a plán 2027 kolem 100 mld., veřejně potvrzená objednávka B na novou sadu, druhý velký zákazník, nebo cena pod 16 000 KRW při nezměněném fundamentu. 🔴 druhý dodavatel u B nebo odklad nové sady za 2027, FY 2026 pod 40 mld. nebo ztráta ve Q4, plán 2027 pod ~70 mld.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
 | 18. 11. 2026 | 🟡 Sledovat | Onboarding. Čerstvé IPO, plán růstu závislý na jednom zákazníkovi, overhang z lock-upů. [Názor] | tento dossier |
+| 28. 12. 2026 | 🟡 Sledovat, nekupovat (⚡ koupit pod ~16 000 KRW) | Deep dive v1: vážený cíl 23 485 KRW (~3 % p. a.) pod laťkou 18–22 %, plán 2026 nesplnitelný, koncentrace na B, lock-upy 29. 12. a 29. 1. [Názor] | `deep-dive-v1.md` |
 
 ## Pozice
 
@@ -46,13 +47,15 @@ TNE Korea navrhuje a vyrábí malé vysokootáčkové turbostroje (oil-free vzdu
 
 **Pracovní teze / variant perception:** Na TNEK se dá dívat jako na korejskou „picks & shovels“ sázku na on-site napájení AI datacenter přes SOFC: pokud zákazník B splní rampu, tržby podle plánu firmy vzrostou z 23,5 mld. (2025) na 96,6 mld. KRW (2027) při 20% provozní marži. Při dnešní ceně by to znamenalo ~11× P/E 2027E. Trh tomu nevěří, akcie spadla z ~21 tis. na ~15 tis. KRW, téměř na úroveň IPO ceny. Klíčová otázka pro deep dive je, kolik z plánu 2027 je kontrahované. Hlavní technická překážka je overhang z lock-upů do konce ledna 2027. [Názor]
 
-**Scénáře** (z posledního deep dive): zatím žádné
+**Scénáře** (z posledního deep dive):
 
 | Scénář | Pravděpodobnost | Cílová cena | Klíčový předpoklad |
 |---|---|---|---|
-| Bear | | | |
-| Base | | | |
-| Bull | | | |
+| Bear | 35 % | 9 023 KRW | rampa B odložena, tržby 2027/28 50/55 mld., marže 6 %, P/S 1,5× |
+| Base | 45 % | 23 853 KRW | B najede o rok pomaleji než brokeři, tržby 85/105 mld., marže 15 %, P/E 18× |
+| Bull | 20 % | 47 967 KRW | 2027 = Shinhan/KIS (~110 mld.), 2028 150 mld., marže 18 %, P/E 22× |
+
+Cíl k 12/2028 = násobek × zisk 2028 + čistá hotovost (odhad ~25 mld. KRW, neověřeno v DART). Vážený 23 485 KRW (+6 % za 2 roky, ~3 % p. a.). Laťka 18/20/22 % pod 16 900/16 300/15 800 KRW. [Odhad, `valuation-v1.py`]
 
 **Potvrdí:** FY2026 tržby blízko 55 mld. KRW s kladným provozním ziskem, nové objednávky od B nebo dalšího SOFC/vodíkového zákazníka, spuštění druhé linky · **Vyvrátí:** nesplnění plánu 2026, odklad projektů B, ztráta zákazníka, trvalé prodeje VC pod IPO cenou
 
@@ -118,6 +121,7 @@ _Rozpor [Fakt]: **KRW: GS 1 280 vs. SG 1 410.** Silnější KRW by zvedl hodnotu
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 28. 12. 2026 | **Deep dive v1.** Signál 🟡 Sledovat, nekupovat; ⚡ koupit ke zvážení pod ~16 000 KRW, max. 1–1,5 %. Scénáře 9 023 / 23 853 / 47 967 KRW, vážený 23 485 KRW (~3 % p. a.). Hlavní zjištění: Q4 by pro splnění plánu 2026 musel přinést 23,2 mld. KRW (víc než celé H1), 9M 2026 tržby ~32,0 mld. (+105,7 %), provozní zisk ~4,6 mld. [Fakt/Odhad] | `deep-dive-v1.md`, [Job-post](https://www.job-post.co.kr/news/articleView.html?idxno=247534) |
 | 28. 12. 2026 | Close 24. 12. **22 150 KRW (−1,56 %)**, objem 0,17 mil. ks [Fakt]. Zítra 29. 12. končí 2M lock-up (free float → ~60 %). Nic nového od firmy. Signál 🟡 beze změny, nejdřív deep dive a vstřebání lock-upů [Názor] | [Asiae (kotace 24. 12. 15:30)](https://view.asiae.co.kr/article/2026122117000501658) |
 | 24. 12. 2026 | Close 22. 12. 25 550 KRW (−0,8 %), **23. 12. 22 500 KRW (−11,9 %)**, vnitrodenně 22 450–25 850, objem 0,33 mil. ks (7,9 mld. KRW). KRX 18. 12. zrušila varování pro investory s tím, že ho může obnovit. Konkrétní důvod pádu zpráva neuvádí, 29. 12. končí lock-up 2M [Fakt]. Typické vybírání zisků před uvolněním akcií [Odhad]. Na vstup dál nevhodné, nejdřív deep dive a vstřebání lock-upů [Názor]. Signál 🟡 beze změny | [JobPost](https://www.job-post.co.kr/news/articleView.html?idxno=247534) |
 | 22. 12. 2026 | Shinhan Investment (Choi Min-gi, 22. 12., bez ratingu a cíle): 2027E tržby 109,4 mld. KRW (+143 %), provozní zisk 17,6 mld. (+217 %); kapacita 50 → 171 mld. KRW tržeb; od 1H27 dodává zákazníkovi B (SOFC) sadu recirkulační blower + 2 invertory, tržby na modul ~2,8× [Odhad analytika]. Upozorňuje na převis z lock-upů koncem prosince a ledna. Close 21. 12. **25 750 KRW**, 22. 12. v 10:00 26 600 (+3,3 %). Signál 🟡 beze změny | [Asiae](https://view.asiae.co.kr/article/2026122117000501658) |

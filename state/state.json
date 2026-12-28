@@ -303,7 +303,7 @@
       "TKCC",
       "TUI1"
     ],
-    "deep_dive": "SOFI v1, TKA v1, AQST v1 (18. 11.), CSG v1 (20. 11.), LIME v1 (24. 11., https://claude.ai/artifact/AZNH3RisbnWTyrLQcEawUq) na povel; NU v1 (26. 11., z fronty, https://claude.ai/artifact/4bd5LE66A6hFaCHC3eRcwU); RHM v1 (29. 11., z fronty, https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx); IOVA v1 (30. 11., z fronty, https://claude.ai/artifact/5Q8Q3PcGBwqier5ZAv2JWP); BABA v1 (1. 12., z fronty, https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe); MC v1 (6. 12., z fronty, https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs); TKA v2 (13. 12., refresh z fronty, https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS); NU v2 (14. 12., refresh z fronty, https://claude.ai/artifact/NCSP1HjaqmaadXjsG72YND); TKMS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm); SMSH v1 (14. 12., na povel z chatu, https://claude.ai/artifact/8i4tQQ21eNmbM2YoirSpTu); VTS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/9BuFddieGTfVpvEYRcSDBw); CSG v2 (20. 12., refresh z refresh_queue po 2. revizi FY2026, https://claude.ai/artifact/3GZNFXSouDj3enUNyDPFia); MU v1 (24. 12., z fronty, https://claude.ai/artifact/YFXxA1xL4EuP4iUhYcPqf7); NOVO v1 (26. 12., z fronty, pomocný agent, https://claude.ai/artifact/1PjU3yHKWzcMz6VwZD4kvA); VST v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/4SjeXa29grwmPQKcvX1pEu); COIN v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/HFsEPuHhNTrXitf3K2gate); PFE v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/BgUnS9EGBTXU3ucENT5NaG); TKCC v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/AgrWnj1rLuCx2GjgGBKNDV); INTR v1 (27. 12., z fronty, pomocný agent, https://claude.ai/artifact/RnFpay1ND1HRvYF5fPrtC4); GUTS v1 (28. 12., z fronty, pomocný agent, https://claude.ai/artifact/7ifUqU9s3LxYjQULYMPrvN, import z docx); TUI1 v1 (28. 12., na povel z chatu, https://claude.ai/artifact/Ad35QSr5Evy4mcGp8qKHvH)",
+    "deep_dive": "SOFI v1, TKA v1, AQST v1 (18. 11.), CSG v1 (20. 11.), LIME v1 (24. 11., https://claude.ai/artifact/AZNH3RisbnWTyrLQcEawUq) na povel; NU v1 (26. 11., z fronty, https://claude.ai/artifact/4bd5LE66A6hFaCHC3eRcwU); RHM v1 (29. 11., z fronty, https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx); IOVA v1 (30. 11., z fronty, https://claude.ai/artifact/5Q8Q3PcGBwqier5ZAv2JWP); BABA v1 (1. 12., z fronty, https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe); MC v1 (6. 12., z fronty, https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs); TKA v2 (13. 12., refresh z fronty, https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS); NU v2 (14. 12., refresh z fronty, https://claude.ai/artifact/NCSP1HjaqmaadXjsG72YND); TKMS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm); SMSH v1 (14. 12., na povel z chatu, https://claude.ai/artifact/8i4tQQ21eNmbM2YoirSpTu); VTS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/9BuFddieGTfVpvEYRcSDBw); CSG v2 (20. 12., refresh z refresh_queue po 2. revizi FY2026, https://claude.ai/artifact/3GZNFXSouDj3enUNyDPFia); MU v1 (24. 12., z fronty, https://claude.ai/artifact/YFXxA1xL4EuP4iUhYcPqf7); NOVO v1 (26. 12., z fronty, pomocný agent, https://claude.ai/artifact/1PjU3yHKWzcMz6VwZD4kvA); VST v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/4SjeXa29grwmPQKcvX1pEu); COIN v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/HFsEPuHhNTrXitf3K2gate); PFE v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/BgUnS9EGBTXU3ucENT5NaG); TKCC v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/AgrWnj1rLuCx2GjgGBKNDV); INTR v1 (27. 12., z fronty, pomocný agent, https://claude.ai/artifact/RnFpay1ND1HRvYF5fPrtC4); GUTS v1 (28. 12., z fronty, pomocný agent, https://claude.ai/artifact/7ifUqU9s3LxYjQULYMPrvN, import z docx); TUI1 v1 (28. 12., na povel z chatu, https://claude.ai/artifact/Ad35QSr5Evy4mcGp8qKHvH); TNEK v1 (28. 12., na povel z chatu, https://claude.ai/artifact/JFsNsSDC4A3APbABdUgrQz)",
     "last_run_note": "28. 12. (pondělí, tier A + B; US/EU od close 24. 12. neobchodovaly): watchlist beze změny (20 firem). Quartr: žádné nové dokumenty od 24. 12. (ani TUI1), kalendář sedí (MU AGM 14. 1., MC 25. 1., SOFI 29. 1.). Bez alertu: Trump 27. 12. (Truth Social) zákon o exportu čipů nepodepíše, ale nechá ho projít – zákonem se stane po lhůtě 1. 1. 2027, kapesní veto nehrozí (Kongres do 3. 1.); = očekávaný výsledek z alertu 25. 12., jen bez podpisu, Čína zatím jen hrozí (BABA, MU dossier, themes, calendar). TNEK (tier B) close 24. 12. 22 150 KRW, lock-up 2M zítra 29. 12. TKMS Kanada, SMSH, biotech (IOVA, AQST, GUTS): nic nového. Big movers nehledány (bez obchodování). Deep dive GUTS v1 (pomocný agent, zkontrolováno, valuation-v1.py spuštěn): signál 🟡 → ⚡ Ke zvážení vystoupit (nízká priorita, pozice 0,04 %), variant perception nenalezena; scénáře 0,09/0,66/1,71 USD (51/29/20), vážený −8 % p. a. vs. 30–40 %, hranice Buy 0,39 USD; rozhodne pre-money první emise (hotovost pod covenantem ~únor–březen 2027). Samostatný alert nevytvořen – ⚡ je v deep dive Docu a v notifikaci (jako u COIN/INTR). Refresh 4. 3. 2027. Další ve frontě TUI1. K ověření příště: TNEK po lock-upu 29. 12., TKMS Kanada do 31. 12., čínská odveta a účinnost zákona 1. 1.",
     "last_alert": "briefs/alerts/2026-12-25.md (https://claude.ai/artifact/T9yHt1kNHgDW3HsyRCeNV8)"
   },
@@ -453,9 +453,7 @@
     ]
   },
   "onboarding_queue": [],
-  "deep_dive_queue": [
-    "TNEK"
-  ],
+  "deep_dive_queue": [],
   "pending_mentions": [
     {
       "ticker": "AQST",
@@ -593,6 +591,12 @@
     {
       "ticker": "AQST",
       "reason": "PDUFA Anaphylm (binární rozhodnutí FDA)",
+      "trigger_date": "2027-03-16",
+      "since": "deep-dive-v1"
+    },
+    {
+      "ticker": "TNEK",
+      "reason": "výsledky FY 2026 (DART, ~březen 2027; tržby vs. plán 55,2 mld. KRW, plán 2027); dřív při zprávě o zákazníkovi B (druhý dodavatel, odklad nebo potvrzená objednávka nové sady), po 3M lock-upu 29. 1. 2027 nebo při ceně pod 16 000 KRW (⚡ zóna nákupu)",
       "trigger_date": "2027-03-16",
       "since": "deep-dive-v1"
     },
