@@ -1,6 +1,6 @@
 # TKMS (ThyssenKrupp Marine Systems) (TKMS) – dossier
 
-_Poslední aktualizace: 19. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [TKMS (id 21594)](https://web.quartr.com/m/companies/21594) · IR: [tkms.com/investor-relations](https://www.tkms.com/en/investor-relations)_
+_Poslední aktualizace: 28. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: [TKMS (id 21594)](https://web.quartr.com/m/companies/21594) · IR: [tkms.com/investor-relations](https://www.tkms.com/en/investor-relations)_
 _Poslední deep dive: [v1 – 14. 12. 2026](deep-dive-v1.md) · [Claude Doc](https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm)_
 
 ## Signál
@@ -70,7 +70,7 @@ Cíl k 12/2028 = EV/EBIT × adj. EBIT FY 28/29 + čistá finanční pozice + div
 | Tržby a adj. EBIT marže | **FY 25/26: 2,697 mld. EUR (+24 %), marže 6,5 % (4Q 8,2 %)**. Guidance 26/27: +2–5 %, >7 %. Dřív 9M: 1,89 mld. EUR (+19 %), marže 5,8 % | 9M 24/25 marže 6,1 %. Guidance dřív růst 2–5 % | tržby ↑, marže → [Fakt] | [Quartr Q3](https://web.quartr.com/m/sources/s361115213965580382885) |
 | Marže podle segmentů | FY 25/26: Submarines 5,1 % (4Q 6,1 %), Surface 7,5 %, Atlas 10,0 % (4Q 11,2 %); 9M: 4,6 / 7,4 / 9,6 % | – | ↑ u ponorek (doznívají staré zakázky) [Fakt] | [Quartr Q3](https://web.quartr.com/m/sources/s343965494071134742232) |
 | FCF a čistá finanční aktiva | **FY 25/26 FCF +304 mil. EUR** (9M −204 mil., 4Q tedy ~+508 mil.), čistá finanční pozice 1,347 mld. EUR vč. penzí (9/2026) | FY 24/25 FCF +943 mil. EUR | ↓ (timing milníků) [Fakt] | [Quartr Q3](https://web.quartr.com/m/sources/s319148607011257069540), [Quartr FY 24/25](https://web.quartr.com/m/documents/2487415) |
-| Pipeline velkých tendrů | Kanada (až 12 ponorek, preferovaný dodavatel, podpis do konce 2026), Indie P75(I) (6 ponorek s MDL, čeká na vládu), F127 (německé fregaty), Belgie | – | ⏳ [Fakt] | [Quartr Q3](https://web.quartr.com/m/sources/s253149721886117355060), briefs/alerts/2026-11-18.md |
+| Pipeline velkých tendrů | Kanada (až 12 ponorek, preferovaný dodavatel, podpis podle CEO a kanadského ministra v 1Q27), Indie P75(I) (6 ponorek s MDL, čeká na vládu), F127 (německé fregaty), Belgie | – | ⏳ [Fakt] | [Quartr Q3](https://web.quartr.com/m/sources/s253149721886117355060), briefs/alerts/2026-11-18.md |
 
 ## Poslední výsledky
 
@@ -92,7 +92,7 @@ Cíl k 12/2028 = EV/EBIT × adj. EBIT FY 28/29 + čistá finanční pozice + div
 | Datum | Událost | Proč na tom záleží |
 |---|---|---|
 | 7. 12. 2026 | [Výsledky Q4 a FY 25/26](https://web.quartr.com/m/events/401365) – **proběhlo** (call 11:00 UTC) | Guidance splněna, výhled 26/27 marže >7 %, tržby +2–5 % |
-| do konce 2026 | Podpis kontraktu Kanada (až 12 ponorek) | Největší možná zakázka v historii firmy. Zatím jen status preferovaného dodavatele |
+| 1Q 2027 (posunuto z konce 2026) | Podpis kontraktu Kanada (až 12 ponorek) | Největší možná zakázka v historii firmy. Zatím jen status preferovaného dodavatele |
 | bez data | Indie P75(I): 6 ponorek s MDL (indický partner 51 %). Interní schválení hotovo 17. 11., čeká na vládní výbor a podpis | Další velký kus backlogu |
 | bez data | F127 (německé protiponorkové fregaty), schválení Bundestagem | Bernstein (13. 11.) věří v zakázku, ale připouští odklad nebo menší rozsah |
 | 9.–10. 6. 2027 | CMD Hamburk | Nové střednědobé cíle |
@@ -129,6 +129,7 @@ Cíl k 12/2028 = EV/EBIT × adj. EBIT FY 28/29 + čistá finanční pozice + div
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 28. 12. 2026 | **Kanada až v 1Q27:** kanadský ministr pro nákupy Stephen Fuhr 21. 12. řekl, že jednání s TKMS jsou velmi pokročilá a patří k jeho prioritám na začátek 2027; CEO Burkhard už 7. 12. (Dow Jones) čekal podpis v 1Q27 a Hanwhu označil za velmi nepravděpodobnou [Fakt]. Termín „do konce 2026“ v Katalyzátorech a kalendáři neplatí, posunuto na 1Q27. Tezi to nemění, cena s Kanadou počítá [Názor]. Close 23. 12. 89,40 EUR (Xetra), od weekly +6,2 %. Signál 🟡 beze změny (týdenní souhrn 28. 12.) | [boerse-express 25. 12.](https://www.boerse-express.com/news/articles/tkms-aktie-kanada-gespraeche-sind-weit-gediehen-974466), [finanzen.at 7. 12.](https://www.finanzen.at/nachrichten/aktien/tkms-ceo-rechnet-2027-fest-mit-zuschlag-fuer-u-boot-grossauftrag-aus-kanada-1036828152) |
 | 19. 12. 2026 | Close 18. 12. **84,10 EUR (+7,54 %)**, odraz po downgradu Citi; MPCM Hold → **Buy, cíl 82 → 108 EUR**. Hranice ⚡ přikoupit (~77 EUR) se vzdálila. Pod 8 % → bez alertu. Signál 🟡 držet beze změny | [aktiencheck](https://aktiencheck.de/artikel/mdax-analyse-des-tages-2026-12-18), [ariva/dpa-AFX](https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820) |
 | 17. 12. 2026 | **Citi (Armitage) Buy → Neutral, cíl 100 EUR beze změny** kvůli ocenění; akcie 16. 12. **−6,7 % na 79,20 EUR**, od weekly −7,9 % [Fakt]. Vážený cíl 98,1 EUR dává z téhle ceny ~11,3 % p. a., tedy spodní hranu laťky 11–13 % [Odhad]. ⚡ přikoupit až pod ~77 EUR zůstává, navíc efektivní expozice přes TKA a celá obrana (26 %) jsou nad rámcem → 🟡 držet, nepřikupovat beze změny [Názor] | [aktiencheck](https://aktiencheck.de/artikel/warum-faellt-tkms-aktie-heute-16-dezember-2026), [Investing.com](https://ca.investing.com/news/analyst-ratings/tkms-stock-drops-as-citi-downgrades-on-valuation-concerns-5015997), briefs/alerts/2026-12-17.md |
 | 14. 12. 2026 | **Deep dive v1** (na povel z chatu): signál 🟡 držet, nepřikupovat; scénáře 56,6/99,2/137,2 EUR (25/50/25), vážený 98,1 EUR ~6,8 % p. a. vs. 11–13 %; efektivní expozice přes TKA ~9,4 %; do refresh_queue k 11. 2. 2027 | [deep-dive-v1.md](deep-dive-v1.md), [Claude Doc](https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm) |
