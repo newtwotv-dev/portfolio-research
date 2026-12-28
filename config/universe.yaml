@@ -71,7 +71,7 @@ instruments:
   LIME: { name: Neutron Holdings (Lime), isin: US64125S1042, exchange: NASDAQ, ccy: USD, quartr_id: 22606, tier: A, group: "Spotřeba & cestování", source: quartr_watchlist,
           sector: "Mikromobilita (sdílené koloběžky/kola)", themes: [us-consumer, eu-consumer], last_deep_dive: 2026-11-24 }
   TUI1: { name: TUI AG, isin: DE000TUAG505, exchange: XETRA, ccy: EUR, quartr_id: 4071, tier: A, group: "Spotřeba & cestování", source: holding,
-          sector: "Cestovní ruch", themes: [eu-consumer, oil] }
+          sector: "Cestovní ruch", themes: [eu-consumer, oil], last_deep_dive: 2026-12-28 }
 
   SPYY: { name: SPDR MSCI ACWI UCITS ETF, isin: IE00B44Z5B48, exchange: XETRA, ccy: EUR, quartr_id: null, tier: C, group: "ETF", source: holding,
           sector: "ETF – globální akcie", themes: [] }

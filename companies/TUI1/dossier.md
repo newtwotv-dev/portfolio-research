@@ -1,15 +1,16 @@
 # TUI AG (TUI1) – dossier
 
-_Poslední aktualizace: 19. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
-_Poslední deep dive: zatím ne_
+_Poslední aktualizace: 28. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
+_Poslední deep dive: [v1 – 28. 12. 2026](deep-dive-v1.md) · [Claude Doc](https://claude.ai/artifact/Ad35QSr5Evy4mcGp8qKHvH)_
 
 ## Signál
 
-**Aktuální:** 🟢 **Teze posílena (držet, nepřikupovat):** FY 2026 skončil na horním konci zúžené guidance (upr. EBIT **1 279 mil. EUR** vs. 1,2–1,3 mld.; jednorázovky ~70 mil.) a výhled **FY 2027 1,3–1,5 mld. EUR** vrací EBIT k rekordu FY 25. Dividenda 0,18 EUR (+80 %), úspory nákladů 300 mil. EUR do FY 29. Holiday Experiences rostou (lodě rekord 521 mil.), Global Distribution & Airline jen 40 mil. EBIT a zima 26/27 −6 % v rezervacích. Čistý dluh 1,57 mld. (z 1,31), páka 0,7×, s Boeingy dočasně až 1,0×. Akcie 9. 12. +9,3 % na 7,44 EUR, P/E ~6,3× upr. EPS FY 26 [Odhad]. Přikupovat bez deep dive nenavrhuji, hlavní riziko je palivo v létě 2027 (zajištěno 51 %). [Fakt/Názor] [Quartr FY 2026](https://web.quartr.com/m/events/691155)
-**Co by ho zvrátilo:** 🟡/🔴: Q1 (9. 2. 2027) nebo Q2 (12. 5.) s EBIT FY 27 mířícím pod 1,3 mld., propad letních rezervací 2027, Brent nebo letecké palivo trvale nad předpoklady (MS 8. 12.: Brent 95 USD v 1Q27), páka nad 1,0×, nová eskalace na Blízkém východě. ⚡ přikoupit jen po deep dive a s rezervacemi na léto 2027 s rostoucími cenami.
+**Aktuální:** 🟢 **Teze posílena: držet (Michal), nepřikupovat** (deep dive v1). Holiday Experiences (hotely, lodě, Musement) dělají 1 311 mil. EUR upr. EBIT, víc než celá skupina (1 279), ale trh oceňuje celek na ~6× zisku jako cestovku. Scénáře 5,13 / 9,93 / 13,79 EUR (30/45/25), vážený 9,46 EUR vč. dividend = ~14,4 % p. a. proti požadovaným 12–14 %. Laťka 12/13/14 % pod 7,54/7,41/7,28 EUR, Buy pod ~6,30 EUR. Slabina: upr. FCF FY 26 jen 132 mil. (FCF yield ~3,6 %), palivo léto 2027 zajištěno z 51 %. Michal 3,4 % v rámci 2–4 %, redukovat ke zvážení nad ~10 EUR. Tomáš: nová pozice ke zvážení až pod ~6,3 EUR. [Názor/Odhad, `deep-dive-v1.md`, `valuation-v1.py`] · _od 28. 12. 2026_
+**Co by ho zvrátilo:** 🟡/🔴 snížení guidance FY 27 na Q1 (9. 2.) nebo Q2 (12. 5.), letní rezervace 2027 bez růstu cen, upr. FCF FY 27 pod ~200 mil. a páka ≥ 1,0×, Brent nad ~95 USD, eskalace na Blízkém východě, prodej balíku Mordashova. 🟢 dál: EBIT FY 27 ≥ 1,4 mld., FCF ≥ 450 mil., návrat GD&A k ~200 mil.
 
 | Datum | Signál | Důvod | Zdroj |
 |---|---|---|---|
+| 28. 12. 2026 | 🟢 Teze posílena: držet (deep dive v1) | Vážený výnos ~14,4 % p. a. vs. 12–14 %; Holiday Experiences > celá skupina; slabý FCF a palivo jako hlavní rizika | [deep-dive-v1.md](deep-dive-v1.md) |
 | 21. 11. 2026 | 🟡 Sledovat | Onboarding. Nízká valuace a konsenzus Buy proti slabšímu FY 26 (guidance 1,2–1,3 mld. vs. 1,413 mld.), rostoucímu čistému dluhu a slabé zimě v Markets + Airline. Výchozí stav do deep dive | [Quartr Q3 FY26](https://web.quartr.com/m/events/556974), [Quartr TU 9/2026](https://web.quartr.com/m/events/621523), [investing.com](https://de.investing.com/equities/tui-n-consensus-estimates) |
 | 10. 12. 2026 | 🟡 → 🟢 Teze posílena (držet, nepřikupovat) | FY 26 upr. EBIT 1 279 mil. (horní konec 1,2–1,3 mld.), výhled FY 27 1,3–1,5 mld. = oba hlavní body Potvrdí; dividenda +80 %. Nesplněno: pokles čistého dluhu (1,57 mld. z 1,31), zima M&A −6 %. Akcie +9,3 % na 7,44 EUR | [Quartr FY 2026](https://web.quartr.com/m/events/691155), [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-mdax-gewinner-des-tages-2026-12-09) |
 
@@ -52,9 +53,11 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 | Scénář | Pravděpodobnost | Cílová cena | Klíčový předpoklad |
 |---|---|---|---|
-| Bear | – | – | doplní deep dive |
-| Base | – | – | doplní deep dive |
-| Bull | – | – | doplní deep dive |
+| Bear | 30 % | 5,13 EUR | palivo a geopolitika, slabé aerolinky, upr. EBIT FY 27/28 1,20/1,15 mld., P/E 5× |
+| Base | 45 % | 9,93 EUR | dolní půlka guidance (= konsenzus EPS 1,24), úspory 300 mil., EBIT 1,38/1,48 mld., P/E 7× |
+| Bull | 25 % | 13,79 EUR | horní konec guidance, levnější palivo, GD&A zpět k ~200 mil., EBIT 1,50/1,65 mld., P/E 8,5× |
+
+Cíl k 12/2028 = P/E × upr. EPS FY 27/28 + dividendy. Vážený 9,46 EUR (+31 % za 2 roky, ~14,4 % p. a.). [Odhad, `valuation-v1.py`]
 
 **Potvrdí:** FY 26 ≥ 1,25 mld. EUR, výhled FY 27 s růstem EBIT, rezervace na zimu a léto 2027 s rostoucími cenami, pokles čistého dluhu, viditelné úspory z konsolidace aerolinek. · **Vyvrátí:** výhled FY 27 bez růstu, další ztráta podílu v DE (Check24), propad marže Markets + Airline, nová geopolitická eskalace. [Názor]
 
@@ -133,6 +136,7 @@ TUI je největší evropský integrovaný cestovní koncern. Prodává zájezdy 
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 28. 12. 2026 | **Deep dive v1** (na povel z chatu): 🟢 držet; scénáře 5,13/9,93/13,79 EUR (30/45/25), vážený 9,46 EUR ~14,4 % p. a.; konsenzus EPS FY 27 1,29 → 1,24 EUR, cíle 7,00 (Jefferies) až 12,30 (JPM, z 12,60), Citi 7,20 → 8,60, DB 10,90, Bernstein 7,80; Fitch rating potvrzen; vlastníci: Mordashov ~10,9 % (sankce), BlackRock > 3 %, Pale Fire Capital nad prahem (27. 10.); do refresh_queue (10. 2. 2027) | [deep-dive-v1.md](deep-dive-v1.md), [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-prognose-2027-25-12-2026) |
 | 19. 12. 2026 | Insider: člen představenstva M. Kiep koupil 18. 12. akcie za 7,036 EUR (~10 tis. EUR) – malý nákup. Close 18. 12. nenalezen. Signál beze změny | [finanzen.at](https://www.finanzen.at/nachrichten/aktien/eqs-dd-tui-ag-mathias-kiep-kauf-1036847285) |
 | 18. 12. 2026 | Citi 17. 12.: Neutral, **cíl 7,20 → 8,60 EUR**. Close 7,02 (−1,07 %). GS koše (17. 12.): 36 % tržeb z UK, penzijní závazky 69 % kapitalizace (Broker views). Signál beze změny | [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-citigroup-kursziel-8-60-euro) |
 | 12. 12. 2026 | Akcie 11. 12. **+2,7 % na 7,442 EUR** (Xetra) s pádem ropy (WTI cca −6 % na ~77 USD, Brent pod 85 USD), od weekly +9,3 %. Jefferies Hold, cíl 7 EUR. Signál beze změny [Fakt] | web (aktiencheck MDAX 11. 12.) |
