@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24 (Tracker 28. 12.): jako 25. 12., navíc TNEK 22 150 KRW (close 24. 12., Asiae) a GUTS 0,6892 USD (close 24. 12., Massive). US close 24. 12. u SOFI, NU, INTR, COIN, IBKR, MU, PFE, IOVA, BABA, VST, LIME; SMSH TASE 24. 12. 16,90 ILS; ostatní (Xetra, Euronext, Kodaň, KOSDAQ, VTS, AQST, GUTS, CSPX, SPYY) beze změny = close 23. 12. (resp. NAV 22. 12.), detaily v notes.close_24_12 a předchozím as_of 23. 12.: RHM 824,30, TKA 10,74, TKCC 28,98, TUI1 7,23, TKMS 89,40, SPYY 290,20, CSG 8,44, MC 372,30, NOVO 273,95 DKK, TNEK 22 500 KRW, VTS 12,70, AQST 4,20, GUTS 0,6807, CSPX 791,07. Kurzy ČNB 23. 12. (24. 12. svátek): USD 22,915, EUR 24,470, DKK 3,273, ILS 6,931, KRW/100 1,712.",
+  "as_of": "2026-12-28 částečně (Tracker 29. 12.): US close 28. 12. jen COIN 98,08 (−3,58 %) a MU 746,28 (dopočteno z −1,83 % od 760,19; Miltonberg Edge 28. 12.); ostatní beze změny = předchozí stav: 2026-12-24 (Tracker 28. 12.): jako 25. 12., navíc TNEK 22 150 KRW (close 24. 12., Asiae) a GUTS 0,6892 USD (close 24. 12., Massive). US close 24. 12. u SOFI, NU, INTR, COIN, IBKR, MU, PFE, IOVA, BABA, VST, LIME; SMSH TASE 24. 12. 16,90 ILS; ostatní (Xetra, Euronext, Kodaň, KOSDAQ, VTS, AQST, GUTS, CSPX, SPYY) beze změny = close 23. 12. (resp. NAV 22. 12.), detaily v notes.close_24_12 a předchozím as_of 23. 12.: RHM 824,30, TKA 10,74, TKCC 28,98, TUI1 7,23, TKMS 89,40, SPYY 290,20, CSG 8,44, MC 372,30, NOVO 273,95 DKK, TNEK 22 500 KRW, VTS 12,70, AQST 4,20, GUTS 0,6807, CSPX 791,07. Kurzy ČNB 23. 12. (24. 12. svátek): USD 22,915, EUR 24,470, DKK 3,273, ILS 6,931, KRW/100 1,712.",
   "fx_to_czk": {
     "USD": 22.915,
     "EUR": 24.47,
@@ -25,10 +25,10 @@
     "TKCC": 28.98,
     "SPYY": 290.2,
     "CSPX": 791.07,
-    "COIN": 101.72,
+    "COIN": 98.08,
     "TUI1": 7.23,
     "IOVA": 6.25,
-    "MU": 760.19,
+    "MU": 746.28,
     "VST": 148.74,
     "SMSH": 16.9,
     "IBKR": 82.87,
@@ -72,6 +72,7 @@
     "indexy_21_12": "S&P 500 7 349,16 (+0,66 %), Nasdaq 25 017,28 (+0,52 %), Dow 49 799,83 (+0,45 %), DAX 25 786,97 (+1,26 %), SOX −0,68 %, US 10Y 5,01 % (+3 bp), Brent 90,61, BTC cca 44 925 USD (zdroje: AP/WPTF, vistapglobal, ariva; Tracker 22. 12.)",
     "close_24_12": "Tracker 25. 12. (pomocný agent, web, stránky s datem 24. 12.): US zkrácená seance – SOFI 13,38 (JKN, vysoká), NU 13,41 (eoddata, střední), INTR 4,07 (eoddata), COIN 101,72 (+3,6 %, tokenpost, vysoká), IBKR 82,87 (eoddata), MU 760,19 (−1,4 %, cryptonomist, vysoká), PFE 26,71 (gurufocus, střední), IOVA 6,25 (marketchameleon, střední), BABA 85,29 (+0,2 %, investing + gurufocus, vysoká), VST 148,74 (marketchameleon, střední; close 23. 12. podle dvou webů 147,92), LIME 16,10 (financialcontent, nízká–střední); SMSH 1 690 ag. (investing, střední). Nedohledáno (ponecháno 23. 12.): VTS, AQST, GUTS (23. 12. −6,3 % z 0,7264), CSPX (NAV 22. 12.). Xetra, Euronext a Kodaň 24.–25. 12. zavřené (EU ceny = close 23. 12.). ČNB 24. 12. kurzy nevyhlašovala (svátek) → kurzy 23. 12. Indexy 24. 12.: S&P 500 7 430,93 (+0,71 %), Nasdaq 25 187,15 (+0,63 %), Dow 50 539,15 (+0,86 %), Hang Seng 22 697,41 (+0,46 %, půlden), US 10Y 5,03 %, zlato 3 646,70; BTC ~49,1 tis. USD 25. 12. 00:00 UTC (+4,6 % za 24 h, KuCoin).",
     "close_24_12_tnek": "Tracker 28. 12.: TNEK close 24. 12. 22 150 KRW (−1,56 %, kotace Asiae 24. 12. 15:30). Ostatní ceny beze změny (US/EU od 24. 12. neobchodovaly; 28. 12. ráno jen Asie). GUTS close 24. 12. 0,6892 USD (+1,25 %, Massive; deep dive GUTS v1).",
-    "weekly_28_12": "Týdenní souhrn 28. 12. (~08:00 UTC): ceny beze změny proti Trackeru 28. 12. – US close 24. 12., Xetra/Euronext/Kodaň 23. 12. (24.–25. 12. zavřeno), SMSH TASE 24. 12., TNEK 24. 12., CSPX NAV 22. 12., kurzy ČNB 23. 12. (fixing 28. 12. až 14:30). Pokus dohledat close 24. 12. u VTS a AQST bez výsledku (VTS 24. 12. podle stocktradersdaily nad 12,75 USD, close nepotvrzen), MC 23. 12. 372,30 potvrzen (JKN). TKA Tradegate 23. 12. 10:02 10,88, L&S 23. 12. 23:00 10,77 (Xetra close 10,74 ponechán)."
+    "weekly_28_12": "Týdenní souhrn 28. 12. (~08:00 UTC): ceny beze změny proti Trackeru 28. 12. – US close 24. 12., Xetra/Euronext/Kodaň 23. 12. (24.–25. 12. zavřeno), SMSH TASE 24. 12., TNEK 24. 12., CSPX NAV 22. 12., kurzy ČNB 23. 12. (fixing 28. 12. až 14:30). Pokus dohledat close 24. 12. u VTS a AQST bez výsledku (VTS 24. 12. podle stocktradersdaily nad 12,75 USD, close nepotvrzen), MC 23. 12. 372,30 potvrzen (JKN). TKA Tradegate 23. 12. 10:02 10,88, L&S 23. 12. 23:00 10,77 (Xetra close 10,74 ponechán).",
+    "close_28_12": "Tracker 29. 12. (jedno hledání big movers, web): Miltonberg Edge 28. 12.: S&P 500 7 418,97 (−0,16 %), Nasdaq 25 090,63 (−0,38 %), Dow 50 481,92 (−0,11 %), Russell 2000 2 692,19 (−0,34 %), SOX 9 825,07 (+0,84 %), VIX 15,43; US 10Y ~5,03 %, 30Y ~5,44 %; WTI 80,19, Brent ~88–90; zlato ~3 608; BTC ~48,7 tis.; DXY 106,43. COIN 98,08 (−3,58 %), MU −1,83 % (vnitrodenně −4,6 %) → 746,28 dopočteno; KWEB −2 % (BABA close nedohledán). Den po úderu US na Kubu. Ostatní pozice nedohledány; žádný pohyb ≥ 8 % u portfolia nenalezen (biotech a small capy ale neověřeny jednotlivě)."
   }
 }
