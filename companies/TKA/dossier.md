@@ -1,6 +1,6 @@
 # thyssenkrupp (TKA) – dossier
 
-_Poslední aktualizace: 19. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [thyssenkrupp (id 5770)](https://web.quartr.com/m/companies/5770) · IR: [thyssenkrupp.com/en/investors](https://www.thyssenkrupp.com/en/investors/calendar)_
+_Poslední aktualizace: 30. 12. 2026 · Tier: A · Skupina: Průmysl · Quartr: [thyssenkrupp (id 5770)](https://web.quartr.com/m/companies/5770) · IR: [thyssenkrupp.com/en/investors](https://www.thyssenkrupp.com/en/investors/calendar)_
 _Poslední deep dive: companies/TKA/deep-dive-v2.md ([Claude Doc](https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS), 13. 12. 2026; předchozí v1 18. 11. 2026)_
 
 ## Signál
@@ -143,6 +143,7 @@ Steel CMD (28. 9. 2026): střednědobě 1,2 mld.+ EUR adj. EBITDA, většinou ze
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 30. 12. 2026 | Close 29. 12. **10,93 EUR (+1,39 %, Xetra)**, poprvé od deep dive v2 uvnitř okna pro postupnou redukci (~10,8–11 EUR). Bez firemní zprávy. Váha u Tomáše **12,8 %** (`tools/portfolio.py`, 29. 12.), rodina thyssenkrupp (TKA + TKMS + TKCC) 17,9 % vs. rámec 5–8 %. Signál 🔴 + ⚡ redukovat k ~8 % beze změny – spouštěč načasování splněn [Fakt/Názor] | [finanznachrichten (Xetra 17:35)](https://aktienkurs-orderbuch.finanznachrichten.de/tka.htm) |
 | 21. 12. 2026 | FT (19. 12.): o evropský byznys **TK Elevator (~5 mld. EUR)**, který KONE musí kvůli antitrustu prodat, se uchází i **Diehl** (dál Blackstone, CVC, EQT, PAI, I Squared); Diehl nekomentoval [Fakt]. Víc zájemců mírně zvyšuje šanci na closing KONE × TKE [Názor]. L&S 21. 12. ráno 9,95 EUR (+0,4 %). Signál beze změny | [Börsen-Zeitung](https://www.boersen-zeitung.de/unternehmen-branchen/diehl-soll-an-europa-geschaeft-von-tk-elevator-interessiert-sein), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/vorboerse/thyssenkrupp-aktie-vorboerslich-9-95-euro-0-40-prozent-hoeher/70692004) |
 | 19. 12. 2026 | 18. 12. L&S 9,894 EUR (Xetra close nenalezen, ~beze změny). IG Metall odmítl nabídku zaměstnavatelů v kolektivním vyjednávání v oceli; BofA 17. 12. potvrdila Buy. T212 (Outlook 18. 12.) rozeslal hlasování na valnou hromadu 5. 2. 2027. Signál beze změny | [wallstreet-online](https://www.wallstreet-online.de/aktien/thyssenkrupp-aktie), [investing.de](https://de.investing.com/news/stock-market-news/thyssenkrupp-salzgitter-voestalpine-bofa-sagt-kauf--nur-eine-besteht-den-check-3816145) |
 | 18. 12. 2026 | Oprava: Xetra close 16. 12. byl **9,69 EUR** (ne 9,76); 17. 12. ráno 9,87–9,89 po číslech nucery (objednávky FY25/26 +61 % na 559 mil., výhled EBIT −35 až +20 mil.). Pod laťku ~9,5 (refresh) nespadla. Valná hromada **5. 2. 2027** (virtuální). GS koš Pension Risk (deficit ~76 % kapitalizace) v Broker views. Signál beze změny | [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/vorboerse/nucera-auftragseingang-stuetzt-thyssenkrupp-aktie-9-87-euro-1-86-prozent-hoeher/70681310), [finanzen.net](https://www.finanzen.net/nachricht/aktien/eqs-hv-thyssenkrupp-ag-bekanntmachung-der-einberufung-zur-hauptversammlung-am-05-02-2027-in-virtuell-mit-dem-ziel-der-europaweiten-verbreitung-gem-121-aktg-16122841) |

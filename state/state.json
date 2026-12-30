@@ -1,31 +1,22 @@
 {
   "schema_version": 1,
   "research_inbox": {
-    "last_processed_at": "2026-12-28T15:30:51Z",
-    "last_run": "2026-12-29",
+    "last_processed_at": "2026-12-29T06:05:25Z",
+    "last_run": "2026-12-30",
     "last_run_stats": {
-      "plne_extrakty": 2,
-      "z_toho_gmail_reportu": 2,
-      "z_toho_outlook": 0,
+      "plne_extrakty": 1,
+      "z_toho_gmail_reportu": 0,
+      "z_toho_outlook": 1,
       "jen_titulek": 0,
       "duplikaty": 0,
-      "bez_extraktu_zalogovano": 2,
+      "bez_extraktu_zalogovano": 0,
       "zahozeno": 0,
-      "gmail": "Dotaz after:2026/12/26 -in:sent: 7 vláken, 3 už zpracovaná (SWS 26. 12., Asian Century 26. 12., Fiscal.ai 27. 12.); nové GS US Economics Analyst 10 Questions for 2027 (27. 12., PDF 18 s., grafy s. 10 a 12) a BCA Papic Grenada 2.0 (28. 12., tělo mailu) – plné extrakty; FINOS/OpenBB a SWS 28. 12. marketing – jen řádek v logu.",
-      "outlook": "Od 27. 12.: jen Hawkeye Week ahead 27. 12. (už zpracován). Nový recap ani výpis T212 nepřišel.",
-      "okno": "2026-12-26 (překryv) až 2026-12-29 ~06:30 UTC",
-      "poznamka": "Bez pomocných agentů. house-views: GS Fed a GS US makro řádky potvrzeny 27. 12.; nový řádek GS Economics – ceny pamětí (+ log změn). themes: odrážky 29. 12. u #fed, #inflation, #semis-cycle, #us-politics (úder na Kubu), #2027-outlook, #us-power-demand. Zmínka do dossieru: MU (GS ceny DRAM). Ze seznamu zpracovaných vláken smazána id starší 8. 12. (14 ks)."
+      "gmail": "Dotaz after:2026/12/27 -in:sent: 5 vláken, všechna už zpracovaná (Fiscal.ai 27. 12., SWS, GS 10 Questions, BCA Grenada, FINOS 28. 12.). Nový mail v Gmailu od 28. 12. 15:30 UTC nepřišel.",
+      "outlook": "Od 28. 12.: Hawkeye Daily market update 28. 12. (doručeno 29. 12. 06:05 UTC) – plný extrakt. Daily za 29. 12. v době běhu (~05:30 UTC) ještě nedorazil; výpis T212 nepřišel.",
+      "okno": "2026-12-27 (překryv) až 2026-12-30 ~05:30 UTC",
+      "poznamka": "house-views beze změny (žádná změna doporučení). themes: odrážky 30. 12. u #semis-cycle (CXMT z 1260H), #oil (Hormuz, WTI 80), #btc (COIN −3,6 %), #eu-defense/#ukraine (Lavrov). Zmínky do dossierů: MU, COIN. needs_pdf beze změny (6 položek). Ze seznamu zpracovaných vláken smazána id starší 9. 12. (9 ks)."
     },
     "processed_thread_ids": [
-      "1a256078ff503fb1",
-      "1a25604e96581641",
-      "1a256020b5e09315",
-      "1a2556a1f5a46dba",
-      "1a25566cdec15a47",
-      "1a255661f2eccf67",
-      "1a25538031fe474c",
-      "1a2552e840e89614",
-      "1a2552ac1bed7846",
       "1a25c052affbc312",
       "1a25c02143ba134c",
       "1a25c015f09d1467",
@@ -197,7 +188,8 @@
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI7D5-EAAAAA==",
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI7P3x_QAAAA==",
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI7P3x_gAAAA==",
-      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI7eGMqQAAAA=="
+      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI7eGMqQAAAA==",
+      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI75v2JwAAAA=="
     ],
     "outlook_note": "Hawkeye Terminal (newsletter@hawkeyeterminal.com) potvrzen Tomášem 19. 11. jako zdroj 'mailů z terminálu', zapsáno v config/sources.yaml.",
     "portfolio_mismatch": {
@@ -265,10 +257,10 @@
     "needs_pdf_note": "20. 11. 2026: Tomáš nemá PDF k MS Cross-Asset October Recap (4. 11.) ani k plnému SG Commodity Compass (12. 11.) – uzavřeno s extrakty z těla mailu, nevyžadovat."
   },
   "portfolio_tracker": {
-    "last_run": "2026-12-29",
-    "last_window": "2026-12-28 ~07:00 až 2026-12-29 ~07:00 UTC",
-    "alert": null,
-    "alert_doc": null,
+    "last_run": "2026-12-30",
+    "last_window": "2026-12-29 ~07:00 až 2026-12-30 ~05:45 UTC",
+    "alert": "briefs/alerts/2026-12-30.md",
+    "alert_doc": "https://claude.ai/artifact/QHkPMKDACYF4PUjgkYrDiP",
     "onboarded": [
       "GUTS",
       "INTR",
@@ -294,8 +286,8 @@
       "TUI1"
     ],
     "deep_dive": "SOFI v1, TKA v1, AQST v1 (18. 11.), CSG v1 (20. 11.), LIME v1 (24. 11., https://claude.ai/artifact/AZNH3RisbnWTyrLQcEawUq) na povel; NU v1 (26. 11., z fronty, https://claude.ai/artifact/4bd5LE66A6hFaCHC3eRcwU); RHM v1 (29. 11., z fronty, https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx); IOVA v1 (30. 11., z fronty, https://claude.ai/artifact/5Q8Q3PcGBwqier5ZAv2JWP); BABA v1 (1. 12., z fronty, https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe); MC v1 (6. 12., z fronty, https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs); TKA v2 (13. 12., refresh z fronty, https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS); NU v2 (14. 12., refresh z fronty, https://claude.ai/artifact/NCSP1HjaqmaadXjsG72YND); TKMS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm); SMSH v1 (14. 12., na povel z chatu, https://claude.ai/artifact/8i4tQQ21eNmbM2YoirSpTu); VTS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/9BuFddieGTfVpvEYRcSDBw); CSG v2 (20. 12., refresh z refresh_queue po 2. revizi FY2026, https://claude.ai/artifact/3GZNFXSouDj3enUNyDPFia); MU v1 (24. 12., z fronty, https://claude.ai/artifact/YFXxA1xL4EuP4iUhYcPqf7); NOVO v1 (26. 12., z fronty, pomocný agent, https://claude.ai/artifact/1PjU3yHKWzcMz6VwZD4kvA); VST v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/4SjeXa29grwmPQKcvX1pEu); COIN v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/HFsEPuHhNTrXitf3K2gate); PFE v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/BgUnS9EGBTXU3ucENT5NaG); TKCC v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/AgrWnj1rLuCx2GjgGBKNDV); INTR v1 (27. 12., z fronty, pomocný agent, https://claude.ai/artifact/RnFpay1ND1HRvYF5fPrtC4); GUTS v1 (28. 12., z fronty, pomocný agent, https://claude.ai/artifact/7ifUqU9s3LxYjQULYMPrvN, import z docx); TUI1 v1 (28. 12., na povel z chatu, https://claude.ai/artifact/Ad35QSr5Evy4mcGp8qKHvH); TNEK v1 (28. 12., na povel z chatu, https://claude.ai/artifact/JFsNsSDC4A3APbABdUgrQz)",
-    "last_run_note": "29. 12. (úterý, jen tier A): watchlist beze změny (20 firem). Quartr: žádné nové dokumenty od 27. 12., kalendář sedí (MU AGM 14. 1., MC 25. 1., SOFI 29. 1. … LIME 23. 3.). Bez alertu: žádné výsledky ani guidance, žádná změna signálu na 🔴/⚡, pohyb ≥ 8 % nenalezen (28. 12.: COIN −3,6 % na 98,08, MU −1,8 %, KWEB −2 %; S&P −0,16 % po úderu US na Kubu). Novinky: SMSH – zakázka MO/IDF ~8,5 mil. ILS (~2,6 mil. USD) ze 17. 12., kterou předchozí běhy nezachytily, doplněna do dossieru (započte se proti závazku vůči MO z IPO; signál 🟢 beze změny). MU – GS Economics: DRAM 2027 +12 % / 2028 −17 % Q4/Q4 pod konsenzem (zmínka, signál beze změny). Čína: zatím bez oficiální odvety, jen zprávy Reuters (22.–24. 12.) o zvažovaném zákazu vývozu vzácných zemin. TKMS Kanada a biotech (IOVA, AQST, GUTS): nic nového. TNEK (tier B, lock-up 2M dnes 29. 12.): cenu ani reakci nedohledáno (stockanalysis má starý snímek). Kalendář: smazány 3 události z 21. 12. Deep dive nedělán: deep_dive_queue prázdná a v refresh_queue nic aktivního (nejbližší MC 26. 1. 2027). K ověření příště: TNEK po lock-upu 29. 12. a poslední seanci 30. 12., zápis FOMC a čínské PMI 30. 12., účinnost zákona o čipech 1. 1. a reakce Číny, TKMS Kanada.",
-    "last_alert": "briefs/alerts/2026-12-25.md (https://claude.ai/artifact/T9yHt1kNHgDW3HsyRCeNV8)"
+    "last_run_note": "30. 12. (středa, jen tier A + TNEK cíleně): watchlist beze změny (20 firem). Quartr: žádné nové dokumenty od 28. 12., události sedí s kalendářem (MU AGM 14. 1. má v Quartru nově id 819448). **Alert MU:** close 29. 12. 712,35 USD (−4,54 %, 7. pokles v řadě) pod hranicí Buy ~730 → podmíněný ⚡ přikoupit (Tomáš k ~4,5 %) aktivován; TrendForce 1Q27 DRAM +3–8 % q/q (4Q26 +10–15 %), NAND −3–8 %; Pentagon vyřadil CXMT ze seznamu 1260H; body Vyvrátí nenastaly, refresh_queue ne (stejný důvod ⚡, pohyb −7,6 %). Krátce: TKA 10,93 v okně redukce 10,8–11 (⚡ redukovat trvá), BABA ~81,6 (2 % nad ⚡ 80), RHM 861,90, COIN 96,40, SMSH +5,4 % bez zprávy, TNEK po lock-upu bez tlaku (30. 12. vnitrodenně 28 150, +8,3 %). Čína: MZV hrozí protiopatřeními, od 29. 12. exportní kontroly robotů. Pohyb ≥ 8 % u držených nenalezen, od weekly ≥ 15 % nic. Biotech (IOVA, AQST, GUTS), TKMS Kanada: nic nového. Ceny 29. 12. přes pomocného agenta (prices.json notes.close_29_12), FX ČNB 29. 12. Tomáš 143 416 CZK, Michal 16 729 CZK, obrana 27 %. Kalendář: smazány události 22. 12., čínské PMI opraveno na 31. 12. Deep dive nedělán (alert; fronta prázdná, refresh nejbližší MC 26. 1.). K ověření příště: zápis FOMC 30. 12., PMI 31. 12., účinnost zákona o čipech 1. 1. a reakce Číny, MU po aktivaci ⚡, IOVA/LIME/VTS ceny.",
+    "last_alert": "briefs/alerts/2026-12-30.md (https://claude.ai/artifact/QHkPMKDACYF4PUjgkYrDiP)"
   },
   "market_brief": {
     "last_run": "2026-12-28T06:28:58Z",
@@ -418,7 +410,7 @@
     }
   },
   "watchlist_snapshot": {
-    "as_of": "2026-12-28",
+    "as_of": "2026-12-30",
     "quartr_ids": [
       16403,
       14505,

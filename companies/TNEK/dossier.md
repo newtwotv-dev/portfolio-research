@@ -1,6 +1,6 @@
 # TNE Korea (TNEK, 티앤이코리아) – dossier
 
-_Poslední aktualizace: 28. 12. 2026 · Tier: B (plánovaný nákup) · Skupina: Energie (návrh, viz níže) · Quartr: mimo Quartr (search_companies 18. 11. 2026 firmu nenašel) · IR: [IRGO – IR stránka 0053F0](https://m.irgo.co.kr/IR-COMP/0053F0/)_
+_Poslední aktualizace: 30. 12. 2026 · Tier: B (plánovaný nákup) · Skupina: Energie (návrh, viz níže) · Quartr: mimo Quartr (search_companies 18. 11. 2026 firmu nenašel) · IR: [IRGO – IR stránka 0053F0](https://m.irgo.co.kr/IR-COMP/0053F0/)_
 _Poslední deep dive: v1, 28. 12. 2026 (`deep-dive-v1.md`, [Claude Doc](https://claude.ai/artifact/JFsNsSDC4A3APbABdUgrQz))_
 
 ## Signál
@@ -121,6 +121,7 @@ _Rozpor [Fakt]: **KRW: GS 1 280 vs. SG 1 410.** Silnější KRW by zvedl hodnotu
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 30. 12. 2026 | Lock-up 2M 29. 12. uvolnil ~13 % akcií (free float ~60 %, další 29. 1. 2027 +8,9 % → ~69 %) bez viditelného prodejního tlaku: close 29. 12. **~26 000 KRW** [Odhad, investing.com], KOSDAQ 29. 12. +3,27 %; 30. 12. (poslední seance roku) vnitrodenně 28 150 KRW (+8,3 %). Firemní zpráva nenalezena. Signál 🟡 „teď nekupovat“ beze změny – cena ~1,7× nad hranicí 16 000 KRW a nad váženým cílem 23 485 [Fakt/Názor] | [ipokorea](https://ipokorea.kr/lockup), [investing.com](https://www.investing.com/equities/tne-korea), [sedaily (KOSDAQ)](https://en.sedaily.com) |
 | 28. 12. 2026 | **Deep dive v1.** Signál 🟡 Sledovat, nekupovat; ⚡ koupit ke zvážení pod ~16 000 KRW, max. 1–1,5 %. Scénáře 9 023 / 23 853 / 47 967 KRW, vážený 23 485 KRW (~3 % p. a.). Hlavní zjištění: Q4 by pro splnění plánu 2026 musel přinést 23,2 mld. KRW (víc než celé H1), 9M 2026 tržby ~32,0 mld. (+105,7 %), provozní zisk ~4,6 mld. [Fakt/Odhad] | `deep-dive-v1.md`, [Job-post](https://www.job-post.co.kr/news/articleView.html?idxno=247534) |
 | 28. 12. 2026 | Close 24. 12. **22 150 KRW (−1,56 %)**, objem 0,17 mil. ks [Fakt]. Zítra 29. 12. končí 2M lock-up (free float → ~60 %). Nic nového od firmy. Signál 🟡 beze změny, nejdřív deep dive a vstřebání lock-upů [Názor] | [Asiae (kotace 24. 12. 15:30)](https://view.asiae.co.kr/article/2026122117000501658) |
 | 24. 12. 2026 | Close 22. 12. 25 550 KRW (−0,8 %), **23. 12. 22 500 KRW (−11,9 %)**, vnitrodenně 22 450–25 850, objem 0,33 mil. ks (7,9 mld. KRW). KRX 18. 12. zrušila varování pro investory s tím, že ho může obnovit. Konkrétní důvod pádu zpráva neuvádí, 29. 12. končí lock-up 2M [Fakt]. Typické vybírání zisků před uvolněním akcií [Odhad]. Na vstup dál nevhodné, nejdřív deep dive a vstřebání lock-upů [Názor]. Signál 🟡 beze změny | [JobPost](https://www.job-post.co.kr/news/articleView.html?idxno=247534) |

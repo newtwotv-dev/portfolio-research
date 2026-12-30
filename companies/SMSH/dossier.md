@@ -1,6 +1,6 @@
 # Smart Shooter (SMSH) – dossier
 
-_Poslední aktualizace: 29. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: mimo Quartr · IR: [smart-shooter.com](https://www.smart-shooter.com/press/) · oznámení: [MAYA (TASE)](https://maya.tase.co.il), cenný papír TASE 1237742_
+_Poslední aktualizace: 30. 12. 2026 · Tier: A · Skupina: Obrana · Quartr: mimo Quartr · IR: [smart-shooter.com](https://www.smart-shooter.com/press/) · oznámení: [MAYA (TASE)](https://maya.tase.co.il), cenný papír TASE 1237742_
 _Poslední deep dive: [v1 – 14. 12. 2026](deep-dive-v1.md) · [Claude Doc](https://claude.ai/artifact/8i4tQQ21eNmbM2YoirSpTu)_
 
 ## Signál
@@ -136,6 +136,7 @@ SMSH sell-side pokrytí nemá. V logu je jen makro kontext (#israel, #eu-defense
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 30. 12. 2026 | TASE 29. 12. **1 710 ag. (+5,4 % z 1 622)**, bez nalezeného oznámení (MAYA/tisk). Signál 🟢 beze změny [Fakt] | [Bizportal](https://www.bizportal.co.il/capitalmarket/quote/generalview/1237742) |
 | 29. 12. 2026 | **Doplněno se zpožděním (zpráva z 17. 12., předchozí běhy ji nezachytily):** nová zakázka izraelského MO pro IDF za **~8,5 mil. ILS (~2,6 mil. USD při USD/ILS ~3,31 z kurzů ČNB 23. 12.)** na dálkově ovládané elektro-optické systémy řízení palby včetně úprav na nové platformy IDF; inženýrské úpravy, převod do výroby a postupné dodávky během 18 měsíců. Firma letos hlásila dvě dřívější zakázky MO za ~12,5 mil. ILS. Hodnota se **započte proti závazku vůči MO z IPO** (prospekt 26. 2. 2026; v 9M ~5,3 mil. USD), takže jde spíš o vyrovnání závazku výrobou než o novou hotovost [Fakt]. Spolu se zakázkou NATO z 1. 12. (~1,1 mil. USD) je zveřejněných nových zakázek Q4 zatím ~3,7 mil. USD, laťka deep dive je ≥ 15 mil. (🟢) / pod ~10 mil. (🔴) [Odhad – firma nemusí hlásit každou zakázku]. Signál 🟢 beze změny, alert ne (malá zakázka, nehýbe tezí) [Názor] | [Funder 17. 12.](https://funder.co.il/article/218178) |
 | 14. 12. 2026 | **Deep dive v1** (na povel z chatu): 🟢 držet; scénáře 9,51/22,28/43,31 ILS (30/45/25), vážený 23,70 ILS ~15,8 % p. a. vs. 15–20 %; akcionáři podle TheMarker (Harel 15,3 %, Phoenix 13,7 %, Smart Shooter Z 14,88 %, Mor 7,2 %, Migdal 6,5 %, Ehrlich 3,6 %); cena 14. 12. 17,67 ILS (+7,9 %, zpráva nedohledána); do refresh_queue (~březen 2027) | [deep-dive-v1.md](deep-dive-v1.md), [TheMarker](https://finance.themarker.com/stock/1237742) |
 | 8. 12. 2026 | 7. 12. **−9,6 % na 1 620 ag. (16,20 ILS)** z 1 792 [Fakt, TheMarker 17:32, 1 zdroj]. Firemní zprávu ani oznámení na MAYA jsem nenašel; TA-35 týž den −1,75 %, evropská obrana slabá (RHM −2,8 %, TKMS −4,5 %). Cena je zpět zhruba na úrovni po výsledcích Q3 (26. 11. ~16,33 ILS), od weekly (17,92) −9,6 %. Bez fundamentální zprávy jde o pohyb ceny, ne změnu teze → 🟢 beze změny [Názor]; ověřit MAYA | [TheMarker](https://finance.themarker.com/stock/1237742), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/marktberichte/ta-35-closes-1-75-prozent-lower-as-tel-aviv-stocks-retreat/70655656) |
