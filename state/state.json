@@ -1,37 +1,22 @@
 {
   "schema_version": 1,
   "research_inbox": {
-    "last_processed_at": "2026-12-30T15:50:16Z",
-    "last_run": "2026-12-31",
+    "last_processed_at": "2026-12-31T18:26:17Z",
+    "last_run": "2027-01-01",
     "last_run_stats": {
-      "plne_extrakty": 4,
-      "z_toho_gmail_reportu": 3,
+      "plne_extrakty": 3,
+      "z_toho_gmail_reportu": 2,
       "z_toho_outlook": 1,
       "jen_titulek": 0,
       "duplikaty": 0,
-      "bez_extraktu_zalogovano": 2,
+      "bez_extraktu_zalogovano": 0,
       "zahozeno": 0,
-      "gmail": "Dotaz after:2026/12/28 -in:sent: 9 vláken, 4 už zpracovaná. Nové: GS European Economics Analyst: Top Charts of 2026 (30. 12., PDF 13 s.), BCA Seven Technology Trends For 2027 (Dyson, 28. 12., PDF 21 s.), JPM podcast CBO/Swagel (30. 12., PDF 8 s.) – plné extrakty; Miton AI Newsletter a Asian Century Stocks (upoutávka) – jen řádky v logu.",
-      "outlook": "Od 29. 12. (Junk Email): Hawkeye Daily 29. 12. (doručeno 30. 12. 06:03 UTC) – plný extrakt. Daily za 30. 12. v době běhu (~05:20 UTC) ještě nedorazil; výpis T212 nepřišel.",
-      "okno": "2026-12-28 (překryv) až 2026-12-31 ~05:20 UTC",
-      "poznamka": "house-views: GS ECB – poslední hike prosinec 2026 (2,75 %), rozpor uvnitř GS uzavřen (řádek + log změn). themes: odrážky 31. 12. u #ecb, #france-fiscal, #fed, #us-politics, #ai-capex, #semis-cycle, #cyber, #eu-defense, #eu-industry, #btc, #china, #oil, #inflation. Zmínky do dossierů: MU (2), COIN (2), BABA, MC. needs_pdf beze změny (6 položek). Ze seznamu zpracovaných vláken smazáno 15 id starších 10. 12."
+      "gmail": "Dotaz after:2026/12/29 -in:sent: 7 vláken, 5 už zpracovaných. Nové: GS Global Economics Analyst: Top 10 Charts of 2026 (Hatzius, 31. 12., PDF 11 s., grafy s. 2–7) a GS USA: FOMC Minutes Note (30. 12., PDF 5 s.) – plné extrakty.",
+      "outlook": "Od 30. 12.: Hawkeye Daily 30. 12. (doručeno 31. 12. 06:04 UTC) – plný extrakt. Daily za 31. 12. v době běhu (~05:30 UTC 1. 1.) ještě nedorazil; výpis T212 nepřišel.",
+      "okno": "2026-12-29 (překryv) až 2027-01-01 ~05:30 UTC",
+      "poznamka": "house-views: řádek GS Fed potvrzen 30. 12. (zápis FOMC), nový řádek GS Hatzius Globální růst a CB 2027 + log změn. themes: odrážky 1. 1. u #fed, #2027-outlook, #ai-capex, #semis-cycle, #us-power-demand, #china, #oil, #eu-defense (+ Tracker: #oil, #fed, #metals, #china). Zmínky do dossierů: BABA (Qwen-Audio-4 na Zhenwu), MU (nepřímo SK hynix/ASML, GS capex). needs_pdf beze změny (6 položek). Ze seznamu zpracovaných vláken smazáno 15 id starších 11. 12."
     },
     "processed_thread_ids": [
-      "1a260ba1861c78c2",
-      "1a26025969990647",
-      "1a26012303dd0256",
-      "1a25fe47518e26e2",
-      "1a25fe38e1b63556",
-      "1a25fe2f34375c67",
-      "1a25fe195231e0aa",
-      "1a25fdd95fea4eb2",
-      "1a25fa7d560d0554",
-      "1a25f9d63258b965",
-      "1a25f925a71f239d",
-      "1a25f91af8163ff8",
-      "1a25f86635dedab6",
-      "1a25f5064ac350b5",
-      "1a25f4f0d8e3f77f",
       "1a265de892b9fce7",
       "1a265bcb346beb77",
       "1a265304429ec037",
@@ -120,7 +105,9 @@
       "1a2c76786646c907",
       "1a2c76221d52de45",
       "1a2c6ae94e127b73",
-      "1a2c647d6ee19cee"
+      "1a2c647d6ee19cee",
+      "1a2cb5de978f9062",
+      "1a2cd5a95d22e12f"
     ],
     "processed_note": "Mazat ID starší 21 dní podle data mailu (datum lze odvodit: int(id,16)>>20 = ms od epochy). 25. 12. smazána vlákna starší 4. 12. (15 ks).",
     "backlog": [],
@@ -180,7 +167,8 @@
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI7P3x_gAAAA==",
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI7eGMqQAAAA==",
       "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI75v2JwAAAA==",
-      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI75v2KAAAAA=="
+      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI75v2KAAAAA==",
+      "AQMkADAwATNiZmYAZC0wNWNmLTQ5OGQtMDACLTAwCgBGAAAD23IGHoKpaEe5272gtXCgPgcAQDtv_2m2pU_VVEzk9dr5YQAAAgEdAAAAQDtv_2m2pU_VVEzk9dr5YQAI8K-F2gAAAA=="
     ],
     "outlook_note": "Hawkeye Terminal (newsletter@hawkeyeterminal.com) potvrzen Tomášem 19. 11. jako zdroj 'mailů z terminálu', zapsáno v config/sources.yaml.",
     "portfolio_mismatch": {
@@ -248,8 +236,8 @@
     "needs_pdf_note": "20. 11. 2026: Tomáš nemá PDF k MS Cross-Asset October Recap (4. 11.) ani k plnému SG Commodity Compass (12. 11.) – uzavřeno s extrakty z těla mailu, nevyžadovat."
   },
   "portfolio_tracker": {
-    "last_run": "2026-12-31",
-    "last_window": "2026-12-30 ~05:45 až 2026-12-31 ~05:40 UTC",
+    "last_run": "2027-01-01",
+    "last_window": "2026-12-31 ~05:40 až 2027-01-01 ~05:45 UTC",
     "alert": null,
     "alert_doc": "https://claude.ai/artifact/QHkPMKDACYF4PUjgkYrDiP",
     "onboarded": [
@@ -277,7 +265,7 @@
       "TUI1"
     ],
     "deep_dive": "SOFI v1, TKA v1, AQST v1 (18. 11.), CSG v1 (20. 11.), LIME v1 (24. 11., https://claude.ai/artifact/AZNH3RisbnWTyrLQcEawUq) na povel; NU v1 (26. 11., z fronty, https://claude.ai/artifact/4bd5LE66A6hFaCHC3eRcwU); RHM v1 (29. 11., z fronty, https://claude.ai/artifact/5drYH7hb4LbgTh7rPWLkrx); IOVA v1 (30. 11., z fronty, https://claude.ai/artifact/5Q8Q3PcGBwqier5ZAv2JWP); BABA v1 (1. 12., z fronty, https://claude.ai/artifact/UueNZTJtJYRvNaGbgY8eZe); MC v1 (6. 12., z fronty, https://claude.ai/artifact/5SGRMkSGuWsQqKyh7AeCgs); TKA v2 (13. 12., refresh z fronty, https://claude.ai/artifact/E5Z7FpVucEwvdLgYycyLFS); NU v2 (14. 12., refresh z fronty, https://claude.ai/artifact/NCSP1HjaqmaadXjsG72YND); TKMS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/DkgW2BJsARzjUV9TLd4nXm); SMSH v1 (14. 12., na povel z chatu, https://claude.ai/artifact/8i4tQQ21eNmbM2YoirSpTu); VTS v1 (14. 12., na povel z chatu, https://claude.ai/artifact/9BuFddieGTfVpvEYRcSDBw); CSG v2 (20. 12., refresh z refresh_queue po 2. revizi FY2026, https://claude.ai/artifact/3GZNFXSouDj3enUNyDPFia); MU v1 (24. 12., z fronty, https://claude.ai/artifact/YFXxA1xL4EuP4iUhYcPqf7); NOVO v1 (26. 12., z fronty, pomocný agent, https://claude.ai/artifact/1PjU3yHKWzcMz6VwZD4kvA); VST v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/4SjeXa29grwmPQKcvX1pEu); COIN v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/HFsEPuHhNTrXitf3K2gate); PFE v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/BgUnS9EGBTXU3ucENT5NaG); TKCC v1 (26. 12., na povel z chatu, pomocný agent, https://claude.ai/artifact/AgrWnj1rLuCx2GjgGBKNDV); INTR v1 (27. 12., z fronty, pomocný agent, https://claude.ai/artifact/RnFpay1ND1HRvYF5fPrtC4); GUTS v1 (28. 12., z fronty, pomocný agent, https://claude.ai/artifact/7ifUqU9s3LxYjQULYMPrvN, import z docx); TUI1 v1 (28. 12., na povel z chatu, https://claude.ai/artifact/Ad35QSr5Evy4mcGp8qKHvH); TNEK v1 (28. 12., na povel z chatu, https://claude.ai/artifact/JFsNsSDC4A3APbABdUgrQz)",
-    "last_run_note": "31. 12. (čtvrtek, jen tier A): watchlist beze změny (20 firem). Quartr: žádné nové dokumenty od 29. 12., události sedí s kalendářem (MU AGM 14. 1., MC 25. 1., SOFI 29. 1.). **Bez alertu:** žádné výsledky ani guidance, žádná nová změna signálu na 🔴/⚡, pohyb ≥ 8 % za den nenalezen (ověřeno jen u části titulů), od weekly ≥ 15 % nic (MU −8,2 %, COIN −8,3 %). MU close 30. 12. 697,63 (−2,05 %, 8. pokles v řadě) – ⚡ přikoupit z 30. 12. trvá; COIN 93,32 (−3,2 %), soud 29. 12. předběžně zastavil single-stock perpetuals (malý produkt, 🔴 + ⚡ beze změny); TKCC: Jefferies short 0,84 % → 0; BABA: PMI 49,5 v souladu, Trump o Tchaj-wanu, HS +1 %, close nedohledán. Zápis FOMC 30. 12. jestřábí (téměř všichni čekají další hiky, někteří i > 25 bp), S&P −0,8 % na 7 334 (pod 50D i 200D). Ukrajina: 48h pauzy 31. 12.–2. 1. a 6.–8. 1. (už v kalendáři). Biotech (IOVA, AQST, GUTS), SMSH (hebrejské zdroje – jen zakázka 17. 12., známá), SOFI (nákupy CEO 2,25 mil. = březen–červen 2026, ne nové), TNEK: nic nového. Ceny 30. 12. přes pomocného agenta jen u SOFI, COIN, MU, RHM, NOVO (prices.json notes.close_30_12); FX ČNB 30. 12. Xetra 31. 12. zavřená. Kalendář: smazány události 23. 12., FOMC a PMI označeny jako proběhlé. Deep dive nedělán (refresh_queue bez aktivní položky, nejbližší MC 26. 1.; deep_dive_queue prázdná). K ověření příště: VTS close (repo 12,70 vs. Kraken předchozí close 13,08), LIME (15,97 vs. 16,10), ceny BABA/PFE/NU/IOVA/GUTS/VST/CSG/SMSH, reakce Číny po účinnosti zákona o čipech 1. 1., MU po 8 poklesech, Hawkeye Daily 30. 12.",
+    "last_run_note": "1. 1. 2027 (pátek, svátek, jen tier A): watchlist beze změny (20 firem). Quartr: žádné nové dokumenty od 30. 12., události sedí s kalendářem (nově doplněn TKCC Q1 15. 2.). **Bez alertu:** žádné výsledky ani guidance, žádná změna signálu na 🔴/⚡, pohyb ≥ 8 % za den nenalezen (close 31. 12. u většiny titulů nedohledán – pomocný agent našel jen MU −2,61 %, VST 30. 12. 142,48), od weekly ≥ 15 % nic (MU cca −10,6 %). 31. 12.: Brent +7,1 % na 90,33, WTI +5,9 % na 80,87 (NYT: Trump zvažuje nové údery na Írán), 10Y +15 bp na 5,21 %, 2Y 4,99 %, S&P −0,90 % na 7 265,61 (rok +6,1 %), měď +10 % (clo 15 % od 1. 1.). TUI1: Brent blízko spouštěče ~95 USD / eskalace z deep dive v1, US aerolinky −10 až −13 %, Xetra reaguje až 4. 1. – signál zatím beze změny, dossier upraven. VTS: WTI pod spouštěčem 85, 🔴 + ⚡ beze změny. MU ⚡ přikoupit trvá (9. pokles v řadě; prodeje ředitelky Wright ~4 mil. USD = malé). BABA: zákon o čipech platí (AP 1. 1. / Bloomberg 2. 1.), čínští poradci čekají jen kalibrovanou odvetu; Qwen-Audio-4 na čipech Zhenwu. Biotech (GUTS De Novo, AQST Kanada – oznámení do 31. 12. nedohledáno; IOVA nic), SMSH (jen známá zakázka 17. 12.), COIN: nic nového. Deep dive nedělán (refresh_queue bez aktivní položky, nejbližší MC 26. 1.; deep_dive_queue prázdná). Kalendář: smazán řádek 24.–25. 12., zákon o čipech označen jako proběhlý, doplněny TKCC 15. 2., clo na měď, první seance 4. 1. K ověření příště (Market Brief/Weekly 4. 1.): close 31. 12. všech US titulů (hlavně VTS, BABA, COIN), reakce TUI1 a obrany na Xetře 4. 1., vývoj Írán/Brent vs. 95 USD, Hawkeye Daily 31. 12., odveta Číny, GUTS/AQST podání.",
     "last_alert": "briefs/alerts/2026-12-30.md (https://claude.ai/artifact/QHkPMKDACYF4PUjgkYrDiP)"
   },
   "market_brief": {
@@ -401,7 +389,7 @@
     }
   },
   "watchlist_snapshot": {
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "quartr_ids": [
       16403,
       14505,
