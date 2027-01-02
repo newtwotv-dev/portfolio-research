@@ -1,6 +1,6 @@
 # Novo Nordisk (NOVO) – dossier
 
-_Poslední aktualizace: 26. 12. 2026 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Novo Nordisk (id 3875)](https://web.quartr.com/m/companies/3875) · IR: [novonordisk.com/investors](https://www.novonordisk.com/investors.html)_
+_Poslední aktualizace: 2. 1. 2027 · Tier: A · Skupina: Farmacie & biotech · Quartr: [Novo Nordisk (id 3875)](https://web.quartr.com/m/companies/3875) · IR: [novonordisk.com/investors](https://www.novonordisk.com/investors.html)_
 _Poslední deep dive: [v1 – 26. 12. 2026](deep-dive-v1.md) · [Claude Doc](https://claude.ai/artifact/1PjU3yHKWzcMz6VwZD4kvA) · výpočty `valuation-v1.py`_
 
 ## Signál
@@ -125,6 +125,7 @@ _Předchozí (onboarding 20. 11.):_ Potvrdí: schválení CagriSema FDA (Q4 2026
 
 | Datum | Instituce | Co říká | Odkaz do logu |
 |---|---|---|---|
+| 31. 12. 2026 | MS (sales deck 2027, Valuation Reflexivity) | Novo Nordisk v koši **„Value Traps – levné, ale odhady dál klesají“** (spolu s ADBE, Vistry). Navazuje na UW analytika (15. 11.) a Bottom 50 screen Zavolock (30. 11.) [Názor autora] | log 2026-12 · MS (sales) 31. 12. (Global Reflections + deck 2027) |
 | 22. 12. 2026 | TD Cowen (Nedelcovych) | Hold, 42 USD beze změny: Glemway bez KV benefitu na štítku, promo cena 299 USD tlačí krátkodobé tržby, nejasné úhrady [Fakt] | web: [TipRanks/NewsBreak](https://www.newsbreak.com/tipranks-336537182/5087102825656-novo-nordisk-hold-rating-maintained-as-glemway-approval-faces-pricing-and-coverage-uncertainty-42-price-target-unchanged) (deep dive v1) |
 | 19. 12. 2026 | Jefferies (Leuchten), William Blair (Hsieh) | Jefferies Hold, cíl 275 DKK. William Blair: Glemway velký podíl nezíská, Zepbound zůstane vpředu, víc GI nežádoucích účinků (napříč studiemi) [Fakt/Názor autorů] | web: [ad-hoc-news 19. 12.](https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/novo-nordisk-s-pipeline-delivers-fresh-data-while-glemway-launch-draws-a-measured-reception/70690401) (deep dive v1) |
 | 4. 12. 2026 | Barclays | Cíl → 280 DKK (snížen, předchozí úroveň neuvedena) [Fakt] | web: [tradedesk](https://tradedesk.dk/stock/novo-b.co) (deep dive v1) |
@@ -156,6 +157,7 @@ _Předchozí (onboarding 20. 11.):_ Potvrdí: schválení CagriSema FDA (Q4 2026
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 2. 1. 2027 | Inbox: MS sales deck řadí Novo mezi „value traps“ (odhady dál klesají). Nová data ne, jen potvrzení medvědího tónu MS; signál beze změny, rozhodne FY 2026 + guidance 3. 2. (refresh_queue) [Názor] | log 2026-12 · MS (sales) 31. 12. (Global Reflections + deck 2027) |
 | 26. 12. 2026 | **Deep dive v1.** Signál 🟢 → 🟡 Sledovat (držet, nepřikupovat). Scénáře bear/base/bull 186 / 324 / 473 DKK (30/50/20 %), vážený 313 DKK = ~6,9 % p. a. vs. požadovaných 10–12 %; laťka ~249–259 DKK, hranice Buy ~209 DKK. Reverse DCF: cena počítá s růstem ~7 % ročně. Rámec pozice 1–2 % (dnes 1,9 %). Doplněno: teze, scénáře, Potvrdí/Vyvrátí, KPI (pill vs. Foundayo, Glemway, guidance 2027), katalyzátory (Medicare MFP, Čína 4/2027, Bridge, REDEFINE 3), free float, likvidita, nové ratingy (TD Cowen, Jefferies, Barclays) | [deep-dive-v1](deep-dive-v1.md), [Claude Doc](https://claude.ai/artifact/1PjU3yHKWzcMz6VwZD4kvA), `valuation-v1.py` |
 | 19. 12. 2026 | Reakce na schválení Glemway: Kodaň 18. 12. otevřela na 289 DKK (high 291,60), zavřela **272,95 DKK (−2,24 %)** – „sell the news“; ADR −3,95 % (10:32 ET). Start v US začátkem ledna 2027, samoplátci 149 USD za první balení nižší síly, pak 299 USD za všechny síly. Změny ratingů po schválení nenalezeny. Signál 🟢 beze změny | [tradedesk.dk](https://tradedesk.dk/stock/novo-b.co), [GuruFocus](https://www.gurufocus.com/news/9264472/novo-nordisk-stocks-fall-395-despite-fda-approval-of-glemway), [ms-aktuell](https://ms-aktuell.de/welt/novo-nordisk-glemway-18-12-2026/) |
 | 18. 12. 2026 | **FDA schválila Glemway (CagriSema)** 17. 12. (~23:15 SEČ): semaglutid 2,4 mg + cagrilintid 2,4 mg týdně, obezita/nadváha s komorbiditou; launch přes telehealth koncem prosince, plně začátkem ledna 2027; KV benefit Glemway zatím neprokázán (štítek cituje SELECT u semaglutidu); cena pro samoplátce 299 USD jen z titulku, neověřeno. Signál 🟡 → 🟢. Close 17. 12. 279,20 DKK (+0,43 %). Alert 18. 12. | [Novo PR/Yahoo](https://finance.yahoo.com/healthcare/articles/fda-approves-novos-glemway-cagrisema-221500668.html), [MarketScreener](https://www.marketscreener.com/news/novo-nordisk-shares-up-on-weight-loss-drug-approval-ce7850dddc81f22d), [Endpoints](https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/) |

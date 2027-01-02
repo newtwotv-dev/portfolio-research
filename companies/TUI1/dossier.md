@@ -1,6 +1,6 @@
 # TUI AG (TUI1) – dossier
 
-_Poslední aktualizace: 28. 12. 2026 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
+_Poslední aktualizace: 2. 1. 2027 · Tier: A · Skupina: Spotřeba & cestování · Quartr: [TUI (id 4071)](https://web.quartr.com/m/companies/4071) · IR: [tuigroup.com/en/investors](https://www.tuigroup.com/en/investors)_
 _Poslední deep dive: [v1 – 28. 12. 2026](deep-dive-v1.md) · [Claude Doc](https://claude.ai/artifact/Ad35QSr5Evy4mcGp8qKHvH)_
 
 ## Signál
@@ -136,6 +136,7 @@ Cíl k 12/2028 = P/E × upr. EPS FY 27/28 + dividendy. Vážený 9,46 EUR (+31 %
 
 | Datum | Změna | Zdroj |
 |---|---|---|
+| 2. 1. 2027 | Írán/Hormuz bez eskalace na úroveň spouštěče: Brent 1. 1. neobchodován, zůstává **90,33 USD** (spouštěč ~95, obchod od 3. 1. večer). 1. 1.: Británie dočasně stáhla personál z Íránu, UKMTO hlásí dva incidenty u tankerů u Soharu, Írán tvrdí požáry tankerů po minách (neověřeno); US údery neohlášeny, Trump „nic bezprostředního“. 31. 12. cruise NCLH −5,1 %, CCL −4,0 %, RCL −3,2 % (peer sentiment). MS deck: zážitky (cruise, hotely) vítězem spotřeby 2027, base Brent 75 USD ve 4Q27. Signál 🟢 držet (Michal) beze změny; Xetra reaguje 4. 1. [Fakt/Názor] | [globaloilshock 1. 1.](https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/), log 2026-12 · Hawkeye 31. 12., log 2026-12 · MS (sales) 31. 12. |
 | 1. 1. 2027 | **Blíží se spouštěč 🟡/🔴 z deep dive v1:** 31. 12. Brent +7,1 % na **90,33 USD** (spouštěč ~95) po zprávě NYT, že Trump s poradci probíral vojenské možnosti proti Íránu kvůli útokům na lodě u Hormuzu (zatím jen zvažování, ne eskalace). US aerolinky 31. 12. JetBlue −13 %, Frontier −10 %; Xetra byla 31. 12. zavřená, reakce TUI1 přijde 4. 1. Palivo na léto 2027 zajištěno z 51 %. Signál zatím beze změny (🟢 držet, Michal); při Brentu nad ~95 USD nebo skutečném úderu přehodnotit a zařadit na refresh [Fakt/Názor] | [StockTitan 31. 12.](https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026), [WPTF/AP 31. 12.](https://www.wptf.com/2026/12/31/20344/), [Al Jazeera 31. 12.](https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran) |
 | 28. 12. 2026 | **Deep dive v1** (na povel z chatu): 🟢 držet; scénáře 5,13/9,93/13,79 EUR (30/45/25), vážený 9,46 EUR ~14,4 % p. a.; konsenzus EPS FY 27 1,29 → 1,24 EUR, cíle 7,00 (Jefferies) až 12,30 (JPM, z 12,60), Citi 7,20 → 8,60, DB 10,90, Bernstein 7,80; Fitch rating potvrzen; vlastníci: Mordashov ~10,9 % (sankce), BlackRock > 3 %, Pale Fire Capital nad prahem (27. 10.); do refresh_queue (10. 2. 2027) | [deep-dive-v1.md](deep-dive-v1.md), [aktiencheck](https://aktiencheck.de/artikel/tui-aktie-prognose-2027-25-12-2026) |
 | 19. 12. 2026 | Insider: člen představenstva M. Kiep koupil 18. 12. akcie za 7,036 EUR (~10 tis. EUR) – malý nákup. Close 18. 12. nenalezen. Signál beze změny | [finanzen.at](https://www.finanzen.at/nachrichten/aktien/eqs-dd-tui-ag-mathias-kiep-kauf-1036847285) |
